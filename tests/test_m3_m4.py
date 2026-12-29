@@ -9,7 +9,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from data.gold import load_gold_suite
+from data.gold import (
+    gold_eligibility,
+    internal_only_gold_paper_ids,
+    load_gold_suite,
+    public_gold_paper_ids,
+)
 from polyformbench import MaterialScope, StimulusType, evaluate_paper, verify_paper
 from polyformbench.adapters import (
     KnowMat2Adapter,
@@ -301,6 +306,53 @@ def test_rt_healing_is_not_merged_into_the_pristine_branch() -> None:
         assert len(b.measurements) == 1
 
 
+def test_gold_eligibility_cross_checks_the_corpus_manifest() -> None:
+    """Issue A: the gold suite must be cross-checked against the M2 eligibility manifest.
+
+    Two of the five gold papers are CC BY-NC and are marked ineligible in
+    ``data/corpus/oa_candidates_v1.csv``. Nothing used to verify this, so the suite could
+    silently contain papers that may not be redistributed in a public release.
+    """
+    eligibility = gold_eligibility()
+
+    assert set(eligibility) == set(load_gold_suite())
+    assert eligibility["PMC9042070"]["eligible_for_public_bench"] is False
+    assert eligibility["PMC11851271"]["eligible_for_public_bench"] is False
+    assert eligibility["PMC8434390"]["eligible_for_public_bench"] is True
+    assert eligibility["PMC12475146"]["eligible_for_public_bench"] is True
+    assert eligibility["PMC13763815"]["eligible_for_public_bench"] is True
+
+    assert set(public_gold_paper_ids()) == {"PMC8434390", "PMC12475146", "PMC13763815"}
+    assert set(internal_only_gold_paper_ids()) == {"PMC9042070", "PMC11851271"}
+    # The reason must name the license, so a reader knows why a paper is withheld.
+    assert "CC BY-NC" in eligibility["PMC9042070"]["reason"]
+
+
+def test_gold_eligibility_fails_closed_on_unverifiable_papers(tmp_path: Path) -> None:
+    """A paper missing from the manifest is unverified, and unverified is not eligible."""
+    manifest = tmp_path / "empty_manifest.csv"
+    manifest.write_text(
+        "pmcid,license,eligible_for_public_bench,verification_status\n", encoding="utf-8"
+    )
+    eligibility = gold_eligibility(manifest)
+    assert all(rec["eligible_for_public_bench"] is False for rec in eligibility.values())
+    assert all(rec["verification_status"] == "not_in_manifest" for rec in eligibility.values())
+    assert public_gold_paper_ids(manifest) == []
+
+
+def test_gold_eligibility_rejects_a_license_disagreement(tmp_path: Path) -> None:
+    """A gold/manifest license conflict is a curation defect and blocks publication."""
+    manifest = tmp_path / "mismatch.csv"
+    manifest.write_text(
+        "pmcid,license,eligible_for_public_bench,verification_status\n"
+        "PMC8434390,CC BY-NC,True,verified\n",
+        encoding="utf-8",
+    )
+    rec = gold_eligibility(manifest)["PMC8434390"]
+    assert rec["eligible_for_public_bench"] is False
+    assert rec["verification_status"] == "license_mismatch"
+
+
 def test_end_to_end_eval_runner(tmp_path: Path) -> None:
     suite = load_gold_suite()
     pred_dir = tmp_path / "preds"
@@ -318,6 +370,41 @@ def test_end_to_end_eval_runner(tmp_path: Path) -> None:
     assert (out_dir / "per_paper_metrics.csv").exists()
     assert (out_dir / "eval_report.md").exists()
 
+    # Issue A: the headline aggregate must cover publishable papers only.
+    assert summary["n_public_papers"] == 3
+    assert summary["n_internal_only_papers"] == 2
+    assert set(summary["internal_only_paper_ids"]) == {"PMC9042070", "PMC11851271"}
+    assert summary["overall_all_papers"]["n_papers"] == 5.0
+    assert summary["overall"]["n_papers"] == 3.0
+
+    report = (out_dir / "eval_report.md").read_text(encoding="utf-8")
+    assert "Publication eligibility" in report
+    assert "PMC9042070" in report and "CC BY-NC" in report
+
     # Also test dual-agent diff helper
     diff_md = render_dual_agent_diff(suite["PMC8434390"], suite["PMC8434390"])
     assert "Formulation F1: `1.000`" in diff_md
+
+
+def test_eval_report_flags_missing_prediction_files(tmp_path: Path) -> None:
+    """Issue J: a missing file must be visible in the Markdown, not only in the JSON."""
+    suite = load_gold_suite()
+    pred_dir = tmp_path / "preds"
+    out_dir = tmp_path / "eval_out"
+    pred_dir.mkdir()
+
+    # Submit a prediction for one paper only.
+    (pred_dir / "PMC8434390.json").write_text(
+        suite["PMC8434390"].model_dump_json(indent=2), encoding="utf-8"
+    )
+
+    summary = run_evaluation("native", pred_dir, out_dir, pipeline_label="partial")
+    assert summary["n_missing_prediction_files"] == 4
+
+    report = (out_dir / "eval_report.md").read_text(encoding="utf-8")
+    assert "Missing prediction files" in report
+    assert "not the pipeline's capability" in report
+    for pid in summary["missing_prediction_ids"]:
+        assert pid in report
+    # The per-paper table must mark them rather than silently showing zeros.
+    assert "⚠️ no file" in report

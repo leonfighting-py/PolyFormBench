@@ -21,7 +21,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-from data.gold import load_gold_suite  # noqa: E402
+from data.gold import (  # noqa: E402
+    gold_eligibility,
+    internal_only_gold_paper_ids,
+    load_gold_suite,
+    public_gold_paper_ids,
+)
 from polyformbench.adapters import ADAPTER_REGISTRY  # noqa: E402
 from polyformbench.evaluator import PaperEvalMetrics, aggregate_benchmark_metrics, evaluate_paper  # noqa: E402
 from polyformbench.registry import PolymerRegistry  # noqa: E402
@@ -41,6 +46,12 @@ def run_evaluation(
     reg = PolymerRegistry()
     adapter = ADAPTER_REGISTRY[adapter_name]()
     gold_suite = load_gold_suite()
+
+    # Issue A: cross-check publication eligibility against the M2 corpus manifest. Papers
+    # that may not be redistributed must not silently enter the headline aggregate.
+    eligibility = gold_eligibility()
+    public_ids = set(public_gold_paper_ids())
+    internal_ids = internal_only_gold_paper_ids()
 
     out_dir.mkdir(parents=True, exist_ok=True)
     label = pipeline_label or adapter_name
@@ -74,16 +85,31 @@ def run_evaluation(
         per_paper.append(metrics)
         by_tier[gt.evidence_tier].append(metrics)
 
-    overall = aggregate_benchmark_metrics(per_paper)
+    # The headline aggregate is computed over publishable papers only; the internal-only
+    # papers are still scored and reported, but separately, so nothing publishable is
+    # contaminated by a paper that cannot be released.
+    public_metrics = [m for m in per_paper if m.paper_id in public_ids]
+    internal_metrics = [m for m in per_paper if m.paper_id not in public_ids]
+
+    overall = aggregate_benchmark_metrics(public_metrics)
+    overall_all = aggregate_benchmark_metrics(per_paper)
+    overall_internal_only = aggregate_benchmark_metrics(internal_metrics)
     tier_summary = {tier: aggregate_benchmark_metrics(ms) for tier, ms in sorted(by_tier.items())}
 
     summary = {
         "pipeline_label": label,
         "adapter": adapter_name,
         "n_gold_papers": len(gold_suite),
+        "n_public_papers": len(public_metrics),
+        "n_internal_only_papers": len(internal_metrics),
+        "public_paper_ids": sorted(public_ids),
+        "internal_only_paper_ids": sorted(internal_ids),
+        "eligibility": {pid: dict(rec) for pid, rec in eligibility.items()},
         "n_missing_prediction_files": len(missing_preds),
         "missing_prediction_ids": missing_preds,
         "overall": overall,
+        "overall_all_papers": overall_all,
+        "overall_internal_only": overall_internal_only,
         "by_tier": tier_summary,
         "verifier_error_taxonomy": dict(error_taxonomy.most_common()),
         "per_paper": [asdict(m) for m in per_paper],
@@ -108,16 +134,61 @@ def run_evaluation(
     md_lines = [
         f"# PolyFormBench Evaluation Report — `{label}` (adapter: `{adapter_name}`)",
         "",
+    ]
+
+    # Issue J: a missing prediction file used to be scored as an empty prediction and only
+    # surfaced in the JSON and a counter, so a reader of the Markdown table could not tell
+    # "the pipeline is weak" from "the file was never submitted". State it up front.
+    if missing_preds:
+        md_lines.extend([
+            "> ⚠️ **Missing prediction files.** The following papers had no prediction file "
+            "in the prediction directory and were scored as *empty predictions* (which "
+            "earns near-zero on every recall axis). Their scores reflect a missing "
+            "submission, not the pipeline's capability:",
+            ">",
+        ])
+        for pid in missing_preds:
+            md_lines.append(f"> - `{pid}`")
+        md_lines.append("")
+
+    # Issue A: papers that may not be redistributed must be visibly excluded.
+    if internal_ids:
+        md_lines.extend([
+            "> ⚠️ **Publication eligibility.** The headline aggregate below covers only the "
+            f"{len(public_metrics)} paper(s) cleared for public release. "
+            f"{len(internal_metrics)} paper(s) are scored but reported separately because "
+            "the M2 corpus manifest marks them ineligible for a public benchmark:",
+            ">",
+        ])
+        for pid in sorted(internal_ids):
+            rec = eligibility[pid]
+            md_lines.append(f"> - `{pid}` — {rec['license']} — {rec['reason']}")
+        md_lines.append("")
+
+    md_lines.extend([
         "## Overall Macro-Averaged Scores",
+        f"*Public-release papers only ({len(public_metrics)} of {len(gold_suite)}).*",
+        "",
         "| Metric | Score |",
         "|---|---|",
-    ]
+    ])
     for k, v in overall.items():
         md_lines.append(f"| `{k}` | `{v:.4f}` |")
+
+    if internal_metrics:
+        md_lines.extend([
+            "",
+            "## Internal-Only Papers (not publishable)",
+            "| Metric | Score |",
+            "|---|---|",
+        ])
+        for k, v in overall_internal_only.items():
+            md_lines.append(f"| `{k}` | `{v:.4f}` |")
 
     md_lines.extend([
         "",
         "## Breakdown by Evidence Tier",
+        "*Covers all evaluated papers, including internal-only ones.*",
         "| Tier | Form F1 | Comp F1 | Lineage F1 | Meas F1 | OOD Acc | Validity | Composite |",
         "|---|---|---|---|---|---|---|---|",
     ])
@@ -131,12 +202,19 @@ def run_evaluation(
     md_lines.extend([
         "",
         "## Per-Paper Results",
-        "| Paper ID | Pred/GT Forms | Form F1 | Comp F1 | Lineage F1 | Meas F1 | OOD Acc | Validity | Errors | Composite |",
-        "|---|---|---|---|---|---|---|---|---|---|",
+        "| Paper ID | Release | Pred/GT Forms | Form F1 | Comp F1 | Lineage F1 | Meas F1 | OOD Acc | Validity | Errors | Composite |",
+        "|---|---|---|---|---|---|---|---|---|---|---|",
     ])
+    missing_set = set(missing_preds)
     for m in per_paper:
+        if m.paper_id in missing_set:
+            release = "⚠️ no file"
+        elif m.paper_id in public_ids:
+            release = "public"
+        else:
+            release = "internal-only"
         md_lines.append(
-            f"| `{m.paper_id}` | {m.n_pred_formulations}/{m.n_gt_formulations} | "
+            f"| `{m.paper_id}` | {release} | {m.n_pred_formulations}/{m.n_gt_formulations} | "
             f"{m.formulation_f1:.3f} | {m.component_f1:.3f} | {m.lineage_f1:.3f} | "
             f"{m.measurement_f1:.3f} | {m.ood_scope_accuracy:.3f} | {m.scientific_validity_rate:.3f} | "
             f"{m.n_verifier_errors} | **{m.composite_score:.3f}** |"
