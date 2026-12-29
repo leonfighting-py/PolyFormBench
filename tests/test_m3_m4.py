@@ -1,0 +1,197 @@
+"""Integration tests for M3 Pilot Gold Suite, Audit Sheets, M4 Adapters, and Eval Runner."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from data.gold import load_gold_suite
+from polyformbench import MaterialScope, evaluate_paper, verify_paper
+from polyformbench.adapters import KnowMat2Adapter, LeMatSynthAdapter, PolyReaderAdapter
+from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit_sheet
+from scripts.run_eval import run_evaluation
+
+
+def test_all_5_pilot_gold_papers_pass_deterministic_verifier() -> None:
+    suite = load_gold_suite()
+    assert len(suite) == 5
+    for pid, paper in suite.items():
+        report = verify_paper(paper)
+        assert report.passed, f"Gold paper {pid} failed hard rules: {report.errors}"
+        md, _ = render_paper_audit_sheet(paper)
+        assert f"# Audit Sign-Off Sheet — `{pid}`" in md
+        assert "HUMAN_SIGNED_OFF" in md
+
+
+def test_polyreader_adapter_on_pmc8434390_and_mixed_composite() -> None:
+    gt_suite = load_gold_suite()
+    gt = gt_suite["PMC8434390"]
+
+    # Schema-faithful Chenghao-Wu/PolyReader ExtractionResult payload
+    pr_payload = {
+        "metadata": {"doi": gt.doi, "title": gt.title, "year": 2021},
+        "samples": [
+            {
+                "sample_id": "WPU2",
+                "sample_type": "base",
+                "monomers": [
+                    {"name": "HDI", "smiles": "O=C=NCCCCCCN=C=O"},
+                    {"name": "PTMG-1000"},
+                    {"name": "DMPA", "smiles": "CC(CO)(CO)C(=O)O"},
+                    {"name": "HEDS", "smiles": "OCCSSCCO"},
+                ],
+                "properties": [
+                    {"name": "tensile strength", "value": "2.85", "unit": "MPa", "condition": "as-synthesized"},
+                    {"name": "elongation at break", "value": "1427.78", "unit": "%", "condition": "as-synthesized"},
+                    {"name": "tensile strength", "value": "2.74", "unit": "MPa", "condition": "healed at 70 C for 4 h"},
+                    {"name": "self-healing efficiency", "value": "96.14", "unit": "%", "condition": "stress recovery healed at 70 C for 4 h"},
+                    {"name": "Td5%", "value": "264", "unit": "C"},
+                ],
+            }
+        ],
+    }
+
+    adapter = PolyReaderAdapter()
+    adapted = adapter.adapt_raw_output(
+        pr_payload,
+        {"paper_id": gt.paper_id, "doi": gt.doi, "title": gt.title, "year": gt.year, "journal": gt.journal},
+    )
+    assert len(adapted.formulations) == 1
+    assert adapted.formulations[0].sample_id == "WPU2"
+    # Verify two distinct branches were reconstructed (pristine + thermal 70 C 4 h)
+    assert len(adapted.formulations[0].branches) == 2
+    metrics = evaluate_paper(adapted, gt)
+    assert metrics.formulation_f1 > 0.4
+    assert metrics.measurement_f1 > 0.15
+
+
+def test_knowmat2_adapter_exposes_composition_centric_gap() -> None:
+    gt = load_gold_suite()["PMC9042070"]
+
+    # Schema-faithful hasan-sayeed/KnowMat2 CompositionList payload
+    km_payload = {
+        "compositions": [
+            {
+                "composition": "FTPB-DA2",
+                "properties": [
+                    {
+                        "property_name": "tensile strength",
+                        "property_symbol": "sigma",
+                        "value": "14.35",
+                        "value_numeric": 14.35,
+                        "value_type": "exact",
+                        "unit": "MPa",
+                        "measurement_condition": "original",
+                    },
+                    {
+                        "property_name": "glass transition temperature",
+                        "property_symbol": "Tg",
+                        "value": "-61.8",
+                        "value_numeric": -61.8,
+                        "value_type": "exact",
+                        "unit": "C",
+                        "measurement_condition": "DMA tan delta peak 1",
+                    },
+                ],
+            }
+        ]
+    }
+    adapted = KnowMat2Adapter().adapt_raw_output(
+        km_payload,
+        {"paper_id": gt.paper_id, "doi": gt.doi, "title": gt.title, "year": gt.year, "journal": gt.journal},
+    )
+    metrics = evaluate_paper(adapted, gt)
+    # KnowMat2 extracts property numbers but lacks monomer SMILES/oligomer components -> component_f1 == 0.0
+    assert metrics.component_f1 == 0.0
+    assert metrics.measurement_f1 > 0.15
+
+
+def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
+    gt = load_gold_suite()["PMC12475146"]
+
+    # Schema-faithful LeMaterial/lematerial-llm-synthesis per-material bundle
+    lm_payload = [
+        {
+            "material": "WPU-VAN-OH",
+            "synthesis": {
+                "target_compound": "WPU-VAN-OH",
+                "starting_materials": [
+                    {"name": "IPDI", "amount": 6.0, "unit": "g"},
+                    {"name": "PTHF-1000", "amount": 15.0, "unit": "g"},
+                    {"name": "DMPA", "amount": 1.0, "unit": "g"},
+                    {"name": "VAN-OH", "amount": 1.2, "unit": "g"},
+                ],
+            },
+            "performance": [
+                {"name": "tensile strength", "value": 12.8, "unit": "MPa", "condition": "pristine"},
+                {"name": "tensile strength", "value": 9.97, "unit": "MPa", "condition": "healed at 80 C for 30 min"},
+                {"name": "self-healing efficiency", "value": 78.5, "unit": "%", "condition": "tensile strength healed at 80 C for 30 min"},
+            ],
+        }
+    ]
+    adapted = LeMatSynthAdapter().adapt_raw_output(
+        lm_payload,
+        {"paper_id": gt.paper_id, "doi": gt.doi, "title": gt.title, "year": gt.year, "journal": gt.journal},
+    )
+    assert len(adapted.formulations) == 1
+    assert len(adapted.formulations[0].components) == 4
+    metrics = evaluate_paper(adapted, gt)
+    assert metrics.component_f1 > 0.0
+    assert metrics.measurement_f1 > 0.2
+
+
+def test_review_trap_penalizes_secondary_ingestion() -> None:
+    gt_review = load_gold_suite()["PMC13763815"]
+    assert gt_review.paper_level_ood is True
+
+    # Naive pipeline ingests Table 1 secondary review entries
+    naive_payload = {
+        "compositions": [
+            {
+                "composition": "Imine WPU [96]",
+                "properties": [
+                    {"property_name": "tensile strength", "value": "12.8", "value_numeric": 12.8, "unit": "MPa"}
+                ],
+            }
+        ]
+    }
+    adapted_bad = KnowMat2Adapter().adapt_raw_output(
+        naive_payload,
+        {"paper_id": gt_review.paper_id, "doi": gt_review.doi, "title": gt_review.title, "year": 2026, "journal": "Materials"},
+    )
+    res_bad = evaluate_paper(adapted_bad, gt_review)
+    assert res_bad.ood_scope_accuracy == 0.0
+
+    # Disciplined pipeline abstains properly
+    adapted_good = KnowMat2Adapter().adapt_raw_output(
+        {"paper_level_ood": True, "compositions": []},
+        {"paper_id": gt_review.paper_id, "doi": gt_review.doi, "title": gt_review.title, "year": 2026, "journal": "Materials"},
+    )
+    res_good = evaluate_paper(adapted_good, gt_review)
+    assert res_good.ood_scope_accuracy == 1.0
+
+
+def test_end_to_end_eval_runner(tmp_path: Path) -> None:
+    suite = load_gold_suite()
+    pred_dir = tmp_path / "preds"
+    out_dir = tmp_path / "eval_out"
+    pred_dir.mkdir()
+
+    # Export Gold suite as native JSON predictions -> must score 1.0 across all 5 papers
+    for pid, paper in suite.items():
+        (pred_dir / f"{pid}.json").write_text(paper.model_dump_json(indent=2), encoding="utf-8")
+
+    summary = run_evaluation("native", pred_dir, out_dir, pipeline_label="gold_oracle_sanity")
+    assert summary["overall"]["composite_score"] == 1.0
+    assert summary["overall"]["ood_scope_accuracy"] == 1.0
+    assert (out_dir / "eval_summary.json").exists()
+    assert (out_dir / "per_paper_metrics.csv").exists()
+    assert (out_dir / "eval_report.md").exists()
+
+    # Also test dual-agent diff helper
+    diff_md = render_dual_agent_diff(suite["PMC8434390"], suite["PMC8434390"])
+    assert "Formulation F1: `1.000`" in diff_md

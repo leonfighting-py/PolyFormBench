@@ -412,14 +412,17 @@ def verify_formulation(
                 s0 = pristine_vals[MeasurementKind.TENSILE_STRENGTH_MPA]
                 sh = branch_vals[MeasurementKind.TENSILE_STRENGTH_MPA]
                 if s0 > 0 and sh > 1.10 * s0:
+                    is_reprocess = branch.stimulus == StimulusType.HOT_PRESS_REPROCESS
+                    sev = Severity.WARNING if (is_reprocess and sh <= 1.50 * s0) else Severity.ERROR
+                    rid = "V07_REPROCESSED_EXCEEDS_PRISTINE" if is_reprocess else "V07_HEALED_EXCEEDS_PRISTINE"
                     issues.append(
                         VerificationIssue(
-                            rule_id="V07_HEALED_EXCEEDS_PRISTINE",
-                            severity=Severity.ERROR,
+                            rule_id=rid,
+                            severity=sev,
                             path=bpath,
                             message=(
-                                f"Healed tensile strength ({sh:.2f} MPa) exceeds pristine "
-                                f"({s0:.2f} MPa) by >10% (ratio={sh/s0*100:.1f}%)."
+                                f"Post-treatment tensile strength ({sh:.2f} MPa) exceeds pristine "
+                                f"({s0:.2f} MPa) by >10% (ratio={sh/s0*100:.1f}%, stimulus={branch.stimulus.value})."
                             ),
                         )
                     )

@@ -70,3 +70,41 @@
   - `src/polyformbench/adapters/base.py` & `docs/BASELINE_PIPELINES.md`: Fair, deterministic adapter contract (`BasePipelineAdapter`, `ExtractionRunResult`, `NativePolyFormAdapter`) and evaluation plan for `PolyReader`, `KnowMat2`, `LeMat-Synth`, `LitXBench`-style code extraction, and modality ablations.
 - **Self-Audit Correction Logged During M2 Build:**
   - `curate_oa_corpus.py` detected a column shift on `PFB-003` (missing `evidence_tier_est` value). Fixed row to `L1_text_table` and added strict allowed-set assertions in `curate_oa_corpus.py` to prevent future silent CSV shifts.
+
+---
+
+## Entry 006 — External Baseline Repository Schema Audit (GitHub Live Verification)
+- **Timestamp (UTC):** 2026-12-29T09:31Z
+- **Action:** Verified public availability and inspected exact production Pydantic/JSON output schemas via `gh api` across all 4 target baseline repositories:
+  1. `Radical-AI/litxbench` (MIT, public): Code-as-data Python objects + Hungarian matching.
+  2. `Chenghao-Wu/PolyReader` (public, capitalized repo name): `ExtractionResult` -> `samples: list[PolymerSample]` (`monomers`, `blend_components`, `properties`, `sample_type`, `quality_tier`). Confirmed structurally that PolyReader stores `properties` as a flat per-sample list without branching `TreatmentBranch` lineage or reactive stoichiometry verification.
+  3. `hasan-sayeed/KnowMat2` (MIT, public): `CompositionList` -> `compositions: [{composition, properties: [Property]}]`. Confirmed purely composition-string-centric without monomer SMILES or oligomer $M_n$ modeling.
+  4. `LeMaterial/lematerial-llm-synthesis` (Apache-2.0, public): Per-material JSON files `{material, synthesis: {starting_materials, steps}, performance}`. Confirmed no monomer SMILES emission or dynamic healing branch hierarchy.
+
+---
+
+## Entry 007 — M3 Pilot 5-Paper Gold Suite & Human Audit Sign-Off Sheets
+- **Timestamp (UTC):** 2026-12-29T09:34Z
+- **Registry & Verifier Refinements Triggered by Primary-Text Reading:**
+  1. Disambiguated `TEA` (triethanolamine crosslinker, $f=3$) vs `TEA_neutralizer` (triethylamine neutralizer in WPU, $f=0$), `FA` (furfuryl alcohol) vs `FAm` (furfuryl amine, `NCc1ccco1`), and added custom Schiff-base diol `VAN-OH` (`COc1cc(/C=N/CCN=C/c2ccc(O)c(OC)c2)ccc1O`).
+  2. Refined `V07` in `verifier.py`: cut-and-heal tensile strength $> 1.10\,\sigma_0$ remains a hard `ERROR`, while `HOT_PRESS_REPROCESS` densification up to $1.50\,\sigma_0$ emits a reviewable `WARNING` (`V07_REPROCESSED_EXCEEDS_PRISTINE`), grounded in `PMC8434390` Section 3.6 (`WPU2` reprocessed 3.39 MPa vs pristine 2.85 MPa).
+- **Primary-Text Pilot Gold Suite (`data/gold/`):**
+  - `PMC8434390` (`L1_text_table`, Disulfide WPU): 3 formulations, 13 branches, 37 measurements (0 errors, 1 expected `V07_REPROCESSED_EXCEEDS_PRISTINE` warning). Documented paper's internal HDI vs IPDI typo transparently.
+  - `PMC9042070` (`L1_text_table`, Diels-Alder FTPB-DA): 4 formulations, 8 branches, 16 measurements including DMA $T_g$ (0 errors, 0 warnings).
+  - `PMC11851271` (`L2_cross_si`, Mixed neat oxime-carbamate WPU + CNT composites): 6 formulations (3 neat + 3 OOD CNT composites), 5 branches, 15 measurements (0 errors, 0 warnings). Flagged SI PDF Table S1 for human SI pass.
+  - `PMC12475146` (`L2_cross_si`, Bio-based vanillin imine WPU): exhaustive 11 Taguchi DoE formulations (9 screening + optimal `WPU-VAN-OH` + non-dynamic control `WPU`), 12 branches, 15 measurements (0 errors, 0 warnings).
+  - `PMC13763815` (`L4_ood_trap`, Materials 2026 Review Article): `paper_level_ood=True`, 0 primary formulations. Notably cites our Pilot 4 (`PMC12475146`) in Table 1 `[96]` — proving real secondary-duplication hazard.
+- **Artifacts Created:** `data/gold/__init__.py`, `data/gold/pmc*.py`, `src/polyformbench/audit_sheet.py`, `scripts/generate_audit_sheets.py`, and 5 generated human sign-off sheets under `data/gold/audit_sheets/`.
+
+---
+
+## Entry 008 — M4 Schema-Faithful Adapters, Unified Eval Runner & Integration Tests
+- **Timestamp (UTC):** 2026-12-29T09:36Z
+- **Artifacts Created:**
+  - `src/polyformbench/adapters/polyreader.py` (`PolyReaderAdapter`)
+  - `src/polyformbench/adapters/knowmat2.py` (`KnowMat2Adapter`)
+  - `src/polyformbench/adapters/lematsynth.py` (`LeMatSynthAdapter`)
+  - `scripts/run_eval.py`: Unified CLI evaluator outputting `eval_summary.json`, `per_paper_metrics.csv`, and `eval_report.md` with tier-stratified breakdowns and verifier hard-error taxonomy.
+  - `tests/test_m3_m4.py`: 6 new integration tests covering all 5 gold papers, all 3 external adapters, review-trap abstention vs hallucination scoring, and end-to-end `run_eval.py` oracle verification.
+- **Self-Audit Bug Fixed During M4 Build:**
+  - `test_lematsynth_adapter_maps_starting_materials_without_smiles` caught a substring false positive in `LeMatSynthAdapter` where solvent filter `"thf"` accidentally filtered out oligomer `"PTHF-1000"`. Fixed by checking `PolymerRegistry.resolve_oligomer()` first and enforcing strict word-boundary regex on solvent/catalyst filters.

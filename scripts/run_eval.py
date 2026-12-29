@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Unified CLI evaluation runner for PolyFormBench (M4).
+
+Evaluates any adapted extraction pipeline's JSON predictions against the audited Gold Suite,
+producing per-paper metrics, difficulty-tier breakdowns, verifier failure taxonomies,
+and Markdown/CSV/JSON summary reports.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from collections import Counter, defaultdict
+from dataclasses import asdict
+from pathlib import Path
+from typing import Dict, List
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT))
+
+from data.gold import load_gold_suite  # noqa: E402
+from polyformbench.adapters import ADAPTER_REGISTRY  # noqa: E402
+from polyformbench.evaluator import PaperEvalMetrics, aggregate_benchmark_metrics, evaluate_paper  # noqa: E402
+from polyformbench.registry import PolymerRegistry  # noqa: E402
+from polyformbench.schema import PaperExtraction  # noqa: E402
+from polyformbench.verifier import verify_paper  # noqa: E402
+
+
+def run_evaluation(
+    adapter_name: str,
+    pred_dir: Path,
+    out_dir: Path,
+    pipeline_label: str | None = None,
+) -> Dict:
+    if adapter_name not in ADAPTER_REGISTRY:
+        raise ValueError(f"Unknown adapter '{adapter_name}'. Choose from {sorted(ADAPTER_REGISTRY)}")
+
+    reg = PolymerRegistry()
+    adapter = ADAPTER_REGISTRY[adapter_name]()
+    gold_suite = load_gold_suite()
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    label = pipeline_label or adapter_name
+
+    per_paper: List[PaperEvalMetrics] = []
+    by_tier: Dict[str, List[PaperEvalMetrics]] = defaultdict(list)
+    error_taxonomy: Counter = Counter()
+    missing_preds: List[str] = []
+
+    for pid, gt in gold_suite.items():
+        pred_file = pred_dir / f"{pid}.json"
+        meta = {
+            "paper_id": gt.paper_id,
+            "doi": gt.doi,
+            "title": gt.title,
+            "year": gt.year,
+            "journal": gt.journal,
+            "license": gt.license,
+        }
+        if not pred_file.exists():
+            missing_preds.append(pid)
+            pred = PaperExtraction(**meta, formulations=[])
+        else:
+            pred = adapter.load_and_adapt(pred_file, meta)
+
+        v_rep = verify_paper(pred, registry=reg)
+        for err in v_rep.errors:
+            error_taxonomy[err.rule_id] += 1
+
+        metrics = evaluate_paper(pred, gt, registry=reg)
+        per_paper.append(metrics)
+        by_tier[gt.evidence_tier].append(metrics)
+
+    overall = aggregate_benchmark_metrics(per_paper)
+    tier_summary = {tier: aggregate_benchmark_metrics(ms) for tier, ms in sorted(by_tier.items())}
+
+    summary = {
+        "pipeline_label": label,
+        "adapter": adapter_name,
+        "n_gold_papers": len(gold_suite),
+        "n_missing_prediction_files": len(missing_preds),
+        "missing_prediction_ids": missing_preds,
+        "overall": overall,
+        "by_tier": tier_summary,
+        "verifier_error_taxonomy": dict(error_taxonomy.most_common()),
+        "per_paper": [asdict(m) for m in per_paper],
+    }
+
+    (out_dir / "eval_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+    # Write per-paper CSV
+    csv_cols = [
+        "paper_id", "formulation_f1", "component_f1", "lineage_f1",
+        "measurement_f1", "ood_scope_accuracy", "scientific_validity_rate",
+        "composite_score", "n_pred_formulations", "n_gt_formulations", "n_verifier_errors",
+    ]
+    with open(out_dir / "per_paper_metrics.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=csv_cols)
+        w.writeheader()
+        for m in per_paper:
+            d = asdict(m)
+            w.writerow({k: d[k] for k in csv_cols})
+
+    # Write Markdown report
+    md_lines = [
+        f"# PolyFormBench Evaluation Report — `{label}` (adapter: `{adapter_name}`)",
+        "",
+        "## Overall Macro-Averaged Scores",
+        "| Metric | Score |",
+        "|---|---|",
+    ]
+    for k, v in overall.items():
+        md_lines.append(f"| `{k}` | `{v:.4f}` |")
+
+    md_lines.extend([
+        "",
+        "## Breakdown by Evidence Tier",
+        "| Tier | Form F1 | Comp F1 | Lineage F1 | Meas F1 | OOD Acc | Validity | Composite |",
+        "|---|---|---|---|---|---|---|---|",
+    ])
+    for tier, tm in tier_summary.items():
+        md_lines.append(
+            f"| `{tier}` | {tm['formulation_f1']:.3f} | {tm['component_f1']:.3f} | "
+            f"{tm['lineage_f1']:.3f} | {tm['measurement_f1']:.3f} | {tm['ood_scope_accuracy']:.3f} | "
+            f"{tm['scientific_validity_rate']:.3f} | **{tm['composite_score']:.3f}** |"
+        )
+
+    md_lines.extend([
+        "",
+        "## Per-Paper Results",
+        "| Paper ID | Pred/GT Forms | Form F1 | Comp F1 | Lineage F1 | Meas F1 | OOD Acc | Validity | Errors | Composite |",
+        "|---|---|---|---|---|---|---|---|---|---|",
+    ])
+    for m in per_paper:
+        md_lines.append(
+            f"| `{m.paper_id}` | {m.n_pred_formulations}/{m.n_gt_formulations} | "
+            f"{m.formulation_f1:.3f} | {m.component_f1:.3f} | {m.lineage_f1:.3f} | "
+            f"{m.measurement_f1:.3f} | {m.ood_scope_accuracy:.3f} | {m.scientific_validity_rate:.3f} | "
+            f"{m.n_verifier_errors} | **{m.composite_score:.3f}** |"
+        )
+
+    md_lines.extend(["", "## Verifier Hard-Error Taxonomy"])
+    if not error_taxonomy:
+        md_lines.append("- None (0 hard verifier errors across evaluated papers).")
+    else:
+        for rule_id, cnt in error_taxonomy.most_common():
+            md_lines.append(f"- `{rule_id}`: {cnt}")
+    md_lines.append("")
+
+    (out_dir / "eval_report.md").write_text("\n".join(md_lines), encoding="utf-8")
+    return summary
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Evaluate an extraction pipeline on PolyFormBench.")
+    parser.add_argument("--adapter", required=True, choices=sorted(ADAPTER_REGISTRY.keys()))
+    parser.add_argument("--pred-dir", required=True, type=Path, help="Directory containing <paper_id>.json files.")
+    parser.add_argument("--out-dir", required=True, type=Path, help="Output directory for JSON/CSV/MD reports.")
+    parser.add_argument("--label", default=None, help="Display label for the evaluated pipeline run.")
+    args = parser.parse_args()
+
+    summary = run_evaluation(args.adapter, args.pred_dir, args.out_dir, args.label)
+    print(json.dumps(summary["overall"], indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
