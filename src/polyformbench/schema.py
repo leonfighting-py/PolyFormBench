@@ -23,21 +23,34 @@ class MaterialScope(str, Enum):
 
 
 class DynamicBondType(str, Enum):
-    """Canonical dynamic bond / reversible interaction taxonomy."""
+    """Canonical dynamic bond / reversible interaction taxonomy.
+
+    Every member must be either (a) covered by a structural check in
+    ``registry.DYNAMIC_BOND_SMARTS`` / ``registry.DYNAMIC_BOND_SMARTS_ALL``, or
+    (b) listed in ``registry.UNVERIFIABLE_DYNAMIC_BONDS`` (checked by
+    ``tests/test_core.py::test_every_dynamic_bond_type_has_a_verification_policy``).
+    """
 
     DIELS_ALDER = "diels_alder"
     DISULFIDE = "disulfide"
+    DISELENIDE = "diselenide"
     BORONIC_ESTER = "boronic_ester"
     BOROXINE = "boroxine"
     IMINE_SCHIFF_BASE = "imine_schiff_base"
     ACYLHYDRAZONE = "acylhydrazone"
     OXIME_URETHANE = "oxime_urethane"
+    PHENOL_CARBAMATE = "phenol_carbamate"
     HINDERED_UREA = "hindered_urea"
+    DYNAMIC_THIOUREA = "dynamic_thiourea"
+    VINYLOGOUS_URETHANE = "vinylogous_urethane"
     TRANSESTERIFICATION = "transesterification"
+    TRANSCARBONATION = "transcarbonation"
+    TRANSALKYLATION = "transalkylation"
     ACETAL = "acetal"
     SILOXANE_EXCHANGE = "siloxane_exchange"
     HYDROGEN_BOND = "hydrogen_bond"
     METAL_COORDINATION = "metal_coordination"
+    PNICTOGEN_BOND = "pnictogen_bond"
     IONIC_INTERACTION = "ionic_interaction"
     HOST_GUEST = "host_guest"
     NONE = "none"
@@ -300,11 +313,29 @@ class PaperExtraction(BaseModel):
     title: str
     year: int
     journal: str
-    license: str = Field(default="CC-BY", description="Open-access license string.")
+    license: str = Field(
+        ...,
+        description=(
+            "Open-access license string of the source paper, e.g. 'CC BY 4.0', 'CC BY-NC 4.0'. "
+            "Required (no default): a silent 'CC-BY' default is a legal hazard for a public benchmark."
+        ),
+    )
     has_si: bool = False
     paper_level_ood: bool = Field(
         default=False,
         description="True if the entire paper is an OOD trap (e.g., pure nanocomposite/hydrogel/review).",
+    )
+    abstained: bool = Field(
+        default=False,
+        description=(
+            "True if the pipeline explicitly declined to extract from this paper "
+            "(correct on L4 OOD traps, heavily penalised on in-scope papers)."
+        ),
+    )
+    abstention_reason: Optional[str] = Field(
+        default=None,
+        max_length=500,
+        description="Short justification for abstention, e.g. 'review article, no primary experiments'.",
     )
     evidence_tier: str = Field(
         default="L1_text_table",

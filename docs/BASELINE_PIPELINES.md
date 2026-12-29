@@ -1,6 +1,12 @@
 # Baseline Extraction Pipelines & Transfer Evaluation Plan (M4)
 
-To systematically measure whether existing materials/polymer extraction pipelines transfer reliably to **multi-component dynamic polymer formulations**, `PolyFormBench` targets 4 representative baseline families evaluated on the exact same CC-BY corpus and scored via `polyformbench.evaluator.evaluate_paper()`.
+To systematically measure whether existing materials/polymer extraction pipelines transfer reliably to **multi-component dynamic polymer formulations**, `PolyFormBench` targets 4 representative baseline families scored via `polyformbench.evaluator.evaluate_paper()`.
+
+> **Corpus constraint (from the M2 audit):** only 27 of the 43 candidates are verified CC BY.
+> All baselines must be run on the identical *eligible* subset
+> (`eligible_for_public_bench=True` in `data/corpus/oa_candidates_v1.csv`); if a non-CC BY
+> split is used at all, it must be reported separately and never mixed into the public
+> leaderboard. See `docs/OA_CORPUS_CURATION.md` §2.
 
 ## 1. Target Baseline Matrix
 

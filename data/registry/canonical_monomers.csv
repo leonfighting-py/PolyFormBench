@@ -31,7 +31,7 @@ AGM,"6-methyl-1,3,5-triazine-2,4-diamine|acetoguanamine",chain_extender,Cc1nc(N)
 BDBA,"1,4-phenylenediboronic acid|BDB",dynamic_linker,OB(O)c1ccc(B(O)O)cc1,4,boronic_ester,Verified diboronic acid linker
 PBA_acid,"phenylboronic acid",dynamic_linker,OB(O)c1ccccc1,2,boronic_ester,Disambiguated from PBA oligomer
 BoricAcid,"B(OH)3|boric acid",dynamic_linker,OB(O)O,3,boronic_ester,Verified inorganic boronate crosslinker
-2-FPBA,"2-formylphenylboronic acid",dynamic_linker,O=Cc1ccccc1B(O)O,2,"boronic_ester|imine_schiff_base",Verified dual-dynamic monomer
+2-FPBA,"2-formylphenylboronic acid",dynamic_linker,O=Cc1ccccc1B(O)O,3,"boronic_ester|imine_schiff_base",Verified dual-dynamic monomer; functionality corrected 2->3 (1 CHO + 2 boronic OH) for consistency with BDBA/PBA_acid
 Vanillin,"4-hydroxy-3-methoxybenzaldehyde",dynamic_linker,COc1cc(C=O)ccc1O,1,imine_schiff_base,Verified bio-based aldehyde for imine PU
 VAN-OH,"vanillin diol|bis-vanillin ethylenediamine Schiff base",dynamic_linker,COc1cc(/C=N/CCN=C/c2ccc(O)c(OC)c2)ccc1O,2,imine_schiff_base,Custom Schiff-base diol from 2 Vanillin + 1 EDA (PMC12475146)
 EDA,"ethylenediamine",chain_extender,NCCN,2,none,Verified diamine monomer
