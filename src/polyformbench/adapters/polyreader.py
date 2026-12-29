@@ -72,21 +72,84 @@ def _map_measurement_kind(name: str, method: str = "", extra: str = "") -> Optio
     return None
 
 
+#: Condition fragments that unambiguously denote an *untreated* reference state. Checked
+#: before the treatment gate so that broadening the gate cannot reclassify them.
+_PRISTINE_MARKERS = (
+    "pristine",
+    "as-synthesized",
+    "as synthesized",
+    "as-synthesised",
+    "as prepared",
+    "as-prepared",
+    "original",
+    "virgin",
+    "untreated",
+    "unhealed",
+    "before heal",
+    "before repair",
+    "initial",
+)
+
+#: Keywords that denote a treatment branch (healing / reprocessing / thermal conditioning).
+#:
+#: Defect fixed here (M3/M4 review, issue G): the gate previously accepted only
+#: heal / repair / reprocess / hot press / remold / cycle, so every other treatment wording
+#: fell through to ``pristine``. Measured before the fix:
+#:   "room temperature 24 h"          -> pristine   (should be room_temperature)
+#:   "RT for 24h"                     -> pristine   (should be room_temperature)
+#:   "annealed at 100 C for 2 h"      -> pristine   (should be thermal)
+#:   "aged at 80 C 2h"                -> pristine   (should be thermal)
+#:   "thermal treatment 100 C 2h"     -> pristine   (should be thermal)
+#:   "rejoined at 70 C 4h"            -> pristine   (should be thermal)
+#: The consequence was not merely a lost branch: a pristine measurement and a healing
+#: measurement were merged into ONE branch carrying two same-kind values, which corrupts
+#: the lineage axis — the main increment of this benchmark over PolyReader / KnowMat2.
+#: Measured impact on a PolyReader-shaped payload: lineage_f1 0.1429, measurement_f1 0.0513.
+_TREATMENT_KEYWORDS = (
+    "heal",
+    "repair",
+    "reprocess",
+    "hot press",
+    "hot-press",
+    "remold",
+    "re-mold",
+    "cycle",
+    "rejoin",
+    "re-join",
+    "anneal",
+    "aged",
+    "aging",
+    "ageing",
+    "thermal treatment",
+    "heat treatment",
+    "conditioned",
+    "recovered",
+)
+
+#: Keywords that denote a room-temperature treatment.
+_RT_KEYWORDS = ("room temperature", "room-temperature", "ambient temperature")
+
+
 def _parse_condition_to_branch_key(condition: str) -> Tuple[str, StimulusType, Optional[float], Optional[float], int]:
-    """Deterministically parse free-text condition strings (e.g. 'healed at 70 C for 4 h')."""
-    low = (condition or "").lower()
-    if not any(k in low for k in ("heal", "repair", "reprocess", "hot press", "remold", "cycle")):
+    """Deterministically parse free-text condition strings (e.g. 'healed at 70 C for 4 h').
+
+    Returns ``(branch_id, stimulus, temperature_C, duration_h, cycle_index)``.
+
+    A condition becomes a treatment branch only when it carries a treatment keyword, or an
+    explicit room-temperature marker *together with a duration*. The duration requirement
+    keeps a bare measurement condition such as "tensile test at room temperature" on the
+    pristine branch instead of inventing a healing branch out of a test temperature.
+    """
+    low = (condition or "").lower().strip()
+    if not low:
         return "pristine", StimulusType.NONE_PRISTINE, None, None, 0
 
-    stim = StimulusType.HOT_PRESS_REPROCESS if any(k in low for k in ("reprocess", "hot press", "remold")) else StimulusType.THERMAL
-    temp_m = re.search(r"(-?\d+(?:\.\d+)?)\s*°?\s*c\b", low)
-    temp_c = float(temp_m.group(1)) if temp_m else None
-    if temp_c is not None and 18.0 <= temp_c <= 30.0 and stim == StimulusType.THERMAL:
-        stim = StimulusType.ROOM_TEMPERATURE
-    elif "room temperature" in low or re.search(r"\brt\b", low):
-        stim = StimulusType.ROOM_TEMPERATURE
-        if temp_c is None:
-            temp_c = 25.0
+    # An explicit untreated state always wins, whatever else the string mentions.
+    if any(m in low for m in _PRISTINE_MARKERS):
+        return "pristine", StimulusType.NONE_PRISTINE, None, None, 0
+
+    has_treatment = any(k in low for k in _TREATMENT_KEYWORDS)
+    has_rt_marker = any(k in low for k in _RT_KEYWORDS) or re.search(r"\brt\b", low) is not None
 
     dur_h: Optional[float] = None
     m_h = re.search(r"(\d+(?:\.\d+)?)\s*(?:h|hr|hrs|hour|hours)\b", low)
@@ -95,6 +158,24 @@ def _parse_condition_to_branch_key(condition: str) -> Tuple[str, StimulusType, O
         dur_h = float(m_h.group(1))
     elif m_min:
         dur_h = round(float(m_min.group(1)) / 60.0, 3)
+
+    if not has_treatment and not (has_rt_marker and dur_h is not None):
+        return "pristine", StimulusType.NONE_PRISTINE, None, None, 0
+
+    stim = (
+        StimulusType.HOT_PRESS_REPROCESS
+        if any(k in low for k in ("reprocess", "hot press", "hot-press", "remold", "re-mold"))
+        else StimulusType.THERMAL
+    )
+    temp_m = re.search(r"(-?\d+(?:\.\d+)?)\s*°?\s*c\b", low)
+    temp_c = float(temp_m.group(1)) if temp_m else None
+
+    if has_rt_marker:
+        stim = StimulusType.ROOM_TEMPERATURE
+        if temp_c is None:
+            temp_c = 25.0
+    elif stim == StimulusType.THERMAL and temp_c is not None and 18.0 <= temp_c <= 30.0:
+        stim = StimulusType.ROOM_TEMPERATURE
 
     cyc_m = re.search(r"cycle\s*(\d+)|(\d+)(?:st|nd|rd|th)\s*cycle", low)
     cyc = int(cyc_m.group(1) or cyc_m.group(2)) if cyc_m else 1

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from data.gold import load_gold_suite
-from polyformbench import MaterialScope, evaluate_paper, verify_paper
+from polyformbench import MaterialScope, StimulusType, evaluate_paper, verify_paper
 from polyformbench.adapters import (
     KnowMat2Adapter,
     LeMatSynthAdapter,
@@ -236,6 +236,69 @@ def test_abstention_signal_does_not_promote_arbitrary_notes() -> None:
     assert resolve_abstention_signal(None, 0) == (False, False, None)
     assert resolve_abstention_signal([], 0) == (False, False, None)
     assert resolve_abstention_signal({"abstained": True}, 3) == (False, False, None)
+
+
+def test_condition_parser_recognises_rt_and_thermal_treatments() -> None:
+    """Issue G: treatment wordings beyond heal/repair/hot-press must not fall to pristine.
+
+    Before the fix the gate accepted only heal / repair / reprocess / hot press / remold /
+    cycle, so "room temperature 24 h", "RT for 24h", "annealed at 100 C for 2 h",
+    "aged at 80 C 2h", "thermal treatment 100 C 2h" and "rejoined at 70 C 4h" all parsed as
+    pristine — merging a pristine and a healing measurement into one branch.
+    """
+    from polyformbench.adapters.polyreader import _parse_condition_to_branch_key as parse
+
+    for condition, expected in (
+        ("room temperature 24 h", StimulusType.ROOM_TEMPERATURE),
+        ("RT for 24h", StimulusType.ROOM_TEMPERATURE),
+        ("annealed at 100 C for 2 h", StimulusType.THERMAL),
+        ("aged at 80 C 2h", StimulusType.THERMAL),
+        ("thermal treatment 100 C 2h", StimulusType.THERMAL),
+        ("rejoined at 70 C 4h", StimulusType.THERMAL),
+    ):
+        _, stim, _, _, _ = parse(condition)
+        assert stim == expected, f"{condition!r} parsed as {stim.value}, expected {expected.value}"
+
+    # Regression: previously working wordings must be unchanged.
+    assert parse("healed at 70 C for 4 h")[1] == StimulusType.THERMAL
+    assert parse("healed at 25 C for 24 h")[1] == StimulusType.ROOM_TEMPERATURE
+    assert parse("hot pressed at 130 C for 20 min")[1] == StimulusType.HOT_PRESS_REPROCESS
+    assert parse("after 3rd cycle at 80 C 2h")[4] == 3
+
+    # Regression: an untreated reference state must stay pristine whatever it mentions.
+    for condition in (
+        "pristine", "", "as-synthesized", "original", "virgin",
+        "before healing", "untreated", "tensile strength at 100 mm/min",
+    ):
+        assert parse(condition)[1] == StimulusType.NONE_PRISTINE, condition
+
+
+def test_rt_healing_is_not_merged_into_the_pristine_branch() -> None:
+    """The concrete harm of issue G: two same-kind values collapsed into one branch."""
+    gt = load_gold_suite()["PMC8434390"]
+    payload = {
+        "samples": [
+            {
+                "sample_id": "WPU1",
+                "sample_type": "neat",
+                "monomers": [{"abbreviation": "HDI", "mole_fraction": 3.5}],
+                "properties": [
+                    {"name": "tensile strength", "value": 13.75, "unit": "MPa", "condition": "pristine"},
+                    {"name": "tensile strength", "value": 3.26, "unit": "MPa", "condition": "room temperature for 24 h"},
+                ],
+            }
+        ]
+    }
+    adapted = PolyReaderAdapter().adapt_raw_output(
+        payload, {"paper_id": gt.paper_id, "doi": gt.doi, "title": gt.title, "year": 2021, "journal": "Polymers"}
+    )
+    branches = adapted.formulations[0].branches
+    assert len(branches) == 2, "pristine and RT healing must land in separate branches"
+    by_stim = {b.stimulus: b for b in branches}
+    assert set(by_stim) == {StimulusType.NONE_PRISTINE, StimulusType.ROOM_TEMPERATURE}
+    # Each branch carries exactly one tensile strength, not two.
+    for b in branches:
+        assert len(b.measurements) == 1
 
 
 def test_end_to_end_eval_runner(tmp_path: Path) -> None:
