@@ -11,3 +11,6 @@ HTPB,"hydroxyl-terminated polybutadiene",[*]CC=CC[*],OH,1000,4000,polydiene,Veri
 PPC,"poly(propylene carbonate) diol",[*]OC(C)COC(=O)[*],OH,1000,3000,polycarbonate,Verified CO2-based polycarbonate diol
 PGS,"poly(glycerol sebacate)",[*]OCC(O)COC(=O)CCCCCCCC(=O)[*],OH,1000,5000,polyester,Bioelastomer soft segment
 PGD,"poly(glycerol dodecanedioate)",[*]OCC(O)COC(=O)CCCCCCCCCC(=O)[*],OH,1000,5000,polyester,Bioelastomer soft segment
+ATBN,"amino-terminated liquid nitrile rubber|amine-terminated butadiene-acrylonitrile",[*]CC=CC[*]CC(C#N)[*],NH2,400,4000,nitrile_rubber,Verified amine-terminated oligomer for NIPU vitrimers (PMC7604760)
+P(THF-co-EO),"PET copolyether|poly(tetrahydrofuran)-co-(ethyleneoxide)|poly(tetrahydrofuran-co-ethylene oxide)",[*]CCCCOCCO[*],OH,1000,6000,polyether,Copolyether binder oligomer (disambiguated from poly(ethylene terephthalate))
+PEGDA,"poly(ethylene glycol) diacrylate|PEG diacrylate",[*]CCO[*],acrylate,250,4000,polyether,Verified diacrylate macromonomer for thiol-ene vitrimer networks

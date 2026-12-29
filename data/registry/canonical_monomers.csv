@@ -54,3 +54,19 @@ TREN,"tris(2-aminoethyl)amine",crosslinker,NCCN(CCN)CCN,3,none,Verified trifunct
 Dopamine,"DA|4-(2-aminoethyl)benzene-1,2-diol",dynamic_linker,NCCc1ccc(O)c(O)c1,1,hydrogen_bond,Verified catechol H-bond grafting monomer
 DGEBA,"bisphenol A diglycidyl ether|diglycidyl ether of bisphenol A",other_monomer,CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1,2,none,Verified epoxy prepolymer monomer
 HEMI,"M-E|N-hydroxyethyl maleimide|N-(2-hydroxyethyl)maleimide",dynamic_linker,O=C1C=CC(=O)N1CCO,1,diels_alder,Verified maleimide end-capping monomer for DA elastomers
+44ODA,"4,4'-ODA|4,4'-oxydianiline",chain_extender,Nc1ccc(Oc2ccc(N)cc2)cc1,2,none,Verified para-oxydianiline control diamine (disambiguated from 2,4-ODA)
+TETA,"triethylenetetramine",crosslinker,NCCNCCNCCN,4,hydrogen_bond,Verified tetrafunctional amine extender (2 primary + 2 secondary NH)
+EG,"ethylene glycol",chain_extender,OCCO,2,none,Verified standard diol chain extender
+BDM,"bis(2-hydroxyethyl) (1,3-phenylenebis(methylene))dicarbamate",chain_extender,O=C(NCc1cccc(CNC(=O)OCCO)c1)OCCO,2,hydrogen_bond,Custom carbamate-containing diol extender (PMC9101531)
+BDH,"bis(2-hydroxyethyl) (methylenebis(cyclohexane-4,1-diyl))dicarbamate",chain_extender,O=C(NC1CCC(CC2CCC(NC(=O)OCCO)CC2)CC1)OCCO,2,hydrogen_bond,Custom carbamate-containing diol extender (PMC9101531)
+DEA,"diethanolamine",dynamic_linker,OCCNCCO,3,hindered_urea,Verified trifunctional secondary-amine diol forming hindered urea crosslinks
+PDO,"1,5-pentanediol",chain_extender,OCCCCCO,2,none,Verified aliphatic diol chain extender
+HA,"n-hexylamine|hexylamine",other_monomer,CCCCCCN,1,none,Monofunctional amine decrosslinking agent for HUB networks
+HDA,"1,6-hexanediamine|hexamethylenediamine",chain_extender,NCCCCCCN,2,none,Difunctional amine chain extender / HUB decrosslinking agent
+Bcc,"bis(6-membered cyclic carbonate)",dynamic_linker,CCC1(COCC2(CC)COC(=O)OC2)COC(=O)OC1,2,transesterification,Custom di(trimethylolpropane)-derived cyclic carbonate NIPU crosslinker (PMC7604760)
+Curcumin,"diferuloylmethane",dynamic_linker,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,2,"phenol_carbamate|boronic_ester|hydrogen_bond",Verified bio-based phenolic beta-diketone dynamic chain extender
+IPDA,"isophorone diamine|isophoronediamine",chain_extender,CC1(C)CC(N)CC(C)(CN)C1,2,hydrogen_bond,Verified asymmetric alicyclic diamine extender
+DA_diol,"DA diol|BMI-FA Diels-Alder diol",dynamic_linker,O=C1C2C3C=CC(CO)(O3)C2C(=O)N1c1ccc(Cc2ccc(N3C(=O)C4C5C=CC(CO)(O5)C4C3=O)cc2)cc1,2,diels_alder,Verified furan-maleimide cycloaddition diol from BMI + 2 FA (PMC9414639)
+DT,"1,4-butanediol bis(thioglycolate)",chain_extender,O=C(CS)OCCCCOC(=O)CS,2,none,Verified dithiol monomer for thiol-ene Michael networks
+TT,"trimethylolpropane tris(3-mercaptopropionate)",crosslinker,CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS,3,none,Verified trithiol crosslinker for thiol-ene Michael networks
+BuOBrs,"butyl-4-bromobenzenesulfonate|butyl 4-bromobenzenesulfonate",dynamic_linker,CCCCOS(=O)(=O)c1ccc(Br)cc1,1,ionic_interaction,Verified sulfonium-forming S-transalkylation alkylating agent (PMC9969235)

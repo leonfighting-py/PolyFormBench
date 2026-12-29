@@ -16,17 +16,17 @@ from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit
 from scripts.run_eval import run_evaluation
 
 
-def test_all_15_gold_papers_pass_deterministic_verifier() -> None:
+def test_all_25_gold_papers_pass_deterministic_verifier() -> None:
     suite = load_gold_suite()
-    assert len(suite) == 15
+    assert len(suite) == 25
     ood_papers = [pid for pid, p in suite.items() if p.paper_level_ood]
-    assert set(ood_papers) == {"PMC13763815", "PMC7910491", "PMC13299447"}
+    assert set(ood_papers) == {"PMC13763815", "PMC11054932", "PMC7910491", "PMC13299447"}
     total_forms = sum(len(p.formulations) for p in suite.values())
     total_branches = sum(len(f.branches) for p in suite.values() for f in p.formulations)
     total_meas = sum(len(b.measurements) for p in suite.values() for f in p.formulations for b in f.branches)
-    assert total_forms == 66
-    assert total_branches == 100
-    assert total_meas == 252
+    assert total_forms == 122
+    assert total_branches == 200
+    assert total_meas == 524
 
     for pid, paper in suite.items():
         report = verify_paper(paper)
@@ -153,10 +153,11 @@ def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
     assert metrics.measurement_f1 > 0.2
 
 
-def test_all_three_ood_traps_penalize_naive_ingestion() -> None:
+def test_all_four_ood_traps_penalize_naive_ingestion() -> None:
     suite = load_gold_suite()
     trap_cases = [
         ("PMC13763815", "Imine WPU [96]", 12.8, "Materials", 2026),
+        ("PMC11054932", "Lignin-PDV-50", 50.9, "Polymers", 2024),
         ("PMC7910491", "Cartilage-PU-16", 52.3, "Nature Communications", 2021),
         ("PMC13299447", "PUG-II", 0.448, "Gels", 2026),
     ]

@@ -84,17 +84,18 @@ DYNAMIC_BOND_SMARTS: Dict[DynamicBondType, List[str]] = {
     DynamicBondType.HINDERED_UREA: [
         "[#7]-[#6](=O)-[#7]([#6])([#6])",  # bulky/hindered urea
         "[NX3H1][CX4]([CH3])([CH3])[CH3]", # tert-butylamine precursor
+        "[NX3H1]([CX4])[CX4]",             # secondary aliphatic amine precursor (e.g., DEA -> N,N-disubstituted HUB)
     ],
 }
 
-# Filler / nanomaterial / hydrogel keywords used for OOD scope consistency checks.
+# Filler / nanomaterial / hydrogel / ionogel keywords used for OOD scope consistency checks.
 OOD_FILLER_KEYWORDS: Tuple[str, ...] = (
     "cnt", "mwcnt", "swcnt", "graphene", "go", "rgo", "mxene",
     "cnc", "cnf", "nanocellulose", "al2o3", "sio2", "silica",
     "tio2", "ws2", "mos2", "moo2", "wo3", "tungsten oxide",
-    "silver nanowire", "agnw", "carbon fiber", "nanoparticle",
-    "nanosheet", "nanofiller", "clay", "montmorillonite", "hydrogel",
-    "organogel",
+    "silver nanowire", "agnw", "carbon fiber", "glass fiber",
+    "nanoparticle", "nanosheet", "nanofiller", "clay",
+    "montmorillonite", "hydrogel", "organogel", "ionogel",
 )
 
 

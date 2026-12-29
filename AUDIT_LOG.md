@@ -147,3 +147,35 @@
 - **Self-Audit Evaluator Bug Caught & Fixed:**
   - Extending OOD trap tests (`test_all_three_ood_traps_penalize_naive_ingestion`) revealed that when `len(gt.formulations) == 0` and a naive pipeline emitted a spurious formulation with 0 components, `_prf(0, 0, 0)` awarded `component_f1 = 1.0`. Fixed in `src/polyformbench/evaluator.py` so `comp_f1 = lineage_f1 = meas_f1 = 0.0` whenever `len(gt.formulations) == 0 and len(pred.formulations) > 0`.
 - **Verification:** `pytest -v` passed **11/11 tests in 4.53s**; `YouZhengwei-Lab` confirmed untouched.
+
+---
+
+## Entry 011 — M3 Gold Suite Expansion (15 → 25 Verified Primary-Text PMC CC-BY/OA Papers)
+- **Timestamp (UTC):** 2026-12-29T10:07Z
+- **Registry & SMARTS Extensions:**
+  - `src/polyformbench/registry.py`: Added secondary aliphatic amine precursor SMARTS `[NX3H1]([CX4])[CX4]` to `DYNAMIC_BOND_SMARTS[HINDERED_UREA]` (covering diethanolamine `DEA` forming hindered urea crosslinks in `PMC12894954`), and added `"glass fiber"` & `"ionogel"` to `OOD_FILLER_KEYWORDS`.
+  - `data/registry/canonical_monomers.csv`: Expanded from 55 to **71 RDKit-verified monomers** (+16: `44ODA`, `TETA`, `EG`, `BDM`, `BDH`, `DEA`, `PDO`, `HA`, `HDA`, `Bcc`, `Curcumin`, `IPDA`, `DA_diol`, `DT`, `TT`, `BuOBrs`). Custom monomer SMILES cross-verified via RDKit MW against experimental gravimetry (`BDM` 312.32, `Bcc` 302.32, `DA_diol` 554.56, `DT` 238.33, `TT` 398.57 g/mol).
+  - `data/registry/canonical_oligomers.csv`: Expanded from 12 to **15 canonical oligomers** (+3: `ATBN`, `P(THF-co-EO)`, `PEGDA`).
+- **Primary-Text Metadata Corrections Discovered vs Search-Snippet Candidate CSV:**
+  - `PMC9101531` uses custom carbamate-containing multi-H-bond extenders (`BDM`/`BDH`), not disulfides.
+  - `PMC7604760` is published in *Frontiers in Chemistry* (2020, CC BY 4.0), not *Nature Communications*.
+  - `PMC9969235` is published in *RSC Advances* (2023, CC BY 3.0), not *Chemical Science*.
+  - `PMC11054932` is a **review article** (*"Recyclable and Biobased Vitrimers for Carbon Fibre-Reinforced Composites—A Review"*) quoting secondary lignin-PDV acetal vitrimer numbers — reclassified cleanly as our 2nd `L4_ood_trap` review-article trap!
+- **10 New Audited Gold Papers Added (`data/gold/`):**
+  - **Batch C:**
+    1. `PMC7240400` (`L1_text_table`, *Polymers* 2020, Ortho/para disulfide + ultrasound WPU): 9 formulations (`P-0`, `P22-2..10`, `P44-2/4`, `44ODA` control `P44'-4`), 32 branches (pristine + 50 °C/37 °C 24 h + 1 h + **ultrasound** `P22-6` + hot-press reprocessing), 107 measurements (0 err, 0 warn).
+    2. `PMC9101531` (`L2_cross_si`, *Polymers* 2022, Carbamate multi-H-bond `BDM`/`BDH` + `EG-1.7` control): 8 formulations, 9 branches (incl. steel lap-shear adhesion up to 12.91 MPa), 21 measurements (0 err, 0 warn).
+    3. `PMC12894954` (`L3_multimodal_scheme_chart`, *Nat. Commun.* 2026, Hindered urea `PHD` + linear `PHP` + permanent `TEA` control `PHT` + decrosslinked `PHD-HA`/`PHD-HDA` + OOD upcycled `GF` & `CNT` composites): 9 formulations, 5 branches, 13 measurements (0 err, 0 warn).
+    4. `PMC7604760` (`L2_cross_si`, *Front. Chem.* 2020, Non-isocyanate PU transcarbonation vitrimer `PUE-1..5`): 5 formulations (`Bcc` + `ATBN`), 6 branches ($E_a=55.09$ kJ/mol, 85/100 °C healing), 8 measurements (0 err, 0 warn).
+    5. `PMC11054932` (`L4_ood_trap`, *Polymers* 2024, Vitrimer/CFRC Review-Article Trap): `paper_level_ood=True`, 0 formulations (0 err, 0 warn).
+  - **Batch D:**
+    6. `PMC6648753` (`L1_text_table`, *ACS Omega* 2019, Multi-temperature disulfide WPU `WPU-5..10` + `WPU-L` PPG-2000 + `WPU-C` control): 8 formulations, 27 branches (Table 6 70/75/80 °C dual stress & strain matrix + Table 5 DMA $T_g$ + Table 7 cohesive $E_a$), 55 measurements (0 err, 0 warn).
+    7. `PMC11701728` (`L3_multimodal_scheme_chart`, *Chem. Sci.* 2025, Curcumin phenol-carbamate + `BDBA` boronic ester CCAN elastomers): 6 formulations (`PICPU`, `PICB0.25/0.5/1.0PU`, `PCL-IPDI`, `PCL-IPDI-BDA`), 9 branches (dry RT vs **EtOH/H2O solvent-assisted** RT vs 70 °C thermal), 17 measurements (0 err, 0 warn).
+    8. `PMC9347211` (`L2_cross_si`, *RSC Adv.* 2022, Silk-inspired multi-H-bond `HM-PU1..3` with `IPDA`): 3 formulations, 2 branches, 6 measurements (0 err, 0 warn).
+    9. `PMC9414639` (`L1_text_table`, *Polymers* 2022, Mixed neat `PET-DA-PU` + 50 wt% `Al/Na2SO4` propellant composite): 2 formulations, 4 branches, 13 measurements (0 err, 0 warn). Disambiguates `"PET"` = `P(THF-co-EO)` copolyether ($M_n=4000$).
+    10. `PMC9969235` (`L1_text_table`, *RSC Adv.* 2023, Mixed neat S-transalkylation sulfonium vitrimers `PTE-BuOBrs1/2/5` + non-dynamic `PTE` + 50 wt% EMIM TFSI/Triflate OOD ionogels): 6 formulations, 6 branches (DSC $T_g$ + DMA $T_\alpha$ + $E_a$ + gel content), 32 measurements (0 err, 0 warn).
+- **Aggregate Suite Statistics (25 Papers):**
+  - **122 formulations**, **200 treatment branches**, **524 protocol-disambiguated measurements**, **0 hard verifier errors**, **2 expected hot-press warnings**.
+  - Tier distribution: 7 `L1_text_table`, 12 `L2_cross_si`, 2 `L3_multimodal_scheme_chart`, 4 `L4_ood_trap` (+ 5 same-paper mixed neat+OOD composite/ionogel papers).
+  - All 25 human audit sign-off sheets generated under `data/gold/audit_sheets/`.
+- **Verification:** `pytest -v` passed **11/11 tests in 6.05s**; `YouZhengwei-Lab` confirmed clean.
