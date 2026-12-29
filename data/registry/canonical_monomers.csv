@@ -1,0 +1,37 @@
+canonical_id,aliases,role,smiles,functionality,dynamic_bonds,audit_note
+MDI,"4,4'-MDI|4,4'-diphenylmethane diisocyanate",isocyanate,O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1,2,none,Verified standard monomer
+TDI,"2,4-TDI|toluene diisocyanate",isocyanate,Cc1ccc(N=C=O)cc1N=C=O,2,none,Verified 2,4-TDI isomer
+IPDI,"isophorone diisocyanate",isocyanate,CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1,2,none,Verified standard monomer
+HDI,"1,6-hexamethylene diisocyanate",isocyanate,O=C=NCCCCCCN=C=O,2,none,Verified standard monomer
+HMDI,"H12MDI|H₁₂MDI|dicyclohexylmethane 4,4'-diisocyanate",isocyanate,O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1,2,none,Fixed ring-methylene connectivity vs historical dict
+PDI,"1,4-phenylene diisocyanate",isocyanate,O=C=Nc1ccc(N=C=O)cc1,2,none,Corrected aromatic PDI structure
+Tri-HDI,"tri-HDI|HT-100|HDI trimer|Desmodur N3300",isocyanate,O=C=NCCCCCCN1C(=O)N(CCCCCCN=C=O)C(=O)N(CCCCCCN=C=O)C1=O,3,none,Fixed isocyanurate ring connectivity bug from historical dict
+BDO,"1,4-BDO|BD|1,4-butanediol",chain_extender,OCCCCO,2,none,Verified standard diol
+HDO,"1,6-HDO|1,6-hexanediol",chain_extender,OCCCCCCO,2,none,Verified standard diol
+DMPA,"2,2-bis(hydroxymethyl)propionic acid",hydrophilic_monomer,CC(CO)(CO)C(=O)O,2,none,Fixed extra methylene bug from historical dict
+DMBA,"2,2-bis(hydroxymethyl)butyric acid",hydrophilic_monomer,CCC(CO)(CO)C(=O)O,2,none,Verified WPU hydrophilic monomer
+TMP,"trimethylolpropane",crosslinker,CCC(CO)(CO)CO,3,none,Verified trifunctional crosslinker
+TEA,"triethanolamine",crosslinker,OCCN(CCO)CCO,3,none,Verified trifunctional crosslinker
+Glycerol,"glycerin",crosslinker,OCC(O)CO,3,none,Verified bio-based triol crosslinker
+MDA,"4,4'-methylenedianiline",chain_extender,Nc1ccc(Cc2ccc(N)cc2)cc1,2,none,Verified diamine extender
+HEDS,"2,2'-dithiodiethanol|2-hydroxyethyl disulfide|BHEDS",dynamic_linker,OCCSSCCO,2,disulfide,Verified aliphatic disulfide diol
+HPDS,"3,3'-dithiodipropanol",dynamic_linker,OCCCSSCCCO,2,disulfide,Verified disulfide diol
+DHDPD,"DHDDS|HPS|4,4'-dihydroxydiphenyl disulfide|bis(4-hydroxyphenyl) disulfide",dynamic_linker,Oc1ccc(SSc2ccc(O)cc2)cc1,2,disulfide,Fixed broken fragment/radical SMILES from raw table
+DTDA,"4-AFD|4,4'-diaminodiphenyl disulfide|2-AFD|APDS",dynamic_linker,Nc1ccc(SSc2ccc(N)cc2)cc1,2,disulfide,Removed Excel drag-fill artifacts 5-AFD..9-AFD
+2-DTDA,"2,2'-diaminodiphenyl disulfide",dynamic_linker,Nc1ccccc1SSc1ccccc1N,2,disulfide,Verified ortho-isomer aromatic disulfide
+DTSA,"2,2'-dithiosalicylic acid|2,2'-dithiobenzoic acid",dynamic_linker,O=C(O)c1ccccc1SSc1ccccc1C(=O)O,2,disulfide,Fixed wrong mapping to DTDA in historical dict
+Cystamine,"T-SS|2,2'-dithiobis(ethylamine)",dynamic_linker,NCCSSCCN,2,disulfide,Verified aliphatic disulfide diamine
+FA,"FAm|furfuryl alcohol",dynamic_linker,OCc1ccco1,1,diels_alder,Verified furan diene monomer
+FGE,"furfuryl glycidyl ether",dynamic_linker,c1cc(COCC2CO2)oc1,1,diels_alder,Verified furfuryl glycidyl ether epoxide structure
+BMI,"4,4'-bismaleimidodiphenylmethane|BDM",dynamic_linker,O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1,2,diels_alder,Fixed corrupted aliphatic-lactam SMILES from historical dict
+DMG,"dimethylglyoxime|diacetyl dioxime",dynamic_linker,CC(=NO)C(C)=NO,2,oxime_urethane,Verified oxime-carbamate dynamic linker
+AGM,"6-methyl-1,3,5-triazine-2,4-diamine|acetoguanamine",chain_extender,Cc1nc(N)nc(N)n1,2,hydrogen_bond,Verified multi-H-bond triazine extender
+BDBA,"1,4-phenylenediboronic acid|BDB",dynamic_linker,OB(O)c1ccc(B(O)O)cc1,4,boronic_ester,Verified diboronic acid linker
+PBA_acid,"phenylboronic acid",dynamic_linker,OB(O)c1ccccc1,2,boronic_ester,Disambiguated from PBA oligomer
+BoricAcid,"B(OH)3|boric acid",dynamic_linker,OB(O)O,3,boronic_ester,Verified inorganic boronate crosslinker
+2-FPBA,"2-formylphenylboronic acid",dynamic_linker,O=Cc1ccccc1B(O)O,2,"boronic_ester|imine_schiff_base",Verified dual-dynamic monomer
+Vanillin,"4-hydroxy-3-methoxybenzaldehyde",dynamic_linker,COc1cc(C=O)ccc1O,1,imine_schiff_base,Verified bio-based aldehyde for imine PU
+EDA,"ethylenediamine",chain_extender,NCCN,2,none,Verified diamine monomer
+2-HEA,"2-hydroxyethyl acrylate|HEA",other_monomer,C=CC(=O)OCCO,1,none,Removed Excel drag-fill artifacts 3-HEA..5-HEA
+HEMA,"2-hydroxyethyl methacrylate",other_monomer,C=C(C)C(=O)OCCO,1,none,Verified acrylate monomer
+BHET,"bis(2-hydroxyethyl) terephthalate",chain_extender,O=C(OCCO)c1ccc(C(=O)OCCO)cc1,2,transesterification,Verified PET upcycling monomer
