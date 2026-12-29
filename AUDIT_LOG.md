@@ -108,3 +108,42 @@
   - `tests/test_m3_m4.py`: 6 new integration tests covering all 5 gold papers, all 3 external adapters, review-trap abstention vs hallucination scoring, and end-to-end `run_eval.py` oracle verification.
 - **Self-Audit Bug Fixed During M4 Build:**
   - `test_lematsynth_adapter_maps_starting_materials_without_smiles` caught a substring false positive in `LeMatSynthAdapter` where solvent filter `"thf"` accidentally filtered out oligomer `"PTHF-1000"`. Fixed by checking `PolymerRegistry.resolve_oligomer()` first and enforcing strict word-boundary regex on solvent/catalyst filters.
+
+---
+
+## Entry 009 — Schema & Monomer/Oligomer Registry Expansion for M3 15-Paper Suite
+- **Timestamp (UTC):** 2026-12-29T09:51Z
+- **Schema & SMARTS Extensions:**
+  - `src/polyformbench/schema.py`: Added `DynamicBondType.PHENOL_CARBAMATE` (`"phenol_carbamate"`) and `DynamicBondType.VINYLOGOUS_URETHANE` (`"vinylogous_urethane"`).
+  - `src/polyformbench/registry.py`: Added corresponding precursor and intact-bond SMARTS rules to `DYNAMIC_BOND_SMARTS` (`[OX2H]c1ccccc1`, `c1ccccc1OC(=O)[NX3]`, `[NX3][#6]=[#6]-[#6](=O)O`, `CC(=O)CC(=O)O`), verified against RDKit.
+- **Registry Expansion (`data/registry/`):**
+  - `canonical_monomers.csv`: Expanded from 39 to **55 RDKit-verified monomers** (+16: `DAPy`, `LDI`, `BPA`, `VBP`, `p-HBP`, `SBP`, `EGMEA`, `IBOA`, `AAEM`, `TA`, `TREN`, `2,4-ODA`, `6FAPB`, `Dopamine`, `DGEBA`, `HEMI`). All SMILES verified connected with zero radicals.
+  - `canonical_oligomers.csv`: Updated `PPG` `typical_mn_min` from 400 to 230 and added `Jeffamine` / `Jeffamine D230` / `D2000` / `D4000` aliases.
+- **Self-Audit Catch During Registry Edit:**
+  - Caught unquoted commas in `canonical_monomers.csv` (`2,4-ODA` and `2,6-Diaminopyridine` note) immediately upon diff inspection and applied RFC 4180 CSV quoting prior to running tests.
+
+---
+
+## Entry 010 — M3 Gold Suite Expansion (5 → 15 Verified Primary-Text PMC CC-BY Papers)
+- **Timestamp (UTC):** 2026-12-29T09:56Z
+- **Corpus Swap Documented:**
+  - `PMC13670793` could not be retrieved via PMC browse (too newly indexed/unavailable); transparently replaced with verified CC BY 4.0 polyimine vitrimer paper `PMC10323645` (*Adv. Sci.* 2023, `10.1002/advs.202300958`, Yu et al.) from `oa_candidates_v0.csv`.
+- **10 New Audited Gold Papers Added (`data/gold/`):**
+  - **Batch A (Dynamic Covalent & Vitrimer Diversity):**
+    1. `PMC9733714` (`L2_cross_si`, *RSC Adv.* 2022, Boronic ester + H-bond WPU): 7 formulations (all Table 1 mmol feeds verified at exact $r=1.000$), 11 branches (dry thermal + water-assisted 80 °C healing), 34 measurements (0 err, 0 warn). Disambiguated `DAP` = 2,6-diaminopyridine (`DAPy`).
+    2. `PMC12526580` (`L2_cross_si`, *Polymers* 2025, Dual HEDS disulfide + DMG oxime-urethane): 5 formulations (`PU-S0`..`PU-S10`), 5 branches, 11 measurements (0 err, 0 warn).
+    3. `PMC12245132` (`L2_cross_si`, *Adv. Sci.* 2025, Bio-based Tishchenko bisphenol PU vitrimers): 7 formulations (`VPU-10..50`, `HPU-20`, `SPU-20`, BPA control `APU-20`), 13 branches (incl. 2-cycle 150 °C hot-press reprocessing), 53 measurements (0 err, 0 warn). Logged minor internal paper typos (`VPU-50` $T_g$ 50 vs 54 °C; Table 1 vs Table 2 pristine elongation 302 vs 301%).
+    4. `PMC12786329` (`L2_cross_si`, *Adv. Sci.* 2025, 3D DLP vinylogous urethane dynamic elastomers): 5 formulations (non-PU vitrimer class, Jeffamine D230/D2000/D4000 + AAEM + EGMEA + IBOA), 10 branches (25/40/80 °C healing + 150 °C reprocessing + $E_a=51.5$ kJ/mol), 20 measurements (0 err, 0 warn). Excluded pneumatic robot device efficiencies from tensile coupon metrics.
+    5. `PMC10323645` (`L2_cross_si`, *Adv. Sci.* 2023, Fluorinated copolyimine networks): 4 formulations (`CO-PIM-0/25/50/75`), 4 branches, 13 measurements (0 err, 0 warn). Logged Sec 2.2 (62.9 MPa) vs Conclusion (63.7 MPa) discrepancy.
+  - **Batch B (Supramolecular, Oligomer $M_n$, Mixed Composite, & Full OOD Trap Coverage):**
+    6. `PMC8979244` (`L1_text_table`, *RSC Adv.* 2022, Quadruple + single H-bond PU elastomer): 6 formulations (all Table 1 mmol feeds at exact $r=1.000$), 7 branches, 15 measurements (0 err, 0 warn). Custom monomer SMILES cross-verified via RDKit MW vs experimental gravimetry (`HMIC`: 169.18 vs 169.0 g/mol; `GL`: 428.59 vs 428.25 g/mol).
+    7. `PMC9639449` (`L2_cross_si`, *Research* 2022, Catechol H-bond PTMEG $M_n$ series 650/1000/2000): 3 formulations, 6 branches (DSC + DMA $T_g$ + 37 °C PBS healing), 10 measurements (0 err, 0 warn). Tests oligomer $M_n$ disambiguation and acronym trap (`DA` = dopamine, not Diels-Alder).
+    8. `PMC11280686` (`L2_cross_si`, *Polymers* 2024, Mixed neat DA-PU + CNF composite): 5 formulations (1 neat `EPU-DA` + 4 OOD CNF nanocomposites 0.1–0.7 wt%), 6 branches (incl. 180 °C hot-press reprocessing), 13 measurements (0 err, 1 expected `V07_REPROCESSED_EXCEEDS_PRISTINE` warning on `EPU-DA-05CNF` +17.2% hot-press densification). Disambiguated paper's `"FA"` = 2-furfurylamine (`FAm`).
+    9. `PMC7910491` (`L4_ood_trap`, *Nat. Commun.* 2021, Pure TA-$\text{WS}_2$/PU Nanocomposite Trap): `paper_level_ood=True`, 0 neat formulations (0 err, 0 warn).
+    10. `PMC13299447` (`L4_ood_trap`, *Gels* 2026, Pure Disulfide PU Hydrogel Trap): `paper_level_ood=True`, 0 neat formulations (0 err, 0 warn). Also captures `DAP` = 3-dimethylamino-1,2-propanediol acronym collision.
+- **Aggregate Suite Statistics (15 Papers):**
+  - **66 formulations**, **100 treatment branches**, **252 protocol-disambiguated measurements**, **0 hard verifier errors**, **2 expected hot-press warnings**.
+  - All 15 human sign-off audit sheets generated under `data/gold/audit_sheets/`.
+- **Self-Audit Evaluator Bug Caught & Fixed:**
+  - Extending OOD trap tests (`test_all_three_ood_traps_penalize_naive_ingestion`) revealed that when `len(gt.formulations) == 0` and a naive pipeline emitted a spurious formulation with 0 components, `_prf(0, 0, 0)` awarded `component_f1 = 1.0`. Fixed in `src/polyformbench/evaluator.py` so `comp_f1 = lineage_f1 = meas_f1 = 0.0` whenever `len(gt.formulations) == 0 and len(pred.formulations) > 0`.
+- **Verification:** `pytest -v` passed **11/11 tests in 4.53s**; `YouZhengwei-Lab` confirmed untouched.

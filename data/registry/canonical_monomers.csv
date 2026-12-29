@@ -38,3 +38,19 @@ EDA,"ethylenediamine",chain_extender,NCCN,2,none,Verified diamine monomer
 2-HEA,"2-hydroxyethyl acrylate|HEA",other_monomer,C=CC(=O)OCCO,1,none,Removed Excel drag-fill artifacts 3-HEA..5-HEA
 HEMA,"2-hydroxyethyl methacrylate",other_monomer,C=C(C)C(=O)OCCO,1,none,Verified acrylate monomer
 BHET,"bis(2-hydroxyethyl) terephthalate",chain_extender,O=C(OCCO)c1ccc(C(=O)OCCO)cc1,2,transesterification,Verified PET upcycling monomer
+DAPy,"2,6-diaminopyridine|2,6-DAP",chain_extender,Nc1cccc(N)n1,2,hydrogen_bond,"2,6-Diaminopyridine H-bond extender (disambiguated from 3-dimethylamino-1,2-propanediol)"
+LDI,"lysine diisocyanate|L-lysine ethyl ester diisocyanate|ethyl 2,6-diisocyanatohexanoate",isocyanate,CCOC(=O)C(CCCCN=C=O)N=C=O,2,none,Verified bio-based lysine diisocyanate
+BPA,"bisphenol A",dynamic_linker,CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,2,phenol_carbamate,Verified petroleum bisphenol control
+VBP,"vanillin-based bisphenol|4-hydroxy-3-methoxybenzyl 4-hydroxy-3-methoxybenzoate",dynamic_linker,COc1cc(COC(=O)c2ccc(O)c(OC)c2)ccc1O,2,phenol_carbamate,Custom Tishchenko bio-based bisphenol (PMC12245132)
+p-HBP,"p-hydroxybenzaldehyde-based bisphenol|4-hydroxybenzyl 4-hydroxybenzoate",dynamic_linker,O=C(OCc1ccc(O)cc1)c1ccc(O)cc1,2,phenol_carbamate,Custom Tishchenko bio-based bisphenol (PMC12245132)
+SBP,"syringaldehyde-based bisphenol|4-hydroxy-3,5-dimethoxybenzyl 4-hydroxy-3,5-dimethoxybenzoate",dynamic_linker,COc1cc(COC(=O)c2cc(OC)c(O)c(OC)c2)cc(OC)c1O,2,phenol_carbamate,Custom Tishchenko bio-based bisphenol (PMC12245132)
+EGMEA,"ethylene glycol methyl ether acrylate|2-methoxyethyl acrylate",other_monomer,C=CC(=O)OCCOC,1,none,Verified DLP soft acrylate monomer
+IBOA,"isobornyl acrylate",other_monomer,C=CC(=O)OC1CC2CCC1(C)C2(C)C,1,none,Verified DLP rigid acrylate monomer
+AAEM,"2-(acetoacetoxy)ethyl methacrylate|acetoacetoxyethyl methacrylate",dynamic_linker,C=C(C)C(=O)OCCOC(=O)CC(C)=O,1,vinylogous_urethane,Verified acetoacetate precursor for vinylogous urethane crosslinkers
+TA,"terephthalaldehyde|benzene-1,4-dicarboxaldehyde",dynamic_linker,O=Cc1ccc(C=O)cc1,2,imine_schiff_base,Verified aromatic dialdehyde for polyimine networks
+TREN,"tris(2-aminoethyl)amine",crosslinker,NCCN(CCN)CCN,3,none,Verified trifunctional polyamine crosslinker
+"2,4-ODA","4-phenyl ether-1,3-diamine|2,4-diaminodiphenyl ether|4-phenoxybenzene-1,3-diamine",chain_extender,Nc1ccc(Oc2ccccc2)c(N)c1,2,none,Verified asymmetric aromatic diamine monomer
+6FAPB,"1,4-bis(4-amino-2-trifluoromethylphenoxy)benzene",chain_extender,Nc1ccc(Oc2ccc(Oc3ccc(N)cc3C(F)(F)F)cc2)c(C(F)(F)F)c1,2,none,Verified fluorinated aromatic diamine monomer
+Dopamine,"DA|4-(2-aminoethyl)benzene-1,2-diol",dynamic_linker,NCCc1ccc(O)c(O)c1,1,hydrogen_bond,Verified catechol H-bond grafting monomer
+DGEBA,"bisphenol A diglycidyl ether|diglycidyl ether of bisphenol A",other_monomer,CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1,2,none,Verified epoxy prepolymer monomer
+HEMI,"M-E|N-hydroxyethyl maleimide|N-(2-hydroxyethyl)maleimide",dynamic_linker,O=C1C=CC(=O)N1CCO,1,diels_alder,Verified maleimide end-capping monomer for DA elastomers

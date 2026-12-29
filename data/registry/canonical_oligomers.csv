@@ -1,7 +1,7 @@
 canonical_id,aliases,repeat_unit_psmiles,default_end_group,typical_mn_min,typical_mn_max,polymer_class,audit_note
 PTMG,"PTMEG|PTHF|polytetramethylene ether glycol|polytetrahydrofuran",[*]CCCCO[*],OH,650,3000,polyether,Separated from BDO small-molecule SMILES
 PEG,"PEO|poly(ethylene glycol)|polyethylene glycol",[*]CCO[*],OH,400,10000,polyether,Separated from diethylene glycol
-PPG,"poly(propylene glycol)|polypropylene glycol",[*]CC(C)O[*],OH,400,4000,polyether,Verified polyether diol repeat unit
+PPG,"poly(propylene glycol)|polypropylene glycol|Jeffamine|Jeffamine D230|Jeffamine D2000|Jeffamine D4000",[*]CC(C)O[*],OH,230,4000,polyether,Verified polyether diol/diamine repeat unit
 PCL,"PCLD|PCL-diol|polycaprolactone diol|poly(epsilon-caprolactone)",[*]CCCCCC(=O)O[*],OH,500,4000,polyester,Separated from single ester fragment
 PBA,"poly(butylene adipate) diol|PBA-diol",[*]OCCCCOC(=O)CCCCC(=O)[*],OH,1000,3000,polyester,Disambiguated from phenylboronic acid
 PHDA,"poly(1,6-hexanediol adipate) diol",[*]OCCCCCCOC(=O)CCCCC(=O)[*],OH,1000,3000,polyester,Verified polyester diol repeat unit

@@ -220,9 +220,14 @@ def evaluate_paper(
             )
             meas_tp += m_tp
 
-    _, _, comp_f1 = _prf(comp_tp, comp_pred_n, comp_gt_n)
-    _, _, lineage_f1 = _prf(branch_tp, branch_pred_n, branch_gt_n)
-    _, _, meas_f1 = _prf(meas_tp, meas_pred_n, meas_gt_n)
+    if len(gt.formulations) == 0 and len(pred.formulations) > 0:
+        comp_f1 = 0.0
+        lineage_f1 = 0.0
+        meas_f1 = 0.0
+    else:
+        _, _, comp_f1 = _prf(comp_tp, comp_pred_n, comp_gt_n)
+        _, _, lineage_f1 = _prf(branch_tp, branch_pred_n, branch_gt_n)
+        _, _, meas_f1 = _prf(meas_tp, meas_pred_n, meas_gt_n)
 
     # OOD scope accuracy on paper-level OOD traps or matched formulations
     if gt.paper_level_ood:

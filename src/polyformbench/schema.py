@@ -32,6 +32,8 @@ class DynamicBondType(str, Enum):
     IMINE_SCHIFF_BASE = "imine_schiff_base"
     ACYLHYDRAZONE = "acylhydrazone"
     OXIME_URETHANE = "oxime_urethane"
+    PHENOL_CARBAMATE = "phenol_carbamate"
+    VINYLOGOUS_URETHANE = "vinylogous_urethane"
     HINDERED_UREA = "hindered_urea"
     TRANSESTERIFICATION = "transesterification"
     ACETAL = "acetal"

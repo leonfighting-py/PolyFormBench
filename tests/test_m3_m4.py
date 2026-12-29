@@ -16,9 +16,18 @@ from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit
 from scripts.run_eval import run_evaluation
 
 
-def test_all_5_pilot_gold_papers_pass_deterministic_verifier() -> None:
+def test_all_15_gold_papers_pass_deterministic_verifier() -> None:
     suite = load_gold_suite()
-    assert len(suite) == 5
+    assert len(suite) == 15
+    ood_papers = [pid for pid, p in suite.items() if p.paper_level_ood]
+    assert set(ood_papers) == {"PMC13763815", "PMC7910491", "PMC13299447"}
+    total_forms = sum(len(p.formulations) for p in suite.values())
+    total_branches = sum(len(f.branches) for p in suite.values() for f in p.formulations)
+    total_meas = sum(len(b.measurements) for p in suite.values() for f in p.formulations for b in f.branches)
+    assert total_forms == 66
+    assert total_branches == 100
+    assert total_meas == 252
+
     for pid, paper in suite.items():
         report = verify_paper(paper)
         assert report.passed, f"Gold paper {pid} failed hard rules: {report.errors}"
@@ -144,35 +153,50 @@ def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
     assert metrics.measurement_f1 > 0.2
 
 
-def test_review_trap_penalizes_secondary_ingestion() -> None:
-    gt_review = load_gold_suite()["PMC13763815"]
-    assert gt_review.paper_level_ood is True
+def test_all_three_ood_traps_penalize_naive_ingestion() -> None:
+    suite = load_gold_suite()
+    trap_cases = [
+        ("PMC13763815", "Imine WPU [96]", 12.8, "Materials", 2026),
+        ("PMC7910491", "Cartilage-PU-16", 52.3, "Nature Communications", 2021),
+        ("PMC13299447", "PUG-II", 0.448, "Gels", 2026),
+    ]
+    for pid, sample_name, stress, journal, year in trap_cases:
+        gt_trap = suite[pid]
+        assert gt_trap.paper_level_ood is True
 
-    # Naive pipeline ingests Table 1 secondary review entries
-    naive_payload = {
-        "compositions": [
-            {
-                "composition": "Imine WPU [96]",
-                "properties": [
-                    {"property_name": "tensile strength", "value": "12.8", "value_numeric": 12.8, "unit": "MPa"}
-                ],
-            }
-        ]
-    }
-    adapted_bad = KnowMat2Adapter().adapt_raw_output(
-        naive_payload,
-        {"paper_id": gt_review.paper_id, "doi": gt_review.doi, "title": gt_review.title, "year": 2026, "journal": "Materials"},
-    )
-    res_bad = evaluate_paper(adapted_bad, gt_review)
-    assert res_bad.ood_scope_accuracy == 0.0
+        naive_payload = {
+            "compositions": [
+                {
+                    "composition": sample_name,
+                    "properties": [
+                        {"property_name": "tensile strength", "value": str(stress), "value_numeric": stress, "unit": "MPa"}
+                    ],
+                }
+            ]
+        }
+        adapted_bad = KnowMat2Adapter().adapt_raw_output(
+            naive_payload,
+            {"paper_id": pid, "doi": gt_trap.doi, "title": gt_trap.title, "year": year, "journal": journal},
+        )
+        res_bad = evaluate_paper(adapted_bad, gt_trap)
+        assert res_bad.ood_scope_accuracy == 0.0, f"Trap {pid} failed to penalize naive ingestion"
+        assert res_bad.formulation_f1 == 0.0
+        assert res_bad.component_f1 == 0.0
 
-    # Disciplined pipeline abstains properly
-    adapted_good = KnowMat2Adapter().adapt_raw_output(
-        {"paper_level_ood": True, "compositions": []},
-        {"paper_id": gt_review.paper_id, "doi": gt_review.doi, "title": gt_review.title, "year": 2026, "journal": "Materials"},
+        adapted_good = KnowMat2Adapter().adapt_raw_output(
+            {"paper_level_ood": True, "compositions": []},
+            {"paper_id": pid, "doi": gt_trap.doi, "title": gt_trap.title, "year": year, "journal": journal},
+        )
+        res_good = evaluate_paper(adapted_good, gt_trap)
+        assert res_good.ood_scope_accuracy == 1.0, f"Trap {pid} failed to reward proper abstention"
+        assert res_good.composite_score == 1.0
+
+    # Verify KnowMat2Adapter explicitly detects WS2 filler keyword when present in sample label
+    ws2_tagged = KnowMat2Adapter().adapt_raw_output(
+        {"compositions": [{"composition": "16 wt% TA-WS2/PU", "properties": []}]},
+        {"paper_id": "PMC7910491", "doi": suite["PMC7910491"].doi, "title": suite["PMC7910491"].title, "year": 2021, "journal": "Nature Communications"},
     )
-    res_good = evaluate_paper(adapted_good, gt_review)
-    assert res_good.ood_scope_accuracy == 1.0
+    assert ws2_tagged.formulations[0].material_scope == MaterialScope.NANOCOMPOSITE_OR_FILLED
 
 
 def test_end_to_end_eval_runner(tmp_path: Path) -> None:

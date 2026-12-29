@@ -69,6 +69,14 @@ DYNAMIC_BOND_SMARTS: Dict[DynamicBondType, List[str]] = {
     DynamicBondType.OXIME_URETHANE: [
         "[#6]=[#7]-[#8]",           # oxime C=N-O(H) or oxime-carbamate
     ],
+    DynamicBondType.PHENOL_CARBAMATE: [
+        "[OX2H]c1ccccc1",           # phenolic hydroxyl precursor (pairs with isocyanate)
+        "c1ccccc1OC(=O)[NX3]",      # intact phenol-carbamate bond
+    ],
+    DynamicBondType.VINYLOGOUS_URETHANE: [
+        "[NX3][#6]=[#6]-[#6](=O)O", # intact vinylogous urethane / enaminone ester
+        "CC(=O)CC(=O)O",            # acetoacetate precursor (e.g., AAEM, pairs with amine)
+    ],
     DynamicBondType.ACYLHYDRAZONE: [
         "[#6](=O)-[#7]-[#7]=[#6]",  # intact acylhydrazone
         "[#6](=O)-[#7]-[#7]",       # hydrazide precursor
