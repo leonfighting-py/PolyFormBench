@@ -2,6 +2,18 @@
 
 > **Purpose:** Chronological, verifiable log of every decision, dataset audit, chemical correction, code module, and test execution performed during the construction of `PolyFormBench`. Every entry records *what was done*, *why*, *artifacts affected*, and *verification status*.
 
+> **Read this before citing Entries 001–005.**
+> Those five entries were written at the end of a single automated build session; their
+> timestamps (05:22Z → 05:29Z, ~7 minutes) are the *log-writing* times, not the working
+> times, and must not be read as evidence of how long the work took. Two specific claims in
+> them were later found to be false and are corrected in Entry 006:
+> (a) Entry 005's statement that the manifest validator was hardened against silent CSV
+> column shifts — five rows were still shifted; and (b) the "100% CC-BY" framing of the
+> corpus — only 27 of 43 rows are CC BY.
+> Entries 001–005 are kept unedited as the original record; where they are wrong, Entry 006
+> states the correction. Independent verification of the related-work citations in Entry 002
+> (venues, arXiv IDs, author attributions) is still **outstanding**.
+
 ---
 
 ## Entry 001 — Project Inception & Repository Isolation
@@ -70,3 +82,206 @@
   - `src/polyformbench/adapters/base.py` & `docs/BASELINE_PIPELINES.md`: Fair, deterministic adapter contract (`BasePipelineAdapter`, `ExtractionRunResult`, `NativePolyFormAdapter`) and evaluation plan for `PolyReader`, `KnowMat2`, `LeMat-Synth`, `LitXBench`-style code extraction, and modality ablations.
 - **Self-Audit Correction Logged During M2 Build:**
   - `curate_oa_corpus.py` detected a column shift on `PFB-003` (missing `evidence_tier_est` value). Fixed row to `L1_text_table` and added strict allowed-set assertions in `curate_oa_corpus.py` to prevent future silent CSV shifts.
+
+---
+
+## Entry 006 — Independent M1/M2 Audit, Defect Fixes & Corpus Re-verification
+
+- **Timestamp (UTC):** 2026-12-29T06:08Z (audit run in a clean environment: Python 3.11.1,
+  `pydantic 2.14.2`, `scipy 1.17.1`, `rdkit 2026.09.3`).
+- **Scope:** M1 (schema / registry / verifier / evaluator) and M2 (corpus manifest) only.
+  M3 (gold annotation) and M4 (baseline runs) were explicitly out of scope.
+- **Method:** cloned the repository, read every module, executed the existing test suite,
+  then probed the evaluator and verifier with adversarial inputs (null pipeline, silent
+  abstention, provenance stripping, wrong/missing SMILES, branch collapse, OOD mislabel).
+  Corpus metadata was re-verified row by row against Europe PMC (`isOpenAccess`, `license`,
+  `journalInfo`, `pubYear`, `abstractText`) and Crossref (DOIs, licenses), and every claimed
+  dynamic-bond class was audited against the paper's title + abstract.
+
+### 6.1 Scoring defects found and fixed (M1)
+
+| # | Defect | Evidence before fix | Fix |
+|---|---|---|---|
+| 1 | `ood_scope_accuracy` had **weight 0** in the composite | `composite = .15 form + .25 comp + .20 lineage + .25 meas + .15 validity` | new 7-axis weighting (see README) with OOD at 0.12 and provenance at 0.10 |
+| 2 | Provenance was **not scored at all** | stripping every anchor still gave `composite = 1.0` | added GT-anchored `provenance_recall` (weight 0.10); stripping now costs 0.10 |
+| 3 | A null pipeline earned a floor score | empty prediction on an in-scope paper: `validity = 1.0`, `composite = 0.15` | validity is now GT-anchored (`matched ∧ hard-rule-pass / n_gt`); null pipeline scores `0.0` |
+| 4 | Silent emptiness on an L4 trap scored a **perfect 1.0** | empty prediction on the review trap: `composite = 1.0` | declared rejection (`abstained` / `paper_level_ood`) is required; undeclared empty output scores `0.273`, fabrication scores `0.0` |
+| 5 | Hiding SMILES beat reporting a wrong SMILES | right name + wrong SMILES `0.875` < right name + no SMILES `0.925` | explicit structure tri-state (`match` 1.0 / `name_only` 0.8 / `wrong_structure` 0.35 / `mismatch` 0.0) |
+| 6 | Degenerate empty-vs-empty axes defaulted to 1.0 and polluted macro-averages | trap paper reported `formulation_f1 = 1.0` | non-applicable axes are excluded from the composite, reported as `0.0`, and skipped by `aggregate_benchmark_metrics` |
+| 7 | Missing RDKit silently disabled V01/V02/V04 and made `canonicalize_smiles` return the raw string | `_match_smarts` returned `True` without RDKit | RDKit is now a hard dependency; new `V00_RDKIT_UNAVAILABLE` hard error; `canonicalize_smiles` raises instead of falling back |
+
+Measured before → after composite on the same fixtures:
+
+| Scenario | Before | After |
+|---|---|---|
+| perfect prediction | 1.000 | 1.000 |
+| null pipeline, in-scope paper | 0.150 | **0.000** |
+| undeclared empty output, L4 trap | 1.000 | **0.273** |
+| fabrication on L4 trap | 0.150 | **0.000** |
+| all provenance stripped | 1.000 | **0.900** |
+| OOD scope mislabel only | 0.925 | **0.890** |
+| right name + wrong SMILES | 0.875 | 0.924 (still below the omitted-structure case, 0.942) |
+
+### 6.2 Verifier defects found and fixed (M1)
+
+1. **7 of the 15 non-`none` dynamic-bond types had no structural check at all** (8 of the
+   16 enum members counting `none`), including `hydrogen_bond` — the most frequent class in
+   the corpus (14 rows) — so V04 was a no-op for it. Added structural
+   policies for every enum member: OR-patterns (`DYNAMIC_BOND_SMARTS`) plus AND-groups
+   (`DYNAMIC_BOND_SMARTS_ALL`) for mechanisms needing two complementary motifs
+   (H-bond donor+acceptor, ester+alcohol, carbonate+hydroxyl, metal+donor, cation+anion,
+   carbonyl+alcohol, β-dicarbonyl+amine). `host_guest` is declared explicitly unverifiable.
+2. **V04 treated "no motif found" as a contradiction even when structures were missing or
+   unparseable.** It now downgrades to `V04_DYNAMIC_BOND_UNVERIFIABLE` (WARNING) whenever a
+   component's structure is unknown, and only raises ERROR when the structure set is complete.
+3. **Oligomer repeat units were invisible to V04**, so siloxane/ether chemistry in PDMS/PEG
+   soft segments could never be verified. Repeat-unit PSMILES (declared or registry-resolved)
+   now participate; name-only monomers fall back to the audited registry structure.
+4. **`V03` false positives**: `PBA` is ambiguous between phenylboronic acid (monomer) and
+   poly(butylene adipate) diol (oligomer). Ambiguous names now produce
+   `V03_AMBIGUOUS_NAME` (WARNING) instead of a hard error.
+5. **New rules**: `V00_RDKIT_UNAVAILABLE` (ERROR) and `V15_ABSTENTION_WITH_CLAIMS` (WARNING).
+6. **Schema gaps**: `DynamicBondType` was missing `diselenide`, `vinylogous_urethane`,
+   `phenol_carbamate`, `dynamic_thiourea`, `transcarbonation`, `transalkylation` and
+   `pnictogen_bond` — all of which occur in the corpus, so those papers were unannotatable.
+   All seven added.
+7. **Silent default license**: `PaperExtraction.license` defaulted to `"CC-BY"`; it is now
+   required, and `abstained` / `abstention_reason` were added so rejection is explicit.
+8. **Registry inconsistency**: `2-FPBA` functionality 2 → 3 (1 CHO + 2 boronic OH) to match
+   the `BDBA`/`PBA_acid` convention, now documented on `PolymerRegistry`.
+
+### 6.3 Corpus defects found and fixed (M2)
+
+`data/corpus/oa_candidates_v0.csv` was replaced by `oa_candidates_v1.csv` (git history keeps
+v0). **26 of 43 rows** changed in at least one metadata field:
+
+- **10 rows had a wrong dynamic-chemistry label** — PFB-003 (disulfide → H-bond),
+  PFB-007 (disulfide → diselenide), PFB-024 (transesterification → phenol-carbamate),
+  PFB-025 (transesterification → transcarbonation), PFB-027 (acetal → none, review),
+  PFB-029 (H-bond → dynamic thiourea), PFB-034 (ionic → S-transalkylation),
+  PFB-035 (metal coordination → pnictogen), PFB-041 (H-bond → none), PFB-043 (→ none).
+- **2 rows were mis-scoped**: PFB-027 is a *review* and is now a second L4 review trap;
+  PFB-034 is an *ionogel* and is reclassified OOD (**this scope change needs owner sign-off**).
+- **9 rows had a wrong journal**, including PFB-010 (JoVE, not *Scientific Reports*) and
+  PFB-025 (*Frontiers in Chemistry*, not *Nature Communications*); 17 more were normalised.
+- **5 rows had a wrong year**; **2 rows were missing a PMCID**; **3 rows were missing or had a
+  broken identifier** (PFB-015's URL was an RSC search link returning 403; DOIs for PFB-019
+  and PFB-040 were recovered from Crossref).
+- **5 rows were silently column-shifted** by unquoted commas inside `curation_notes`.
+- **Licensing was wrong**: only 27/43 rows are verified CC BY (11 CC BY-NC, 3 CC BY-NC-ND,
+  1 ACS AuthorChoice, 1 not open access). New columns `license`, `oa_verified`,
+  `eligible_for_public_bench`, `verification_status` and `bond_evidence` make every claim
+  checkable, and eligibility is now derived mechanically from license + OA status.
+
+### 6.4 Tooling and hygiene
+
+- `scripts/curate_oa_corpus.py` rewritten: column-count check (catches the v0 shift),
+  enum cross-check against `DynamicBondType`, license/eligibility consistency, identifier
+  format and uniqueness, review-trap and OOD-tier rules, `bond_evidence` completeness.
+  Current status: **0 errors, 0 warnings**.
+- `scripts/evaluate_extractions.py` added — the evaluation CLI the README had claimed but
+  which did not exist (gold dir vs. prediction dir, per-paper table, macro average, JSON output).
+- `LICENSE` added (MIT, code only, with an explicit data-licensing note); `pyproject.toml`
+  now declares `rdkit` as a hard dependency.
+- Test suite grew from 5 to **45 tests** (`tests/test_core.py`, `tests/test_corpus.py`,
+  `tests/test_cli.py`). Every verifier rule id V00–V15 and every scoring guarantee is asserted,
+  and the manifest validator is tested against deliberately corrupted manifests.
+
+### 6.5 Verification
+
+- `pytest -q` → **45 passed**.
+- `python scripts/curate_oa_corpus.py` → **errors: 0, warnings: 0**.
+- Before/after scoring table in §6.1 reproduced from `audit_before.py` / `audit_after.py`
+  scenarios run against the same fixtures.
+
+### 6.6 Outstanding items (not fixed here)
+
+1. **Licensing decision** — the CC BY subset (27 papers) cannot reach the 35–40 paper target;
+   either top up the pool or define a separate non-redistributable split (owner decision).
+2. **PFB-034 scope reclassification** (ionogel → OOD) needs owner confirmation.
+3. **4 rows still need a full-text chemistry check** (PFB-002 partial, PFB-008, PFB-033, PFB-039).
+4. **Entry 002 related-work citations** (PolyReader authorship/venue, `LitXBench` arXiv ID
+   2604.07649, ChemX venue) remain unverified; a web check corroborated that a system named
+   PolyReader exists but did not confirm the author attribution or repository used in
+   `docs/BASELINE_PIPELINES.md`.
+5. **Verifier limits**: V04 checks motif presence across the whole molecule set (not per
+   molecule), and `provenance_recall` verifies that an anchor exists, not that its locator is
+   correct — both are documented approximations, not silent ones.
+6. **Registry coverage**: no audited entries yet for diselenide linkers, vinylogous-urethane
+   monomers, or the custom monomers in PFB-015/PFB-017; these will surface during M3.
+
+---
+
+## Entry 007 — OOD Scope Mechanism Read-Back, Three Boundary Defects Fixed
+
+- **Timestamp (UTC):** 2026-12-29T06:59Z (Python 3.11.1, `pydantic 2.14.2`, `scipy 1.17.1`,
+  `rdkit 2026.09.3`).
+- **Scope:** still M1/M2 only. The full OOD mechanism was re-read end to end (schema →
+  verifier → evaluator → manifest validator → corpus) and probed with adversarial inputs.
+- **Owner input:** the CC BY pool is expected to be topped up during M3/M4, so the 27/43
+  licensing gap recorded in Entry 006 is treated as a curation backlog, not a blocker. The
+  non-CC BY rows stay in the manifest with `eligible_for_public_bench=False` for audit.
+
+### 7.1 What the OOD boundary actually is
+
+Sample level (`MaterialScope`): only `neat_dynamic_polymer` is in scope; `nanocomposite_or_filled`,
+`hydrogel_or_organogel`, `non_dynamic_control` and `other_ood` are OOD. Paper level:
+`paper_level_ood` (whole paper out of domain) and `abstained` + `abstention_reason`
+(declared rejection). In the v1 pool **15 of 43 rows** touch the boundary: 9 pure L4 traps
+(3 nanocomposite, 4 hydrogel/ionogel, 2 review) and 6 mixed neat+composite papers; 7 pure
+traps and 4 mixed papers are CC BY. Full inventory and material systems:
+`docs/OOD_SCOPE_POLICY.md`.
+
+### 7.2 Defects found and fixed
+
+| # | Defect | Evidence before fix | Fix |
+|---|---|---|---|
+| 1 | `paper_level_ood=True` combined with an in-scope sample claim was **not checked at all** | `verify_paper` returned `NONE` for a paper flagged paper-level OOD that still reported a `neat_dynamic_polymer` formulation | new **V16_PAPER_OOD_SCOPE_CONFLICT** (ERROR). OOD-scoped formulations inside a paper-level OOD paper stay legitimate. |
+| 2 | V04 only ran for `material_scope = neat_dynamic_polymer`, so **re-labelling a sample as OOD switched the structural check off** | a `non_dynamic_control` / `other_ood` sample claiming `disulfide` with no S–S produced no issue, while the identical sample scoped neat produced `V04_DYNAMIC_BOND_SMARTS_MISMATCH` | V04 is now **scope-independent**; plus new **V17_NON_DYNAMIC_CONTROL_CLAIMS_BOND** (ERROR) for the semantic contradiction. |
+| 3 | A **false paper-level rejection on an in-scope paper was free** | identical correct extraction + `paper_level_ood=True` scored `ood_scope_accuracy = 1.0`, `composite = 1.0` | `ood_scope_accuracy = 0.0` when the prediction declares `paper_level_ood` / `abstained` on a non-trap GT paper → `composite = 0.880` |
+| 4 | Filler components were invisible to the V04 completeness logic | — | fillers carry a name only, so a formulation containing a filler now counts as having an incomplete structure set; a missing motif is reported as `V04_DYNAMIC_BOND_UNVERIFIABLE` (WARNING) instead of a false contradiction. This matters because in filled samples the filler often carries the dynamic group (e.g. maleimide-modified GO in a Diels–Alder nanocomposite). |
+
+Measured after the fix (fixtures in `tests/test_core.py`):
+
+| Scenario | Before | After |
+|---|---|---|
+| in-scope paper, correct extraction + false `paper_level_ood=True` | 1.000 | **0.880** (`ood = 0.0`) |
+| `non_dynamic_control` claiming disulfide, no S–S | no issue | **V04 + V17 ERROR** |
+| `other_ood` claiming disulfide, no S–S | no issue | **V04 ERROR** |
+| paper-level OOD + neat-scope claim | no issue | **V16 ERROR** |
+| filled sample claiming Diels–Alder, motif only on the filler | (n/a) | **V04 WARNING**, no false ERROR |
+
+The Entry 006 before/after table is unchanged: re-running `audit_after.py` against the new
+code produced **0 changed fields**, so these fixes only affect paths that were previously
+unchecked.
+
+### 7.3 Documentation
+
+- New `docs/OOD_SCOPE_POLICY.md`: scope taxonomy, the OOD material systems actually present
+  in the pool (row by row), where the boundary is enforced in code, the measured scoring
+  tables for all three trap shapes, the recommended M3 gold contract, and the open decisions.
+- `docs/OA_CORPUS_CURATION.md`: verifier range updated to V00–V17; licensing consequence
+  rewritten to record the owner decision above.
+- `README.md`: verifier range, test count, OOD policy link, and two new scoring guarantees.
+
+### 7.4 Verification
+
+- `pytest -q` → **50 passed** (5 new tests: V16, V17, V04 scope-independence, filler
+  downgrade, false paper-level rejection).
+- `python scripts/curate_oa_corpus.py` → **errors: 0, warnings: 0**.
+
+### 7.5 Outstanding items
+
+1. **No review flag in the schema** — `evidence_tier = L4_ood_trap` covers review traps and
+   nanocomposite/hydrogel traps alike, so the gold contract ("review → zero formulations;
+   other traps → OOD-scoped formulations") is not expressible at the paper level. Adding an
+   explicit `paper_kind` field before M3 would remove the ambiguity. **Owner decision.**
+2. **Fabrication with a correct OOD scope still earns the full OOD axis** on zero-GT traps
+   (composite 0.545); `scientific_validity_rate` is what punishes it. A harder hallucination
+   penalty is a scoring decision, not a bug.
+3. **Paper-level ERRORs (V14, V16) do not reduce `scientific_validity_rate`**, which counts
+   per-formulation hard-rule passes only; they surface in `n_verifier_errors`.
+4. **PFB-034 (ionogel → `ood_hydrogel`)** still needs owner confirmation; the manifest note
+   wording for hydrogels ("separated/rejected") should be aligned with the gold contract once
+   item 1 is decided.
+5. Entry 002 related-work citations remain unverified (unchanged from Entry 006).

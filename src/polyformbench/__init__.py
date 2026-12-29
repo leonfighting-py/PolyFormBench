@@ -1,7 +1,20 @@
 """PolyFormBench: Auditable benchmark for dynamic polymer formulation extraction."""
 
-from .evaluator import PaperEvalMetrics, aggregate_benchmark_metrics, evaluate_paper
-from .registry import PolymerRegistry, canonicalize_smiles
+from .evaluator import (
+    AXIS_WEIGHTS,
+    PaperEvalMetrics,
+    aggregate_benchmark_metrics,
+    evaluate_paper,
+)
+from .registry import (
+    DYNAMIC_BOND_SMARTS,
+    DYNAMIC_BOND_SMARTS_ALL,
+    UNVERIFIABLE_DYNAMIC_BONDS,
+    PolymerRegistry,
+    canonicalize_smiles,
+    ensure_chemistry_backend,
+    verify_dynamic_bond,
+)
 from .schema import (
     ComponentFeed,
     ComponentRole,
@@ -22,6 +35,10 @@ from .schema import (
 from .verifier import Severity, VerificationIssue, VerificationReport, verify_formulation, verify_paper
 
 __all__ = [
+    "AXIS_WEIGHTS",
+    "DYNAMIC_BOND_SMARTS",
+    "DYNAMIC_BOND_SMARTS_ALL",
+    "UNVERIFIABLE_DYNAMIC_BONDS",
     "ComponentFeed",
     "ComponentRole",
     "DynamicBondType",
@@ -44,7 +61,9 @@ __all__ = [
     "VerificationReport",
     "aggregate_benchmark_metrics",
     "canonicalize_smiles",
+    "ensure_chemistry_backend",
     "evaluate_paper",
+    "verify_dynamic_bond",
     "verify_formulation",
     "verify_paper",
 ]

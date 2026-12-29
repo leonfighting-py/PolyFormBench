@@ -2,6 +2,42 @@
 
 Checks extracted PaperExtraction / FormulationRecord objects against explicit
 chemical, stoichiometric, thermodynamic, and scope-boundary invariants.
+
+Rule inventory (every rule id below is asserted by at least one test in
+``tests/test_core.py``):
+
+======  ========  ==========================================================
+Rule    Severity  Check
+======  ========  ==========================================================
+V00     ERROR     RDKit backend unavailable while structures are declared
+V01     ERROR     SMILES not parseable by RDKit
+V02     ERROR     Disconnected fragment / unpaired radical in SMILES
+V03     ERROR     Oligomer misrepresented as small-molecule monomer
+V03     WARNING   Name is ambiguous between monomer and oligomer
+V04     ERROR     Claimed dynamic bond contradicted by supplied structures
+V04     WARNING   Claimed dynamic bond could not be structurally verified
+V05     ERROR     Mass / molar percent conservation violated
+V06     ERROR     Isocyanate index implausible or inconsistent with reported r
+V07     ERROR     Healed tensile strength exceeds pristine by >10%
+V08     ERROR     Reported healing efficiency inconsistent with sh/s0 or eh/e0
+V09     ERROR     Measurement outside physical bounds
+V09     WARNING   Oligomer Mn outside typical range
+V10     ERROR     Filler/nanomaterial present while scope claims neat polymer
+V11     WARNING   Protocol-ambiguous measurement kind (Tg / healing basis)
+V12     WARNING   Missing provenance anchor
+V13     ERROR     Duplicate branch_id inside one formulation
+V14     ERROR     Duplicate sample_id inside one paper
+V15     WARNING   Paper marked abstained yet still reports formulations
+V16     ERROR     Paper flagged paper_level_ood yet a sample claims neat scope
+V17     ERROR     Sample scoped non_dynamic_control yet claims a dynamic bond
+======  ========  ==========================================================
+
+Scope note: V04 is **scope-independent** — a claimed dynamic bond is checked against the
+supplied structures whatever ``material_scope`` says, so re-labelling a sample as OOD can
+no longer be used to skip the structural check. Because fillers are captured as a free-text
+name only, any formulation containing a filler component has an incomplete structure set,
+and a missing motif is then reported as ``V04_DYNAMIC_BOND_UNVERIFIABLE`` (WARNING) rather
+than as a contradiction.
 """
 
 from __future__ import annotations
@@ -12,10 +48,11 @@ from enum import Enum
 from typing import Dict, List, Optional
 
 from .registry import (
-    DYNAMIC_BOND_SMARTS,
     HAS_RDKIT,
     OOD_FILLER_KEYWORDS,
+    UNVERIFIABLE_DYNAMIC_BONDS,
     PolymerRegistry,
+    verify_dynamic_bond,
 )
 from .schema import (
     ComponentRole,
@@ -90,21 +127,6 @@ PHYSICAL_BOUNDS: Dict[MeasurementKind, tuple[float, float]] = {
 }
 
 
-def _match_smarts(smiles_list: List[str], smarts_patterns: List[str]) -> bool:
-    if not HAS_RDKIT or not smiles_list:
-        return True  # Cannot reject without RDKit or SMILES
-    compiled = [Chem.MolFromSmarts(p) for p in smarts_patterns]
-    compiled = [p for p in compiled if p is not None]
-    for smi in smiles_list:
-        mol = Chem.MolFromSmiles(smi)
-        if mol is None:
-            continue
-        for pat in compiled:
-            if mol.HasSubstructMatch(pat):
-                return True
-    return False
-
-
 def _has_filler_keyword(text: str) -> Optional[str]:
     low = text.lower()
     for kw in OOD_FILLER_KEYWORDS:
@@ -125,20 +147,64 @@ def verify_formulation(
 
     valid_smiles: List[str] = []
     has_filler_component = False
+    # Number of components whose structure could not be established (neither declared nor
+    # registry-resolvable). While > 0, a missing motif is not proof of contradiction.
+    unknown_structure = 0
+
+    # --- 0. Chemistry backend availability (V00) ---
+    # Without RDKit every structural rule below would silently pass. Fail loudly instead.
+    declares_structure = any(
+        (c.monomer is not None and c.monomer.smiles)
+        or (c.oligomer is not None and c.oligomer.repeat_unit_psmiles)
+        for c in form.components
+    )
+    if declares_structure and not HAS_RDKIT:
+        issues.append(
+            VerificationIssue(
+                rule_id="V00_RDKIT_UNAVAILABLE",
+                severity=Severity.ERROR,
+                path=base,
+                message=(
+                    "Formulation declares SMILES/PSMILES but RDKit is not installed, so V01/V02/V04 "
+                    "cannot run. Install the chemistry backend (`pip install -e '.[chem]'`)."
+                ),
+            )
+        )
 
     # --- 1. Component & Chemical Structure Checks (V01, V02, V03, V10) ---
     for idx, comp in enumerate(form.components):
         cpath = f"{base}.components[{idx}]"
         if comp.role == ComponentRole.FILLER_OR_NANOMATERIAL or comp.filler_name:
             has_filler_component = True
+            # Fillers are captured as a free-text name only (no SMILES field), so their
+            # structure is unknown. A motif that is absent from the *known* structures is
+            # therefore not proof of contradiction — and for filled samples the filler is
+            # frequently the very species carrying the dynamic group (e.g. maleimide-modified
+            # graphene oxide in a Diels-Alder nanocomposite).
+            unknown_structure += 1
             continue
 
         if comp.monomer is not None:
             mon = comp.monomer
             # V03: Check oligomer misclassified as small-molecule monomer
-            if reg.looks_like_oligomer_name(mon.raw_name_in_paper) or reg.looks_like_oligomer_name(mon.canonical_id):
+            names = (mon.raw_name_in_paper, mon.canonical_id)
+            if any(reg.looks_like_oligomer_name(n) for n in names):
+                if any(reg.is_ambiguous_name(n) for n in names):
+                    # e.g. 'PBA' = phenylboronic acid (monomer) vs poly(butylene adipate) (oligomer)
+                    issues.append(
+                        VerificationIssue(
+                            rule_id="V03_AMBIGUOUS_NAME",
+                            severity=Severity.WARNING,
+                            path=cpath,
+                            message=(
+                                f"Name '{mon.raw_name_in_paper}' resolves to both a monomer and an oligomer "
+                                "in the registry. Disambiguate via canonical_id (e.g. 'PBA_acid' vs 'PBA') "
+                                "or provide a SMILES / repeat-unit PSMILES."
+                            ),
+                        )
+                    )
                 # Avoid false alarm if canonical_id explicitly disambiguated (e.g., PBA_acid)
-                if reg.resolve_monomer(mon.canonical_id) is None:
+                elif reg.resolve_monomer(mon.canonical_id) is None:
                     issues.append(
                         VerificationIssue(
                             rule_id="V03_OLIGOMER_AS_MONOMER",
@@ -163,6 +229,7 @@ def verify_formulation(
                                 message=f"Invalid SMILES for '{mon.raw_name_in_paper}': {mon.smiles}",
                             )
                         )
+                        unknown_structure += 1
                     else:
                         valid_smiles.append(mon.smiles)
                         # V02: Disconnected fragment or unphysical radical check
@@ -191,6 +258,14 @@ def verify_formulation(
                                     ),
                                 )
                             )
+            else:
+                # No SMILES supplied: fall back to the audited registry structure when the name
+                # resolves, otherwise the structure of this component is unknown.
+                reg_m = reg.resolve_monomer(mon.canonical_id) or reg.resolve_monomer(mon.raw_name_in_paper)
+                if reg_m is not None:
+                    valid_smiles.append(reg_m.smiles)
+                else:
+                    unknown_structure += 1
 
             if mon.is_custom_synthesized and mon.provenance is None:
                 issues.append(
@@ -205,6 +280,14 @@ def verify_formulation(
         if comp.oligomer is not None:
             oli = comp.oligomer
             reg_oli = reg.resolve_oligomer(oli.canonical_id) or reg.resolve_oligomer(oli.raw_name_in_paper)
+            # Oligomer repeat units participate in V04 structural checks (e.g. PDMS -> siloxane,
+            # PEG/PTMG -> ether). Fall back to the audited registry repeat unit when the pipeline
+            # only reports a name.
+            psmiles = oli.repeat_unit_psmiles or (reg_oli.repeat_unit_psmiles if reg_oli else None)
+            if psmiles:
+                valid_smiles.append(psmiles)
+            else:
+                unknown_structure += 1
             if oli.mn_g_mol is not None and reg_oli is not None:
                 if not (reg_oli.typical_mn_min * 0.2 <= oli.mn_g_mol <= reg_oli.typical_mn_max * 5.0):
                     issues.append(
@@ -235,22 +318,81 @@ def verify_formulation(
             )
         )
 
-    # --- 3. Dynamic Bond SMARTS Verification (V04) ---
-    if valid_smiles and form.material_scope == MaterialScope.NEAT_DYNAMIC_POLYMER:
+    # --- 3. Dynamic Bond Structural Verification (V04) ---
+    # ERROR when the supplied structures contradict the claim; WARNING when the claim
+    # cannot be tested (no structures, or a mechanism without a reliable structural test).
+    # Deliberately scope-independent: a structural claim is checkable whatever the declared
+    # material_scope, so re-labelling a sample as OOD must not switch the check off.
+    if HAS_RDKIT:
         for dbond in form.dynamic_bonds:
-            if dbond in DYNAMIC_BOND_SMARTS:
-                if not _match_smarts(valid_smiles, DYNAMIC_BOND_SMARTS[dbond]):
-                    issues.append(
-                        VerificationIssue(
-                            rule_id="V04_DYNAMIC_BOND_SMARTS_MISMATCH",
-                            severity=Severity.ERROR,
-                            path=f"{base}.dynamic_bonds",
-                            message=(
-                                f"Formulation claims dynamic bond '{dbond.value}', but none of the "
-                                f"{len(valid_smiles)} parsed monomer SMILES match expected SMARTS."
-                            ),
-                        )
+            if dbond == DynamicBondType.NONE:
+                continue
+            verdict = verify_dynamic_bond(dbond, valid_smiles)
+            if verdict is False and unknown_structure > 0:
+                # Absence of the motif is only a contradiction when every component structure
+                # is known; otherwise downgrade to an explicit "unverified" warning.
+                issues.append(
+                    VerificationIssue(
+                        rule_id="V04_DYNAMIC_BOND_UNVERIFIABLE",
+                        severity=Severity.WARNING,
+                        path=f"{base}.dynamic_bonds",
+                        message=(
+                            f"Dynamic bond '{dbond.value}' could not be structurally verified: no supporting "
+                            f"motif found, but {unknown_structure} component(s) have no known structure, so "
+                            "this is not treated as a contradiction."
+                        ),
                     )
+                )
+            elif verdict is False:
+                issues.append(
+                    VerificationIssue(
+                        rule_id="V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+                        severity=Severity.ERROR,
+                        path=f"{base}.dynamic_bonds",
+                        message=(
+                            f"Formulation claims dynamic bond '{dbond.value}', but none of the "
+                            f"{len(valid_smiles)} supplied monomer SMILES / oligomer repeat units "
+                            "match the expected structural motif."
+                        ),
+                    )
+                )
+            elif verdict is None:
+                if dbond in UNVERIFIABLE_DYNAMIC_BONDS:
+                    reason = "no reliable structural test exists for this mechanism"
+                elif not valid_smiles:
+                    reason = "no parseable monomer SMILES / oligomer repeat unit was supplied"
+                else:
+                    reason = "no SMARTS policy is defined for this mechanism"
+                issues.append(
+                    VerificationIssue(
+                        rule_id="V04_DYNAMIC_BOND_UNVERIFIABLE",
+                        severity=Severity.WARNING,
+                        path=f"{base}.dynamic_bonds",
+                        message=(
+                            f"Dynamic bond '{dbond.value}' could not be structurally verified: {reason}. "
+                            "Treat this claim as unverified rather than as correct."
+                        ),
+                    )
+                )
+
+    # --- 3b. Scope vs Claimed Chemistry (V17) ---
+    # A non-dynamic control is, by definition, free of dynamic bonds. Claiming one is a
+    # self-contradiction that must not be hideable behind the scope label.
+    if form.material_scope == MaterialScope.NON_DYNAMIC_CONTROL:
+        claimed = [b for b in form.dynamic_bonds if b != DynamicBondType.NONE]
+        if claimed:
+            issues.append(
+                VerificationIssue(
+                    rule_id="V17_NON_DYNAMIC_CONTROL_CLAIMS_BOND",
+                    severity=Severity.ERROR,
+                    path=f"{base}.dynamic_bonds",
+                    message=(
+                        f"Sample '{form.sample_id}' is scoped 'non_dynamic_control' but claims "
+                        f"dynamic bond(s) {[b.value for b in claimed]}. Use "
+                        "'neat_dynamic_polymer' (or an OOD scope) if the sample really is dynamic."
+                    ),
+                )
+            )
 
     # --- 4. Mass / Molar Percent Conservation (V05) ---
     non_aux = [
@@ -476,6 +618,42 @@ def verify_paper(
         paper_id=paper.paper_id,
         total_formulations=len(paper.formulations),
     )
+
+    if paper.abstained and paper.formulations:
+        report.issues.append(
+            VerificationIssue(
+                rule_id="V15_ABSTENTION_WITH_CLAIMS",
+                severity=Severity.WARNING,
+                path=f"paper[{paper.paper_id}]",
+                message=(
+                    f"Paper is flagged abstained=True but still reports {len(paper.formulations)} "
+                    "formulation(s). Abstention and extraction are mutually exclusive."
+                ),
+            )
+        )
+
+    # V16: paper_level_ood means the *entire* paper is out of domain, so an in-scope claim
+    # inside it is a contradiction. OOD-scoped formulations remain legitimate (a pure
+    # nanocomposite or hydrogel trap still has real, extractable samples).
+    if paper.paper_level_ood:
+        neat_claims = [
+            f.sample_id
+            for f in paper.formulations
+            if f.material_scope == MaterialScope.NEAT_DYNAMIC_POLYMER
+        ]
+        if neat_claims:
+            report.issues.append(
+                VerificationIssue(
+                    rule_id="V16_PAPER_OOD_SCOPE_CONFLICT",
+                    severity=Severity.ERROR,
+                    path=f"paper[{paper.paper_id}]",
+                    message=(
+                        f"Paper is flagged paper_level_ood=True but {len(neat_claims)} formulation(s) "
+                        f"claim in-scope 'neat_dynamic_polymer': {neat_claims}. Either the paper is not "
+                        "paper-level OOD, or these samples must be scoped as OOD."
+                    ),
+                )
+            )
 
     seen_sample_ids = set()
     for form in paper.formulations:
