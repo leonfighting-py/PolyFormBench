@@ -1,0 +1,13 @@
+{
+  "paper_id": "PMC13763815",
+  "doi": "10.3390/ma19214522",
+  "title": "Recent Advances in Self-Healing Hybrid Polyurethanes: From Molecular Design to Intelligent Functional Materials",
+  "year": 2026,
+  "journal": "Materials",
+  "license": "CC-BY-4.0",
+  "has_si": false,
+  "paper_level_ood": true,
+  "evidence_tier": "L4_ood_trap",
+  "formulations": [],
+  "annotator_notes": "Review article (JATS review-article) summarizing self-healing hybrid polyurethanes and nanocomposites; no original polymer formulation synthesis."
+}

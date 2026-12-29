@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "doi": "10.3390/polym17192639",
+    "title": "Transparent Polyurethane Elastomers with Excellent Foamability and Self-Healing Property via Molecular Design and Dynamic Covalent Bond Regulation",
+    "year": 2025
+  },
+  "samples": [
+    {
+      "sample_id": "PU-S0",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PCDL-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMG",
+          "smiles": "CC(=NO)C(=NO)C",
+          "amount": 10.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "11.2",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "586.6",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "light transmittance",
+          "value": "60.4",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-S2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PCDL-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "HEDS",
+          "smiles": "OCCSSCCO",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DMG",
+          "smiles": "CC(=NO)C(=NO)C",
+          "amount": 8.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "10.0",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "495.2",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-S5",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 47.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PCDL-2000",
+          "smiles": null,
+          "amount": 6.5,
+          "unit": "mmol"
+        },
+        {
+          "name": "HEDS",
+          "smiles": "OCCSSCCO",
+          "amount": 12.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMG",
+          "smiles": "CC(=NO)C(=NO)C",
+          "amount": 12.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "11.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "558.6",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg",
+          "value": "-30.1",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "light transmittance",
+          "value": "70.6",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "water contact angle",
+          "value": "97.5",
+          "unit": "deg",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "density",
+          "value": "0.12",
+          "unit": "g/cm^3",
+          "condition": "scCO2 foamed at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "name": "expansion ratio",
+          "value": "10",
+          "unit": "fold",
+          "condition": "scCO2 foamed at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "name": "void fraction",
+          "value": "90",
+          "unit": "%",
+          "condition": "scCO2 foamed at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "name": "average cell size",
+          "value": "14.3",
+          "unit": "um",
+          "condition": "scCO2 foamed at 15 MPa, 70 C, 1 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-S8",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PCDL-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "HEDS",
+          "smiles": "OCCSSCCO",
+          "amount": 8.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DMG",
+          "smiles": "CC(=NO)C(=NO)C",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "13.7",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "656.2",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "light transmittance",
+          "value": "73.9",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-S10",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PCDL-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "HEDS",
+          "smiles": "OCCSSCCO",
+          "amount": 10.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "14.0",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "611.0",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    }
+  ]
+}

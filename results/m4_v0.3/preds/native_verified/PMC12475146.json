@@ -1,0 +1,1359 @@
+{
+  "paper_id": "PMC12475146",
+  "doi": "10.1038/s41598-025-18911-0",
+  "title": "Biobased self healing waterborne polyurethane with vanillin derived dynamic Imine bonds for enhanced mechanical strength and performance",
+  "year": 2025,
+  "journal": "Scientific Reports",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "formulations": [
+    {
+      "sample_id": "Sample 1",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.5,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 1",
+            "quote_or_note": "Test 1: DMPA 0.5 g, VAN-OH 0.5 g, IPDI 3 g, PTHF 7 g"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Synthesis of VAN-OH",
+              "quote_or_note": "2:1 condensation of vanillin (32 mmol) and ethylenediamine (16 mmol)"
+            }
+          },
+          "amount": 0.5,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 1",
+            "quote_or_note": "VAN-OH 0.5 g"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 3.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 1",
+            "quote_or_note": "IPDI 3 g"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 7.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 1",
+            "quote_or_note": "PTHF 7 g"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 5.1,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 1",
+                "quote_or_note": "Test 1: Stress = 5.1 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 15.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 11.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 2",
+                "quote_or_note": "Test 2: Stress = 11.8 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 3",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 5.2,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 3",
+                "quote_or_note": "Test 3: Stress = 5.2 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 4",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 4",
+                "quote_or_note": "Test 4: Stress = 9.3 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 7.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.9,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 5",
+                "quote_or_note": "Test 5: Stress = 9.9 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 6",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 15.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 10.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 6",
+                "quote_or_note": "Test 6: Stress = 10.8 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 7",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 15.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 6.1,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 7",
+                "quote_or_note": "Test 7: Stress = 6.1 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 8",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 11.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 8",
+                "quote_or_note": "Test 8: Stress = 11.5 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 9",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37
+          },
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 7.0,
+          "unit": "g"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 6.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Test 9",
+                "quote_or_note": "Test 9: Stress = 6.3 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-VAN-OH",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Experimental & Table 2, Test 10*",
+            "quote_or_note": "DMPA 1 g (7.5 mmol)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VAN-OH",
+            "raw_name_in_paper": "Vanillin diol (VAN-OH)",
+            "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 328.37,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Synthesis of VAN-OH",
+              "quote_or_note": "condensation of vanillin (32 mmol) and ethylenediamine (16 mmol)"
+            }
+          },
+          "amount": 1.2,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Experimental & Table 2, Test 10*",
+            "quote_or_note": "VAN-OH 1.2 g (3.6 mmol)"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 6.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Experimental & Table 2, Test 10*",
+            "quote_or_note": "IPDI 6 g (27 mmol)"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 15.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Experimental & Table 2, Test 10*",
+            "quote_or_note": "PTHF 15 g (15.9 mmol)"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials",
+              "quote_or_note": "triethylamine (TEA, 98%) in Materials (text in synthesis says triethanolamine typo)"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null,
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of dynamic Imine bond WPU",
+            "quote_or_note": "DBTDL (20 uL)"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 12.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2 (Test 10*) & Results",
+                "quote_or_note": "WPU-VAN-OH showed eb ≈ 60.9% and sb ≈ 12.8 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 60.9,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Characterization of polyurethane films",
+                "quote_or_note": "WPU-VAN-OH showed eb ≈ 60.9% and sb ≈ 12.8 MPa"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_30min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.5,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.97,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Characterization of polyurethane films",
+                "quote_or_note": "pristine films exhibited a tensile strength of 12.8 MPa, whereas the healed samples recovered to 9.97 MPa (80 C, 30 min)"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 78.5,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Characterization of polyurethane films",
+                "quote_or_note": "This corresponds to a self-healing efficiency of ~ 78.5%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Optimized formulation (Test 10* / Sample 10 in Table 2). Solvent-free synthesis."
+    },
+    {
+      "sample_id": "WPU",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 1.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 11*",
+            "quote_or_note": "Test 11*: DMPA 1.0 g, VAN-OH 0.0 g, IPDI 6 g, PTHF 15 g"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 6.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 11*",
+            "quote_or_note": "IPDI 6 g"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTHF, Mn = 1000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 15.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 2, Test 11*",
+            "quote_or_note": "PTHF 15 g"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 4.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2 (Test 11*) & Results",
+                "quote_or_note": "WPU showed eb ≈ 85.1% and sb ≈ 4.3 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 85.1,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Characterization of polyurethane films",
+                "quote_or_note": "WPU showed eb ≈ 85.1% and sb ≈ 4.3 MPa"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Control formulation without VAN-OH (Test 11* / Sample 11 in Table 2). Exhibited no discernible scratch healing after 30 min at 80 C."
+    }
+  ],
+  "annotator_notes": "All 11 Taguchi DoE formulations from Table 2 extracted: Samples 1-9 and optimized Sample 10 (WPU-VAN-OH) as neat_dynamic_polymer with custom vanillin-ethylenediamine Schiff-base diol (VAN-OH), and Sample 11 (WPU, 0 g VAN-OH) as non_dynamic_control. Pull-off adhesion (ASTM D4541) is not extracted as lap_shear_strength_MPa."
+}

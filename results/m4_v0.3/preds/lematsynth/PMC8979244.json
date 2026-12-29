@@ -1,0 +1,167 @@
+[
+  {
+    "material": "PU-HM5-HP5",
+    "synthesis": {
+      "target_compound": "PU-HM5-HP5",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "HMIC", "amount": 10.0, "unit": "mmol"},
+        {"name": "GL", "amount": 10.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI, and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Add HMIC and stir at 250 rpm for 0.5 h.",
+        "Inject dehydrated GL (dried at 100 C under 60 Pa vacuum for 2 h) and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Young's modulus", "value": 2.67, "unit": "MPa", "condition": "pristine"},
+      {"name": "tensile strength", "value": 27.237, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1831.124, "unit": "%", "condition": "pristine"},
+      {"name": "toughness", "value": 211.935, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "fracture energy", "value": 16.698, "unit": "kJ/m^2", "condition": "pristine"},
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "hysteresis ratio", "value": 42.0, "unit": "%", "condition": "after 1 h relaxation at room temperature (500% strain cyclic tensile test)"},
+      {"name": "healing efficiency", "value": 36.0, "unit": "%", "condition": "80 C for 3 h"}
+    ]
+  },
+  {
+    "material": "PU-HM4-HP6",
+    "synthesis": {
+      "target_compound": "PU-HM4-HP6",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "HMIC", "amount": 8.0, "unit": "mmol"},
+        {"name": "GL", "amount": 12.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (20 g, 20 mmol, Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI (9.81 mL, 40 mmol), and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Add HMIC (1.352 g, 8 mmol) and stir at 250 rpm for 0.5 h.",
+        "Inject dehydrated GL (5.139 g, 12 mmol, dried at 100 C under 60 Pa vacuum for 2 h) and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Young's modulus", "value": 1.896, "unit": "MPa", "condition": "pristine"},
+      {"name": "tensile strength", "value": 20.531, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 2043.749, "unit": "%", "condition": "pristine"},
+      {"name": "toughness", "value": 146.097, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "fracture energy", "value": 13.798, "unit": "kJ/m^2", "condition": "pristine"},
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 1.3, "unit": "MPa", "condition": "healed at room temperature (25 C) for 6 h"},
+      {"name": "healing efficiency", "value": 82.0, "unit": "%", "condition": "80 C for 3 h"}
+    ]
+  },
+  {
+    "material": "PU-HM3-HP7",
+    "synthesis": {
+      "target_compound": "PU-HM3-HP7",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "HMIC", "amount": 6.0, "unit": "mmol"},
+        {"name": "GL", "amount": 14.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI, and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Add HMIC and stir at 250 rpm for 0.5 h.",
+        "Inject dehydrated GL and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 92.0, "unit": "%", "condition": "80 C for 2 h"}
+    ]
+  },
+  {
+    "material": "PU-HM2-HP8",
+    "synthesis": {
+      "target_compound": "PU-HM2-HP8",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "HMIC", "amount": 4.0, "unit": "mmol"},
+        {"name": "GL", "amount": 16.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI, and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Add HMIC and stir at 250 rpm for 0.5 h.",
+        "Inject dehydrated GL and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 92.0, "unit": "%", "condition": "80 C for 2 h"}
+    ]
+  },
+  {
+    "material": "PU-HM1-HP9",
+    "synthesis": {
+      "target_compound": "PU-HM1-HP9",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "HMIC", "amount": 2.0, "unit": "mmol"},
+        {"name": "GL", "amount": 18.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI, and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Add HMIC and stir at 250 rpm for 0.5 h.",
+        "Inject dehydrated GL and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 92.0, "unit": "%", "condition": "80 C for 2 h"}
+    ]
+  },
+  {
+    "material": "PU-HM0-HP10",
+    "synthesis": {
+      "target_compound": "PU-HM0-HP10",
+      "starting_materials": [
+        {"name": "PTMEG", "amount": 20.0, "unit": "mmol"},
+        {"name": "HMDI", "amount": 40.0, "unit": "mmol"},
+        {"name": "GL", "amount": 20.0, "unit": "mmol"}
+      ],
+      "steps": [
+        "Dehydrate PTMEG (Mn ~1000 g/mol) at 120 C under vacuum (60 Pa) for 2 h.",
+        "Cool to 85 C, inject HMDI, and stir at 220 rpm for 1 h under nitrogen atmosphere.",
+        "Cool to 80 C, add DBTDL (2 drops), and stir for 3 h.",
+        "Inject dehydrated GL and DMF (20 mL), and stir for 3 h.",
+        "Pour solution into a Teflon mold, cure in an oven at 80 C for 24 h, and dry under vacuum at 70 C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Young's modulus", "value": 0.283, "unit": "MPa", "condition": "pristine"},
+      {"name": "tensile strength", "value": 1.383, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1536.246, "unit": "%", "condition": "pristine"},
+      {"name": "Tg", "value": -45.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 300.0, "unit": "C", "condition": "pristine"},
+      {"name": "hysteresis ratio", "value": 88.0, "unit": "%", "condition": "after 1 h relaxation at room temperature (500% strain cyclic tensile test)"},
+      {"name": "healing efficiency", "value": 100.0, "unit": "%", "condition": "room temperature (25 C) for 6 h"},
+      {"name": "healing efficiency", "value": 92.0, "unit": "%", "condition": "80 C for 2 h"}
+    ]
+  }
+]

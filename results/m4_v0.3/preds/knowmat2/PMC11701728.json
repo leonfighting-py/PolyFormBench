@@ -1,0 +1,368 @@
+{
+  "compositions": [
+    {
+      "composition": "PICPU",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.10",
+          "value_numeric": 0.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "2161.42 ± 3.76",
+          "value_numeric": 2161.42,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "melting temperature",
+          "property_symbol": "Tm",
+          "value": "40",
+          "value_numeric": 40.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC, PCL segment melting peak"
+        }
+      ]
+    },
+    {
+      "composition": "PICB0.25PU",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "9.35 ± 0.96",
+          "value_numeric": 9.35,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1983.62 ± 95.69",
+          "value_numeric": 1983.62,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "PICB0.5PU",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "16.07 ± 0.95",
+          "value_numeric": 16.07,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1795.29 ± 142.21",
+          "value_numeric": 1795.29,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "PICB1.0PU",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "33.44 ± 1.49",
+          "value_numeric": 33.44,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1265.34 ± 43.75",
+          "value_numeric": 1265.34,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-40",
+          "value_numeric": -40.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "initial decomposition temperature",
+          "property_symbol": "Td",
+          "value": "283",
+          "value_numeric": 283.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA"
+        },
+        {
+          "property_name": "boron content",
+          "property_symbol": null,
+          "value": "0.35",
+          "value_numeric": 0.35,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "ICP-OES"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "15.33",
+          "value_numeric": 15.33,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature for 72 h without solvent treatment"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "45.83",
+          "value_numeric": 45.83,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature for 72 h without solvent treatment"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "20.08",
+          "value_numeric": 20.08,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature for 72 h with ethanol/water solution treatment for 5 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "60.04",
+          "value_numeric": 60.04,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature for 72 h with ethanol/water solution treatment for 5 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "94.67",
+          "value_numeric": 94.67,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "60",
+          "value_numeric": 60.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed below 70 C for 24 h"
+        },
+        {
+          "property_name": "maximum emission wavelength",
+          "property_symbol": "λem",
+          "value": "575",
+          "value_numeric": 575.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "pristine, λex = 468 nm"
+        },
+        {
+          "property_name": "fluorescence quantum yield",
+          "property_symbol": "QY",
+          "value": "0.13",
+          "value_numeric": 0.13,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, λex = 468 nm"
+        },
+        {
+          "property_name": "mass loss",
+          "property_symbol": null,
+          "value": "30",
+          "value_numeric": 30.0,
+          "value_type": "approximate",
+          "unit": "wt%",
+          "measurement_condition": "enzymatic degradation in PBS with lipase for 30 days"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": null,
+          "value": "21.01",
+          "value_numeric": 21.01,
+          "value_type": "exact",
+          "unit": "mg/(cm·h)",
+          "measurement_condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": null,
+          "value": "5.76",
+          "value_numeric": 5.76,
+          "value_type": "exact",
+          "unit": "mg/(cm·h)",
+          "measurement_condition": "0.1 M NaOH in ethanol/H2O (1:1 v/v)"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": null,
+          "value": "4.07",
+          "value_numeric": 4.07,
+          "value_type": "exact",
+          "unit": "mg/(cm·h)",
+          "measurement_condition": "0.1 M NaOH in methanol/H2O (1:1 v/v)"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": null,
+          "value": "0.75",
+          "value_numeric": 0.75,
+          "value_type": "exact",
+          "unit": "mg/(cm·h)",
+          "measurement_condition": "0.1 M pure NaOH aqueous solution"
+        },
+        {
+          "property_name": "mass loss",
+          "property_symbol": null,
+          "value": "30",
+          "value_numeric": 30.0,
+          "value_type": "upper_bound",
+          "unit": "wt%",
+          "measurement_condition": "0.1 M pure NaOH aqueous solution within 35 h"
+        },
+        {
+          "property_name": "mass loss",
+          "property_symbol": null,
+          "value": "60",
+          "value_numeric": 60.0,
+          "value_type": "upper_bound",
+          "unit": "wt%",
+          "measurement_condition": "hot water at 90 C for 200 h"
+        },
+        {
+          "property_name": "molecular weight",
+          "property_symbol": null,
+          "value": "8457",
+          "value_numeric": 8457.0,
+          "value_type": "exact",
+          "unit": "g/mol",
+          "measurement_condition": "GPC after degradation in hot water at 90 C for 200 h"
+        }
+      ]
+    },
+    {
+      "composition": "acid-treated PICB1.0PU",
+      "properties": [
+        {
+          "property_name": "maximum emission wavelength",
+          "property_symbol": "λem",
+          "value": "580",
+          "value_numeric": 580.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "λex = 468 nm"
+        },
+        {
+          "property_name": "fluorescence quantum yield",
+          "property_symbol": "QY",
+          "value": "0.43",
+          "value_numeric": 0.43,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "λex = 468 nm"
+        }
+      ]
+    },
+    {
+      "composition": "alkali-treated PICB1.0PU",
+      "properties": [
+        {
+          "property_name": "maximum emission wavelength",
+          "property_symbol": "λem",
+          "value": "640",
+          "value_numeric": 640.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "λex = 468 nm"
+        },
+        {
+          "property_name": "fluorescence quantum yield",
+          "property_symbol": "QY",
+          "value": "0.02",
+          "value_numeric": 0.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "λex = 468 nm"
+        }
+      ]
+    },
+    {
+      "composition": "PCL-IPDI",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.2",
+          "value_numeric": 0.2,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine control"
+        },
+        {
+          "property_name": "hydrogen-bonded C=O content",
+          "property_symbol": null,
+          "value": "26.19",
+          "value_numeric": 26.19,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FT-IR C=O deconvolution"
+        }
+      ]
+    },
+    {
+      "composition": "PCL-IPDI-BDA",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "2",
+          "value_numeric": 2.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine control"
+        },
+        {
+          "property_name": "hydrogen-bonded C=O content",
+          "property_symbol": null,
+          "value": "28.06",
+          "value_numeric": 28.06,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FT-IR C=O deconvolution"
+        }
+      ]
+    }
+  ]
+}

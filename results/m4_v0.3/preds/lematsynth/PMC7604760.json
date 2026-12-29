@@ -1,0 +1,103 @@
+[
+  {
+    "material": "PUE-1",
+    "synthesis": {
+      "target_compound": "PUE-1",
+      "starting_materials": [
+        {"name": "Bcc", "amount": 1.65, "unit": "mmol"},
+        {"name": "ATBN (Mn = 402 g/mol)", "amount": 60.0, "unit": "mmol"},
+        {"name": "C16H36O4Ti", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "React Bcc (0.5 g, 1.65 mmol) and ATBN (29 g, 60 mmol) in 60 mL NMP at 100 °C under N2 with magnetic stirring for 24 h to form Pre-PUE prepolymer.",
+        "Cross-link prepolymer with Bcc cross-linker in THF using C16H36O4Ti catalyst at 25 °C.",
+        "Cast solution into Teflon mold, heat at 40 °C for 12 h, ramp from 40 to 50 °C for 12 h, and vacuum dry at 50 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 0.79, "unit": "MPa", "condition": "pristine (strain rate 0.083 s^-1)"},
+      {"name": "strain at break", "value": 1696.0, "unit": "%", "condition": "pristine (strain rate 0.083 s^-1)"}
+    ]
+  },
+  {
+    "material": "PUE-2",
+    "synthesis": {
+      "target_compound": "PUE-2",
+      "starting_materials": [
+        {"name": "Bcc", "amount": 1.65, "unit": "mmol"},
+        {"name": "ATBN (Mn = 402 g/mol)", "amount": 60.0, "unit": "mmol"},
+        {"name": "C16H36O4Ti", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "React Bcc and ATBN in NMP at 100 °C under N2 for 24 h to form prepolymer.",
+        "Cross-link prepolymer with Bcc cross-linker in THF using C16H36O4Ti catalyst at 25 °C.",
+        "Cast solution into Teflon mold, heat at 40 °C for 12 h, ramp from 40 to 50 °C for 12 h, and vacuum dry at 50 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PUE-3",
+    "synthesis": {
+      "target_compound": "PUE-3",
+      "starting_materials": [
+        {"name": "Bcc", "amount": 1.65, "unit": "mmol"},
+        {"name": "ATBN (Mn = 402 g/mol)", "amount": 60.0, "unit": "mmol"},
+        {"name": "C16H36O4Ti", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "React Bcc and ATBN in NMP at 100 °C under N2 for 24 h to form prepolymer.",
+        "Cross-link prepolymer with Bcc cross-linker in THF using C16H36O4Ti catalyst at 25 °C.",
+        "Cast solution into Teflon mold, heat at 40 °C for 12 h, ramp from 40 to 50 °C for 12 h, and vacuum dry at 50 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PUE-4",
+    "synthesis": {
+      "target_compound": "PUE-4",
+      "starting_materials": [
+        {"name": "Bcc", "amount": 1.65, "unit": "mmol"},
+        {"name": "ATBN (Mn = 402 g/mol)", "amount": 60.0, "unit": "mmol"},
+        {"name": "C16H36O4Ti", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "React Bcc and ATBN in NMP at 100 °C under N2 for 24 h to form prepolymer.",
+        "Cross-link prepolymer with Bcc cross-linker in THF using C16H36O4Ti catalyst at 25 °C.",
+        "Cast solution into Teflon mold, heat at 40 °C for 12 h, ramp from 40 to 50 °C for 12 h, and vacuum dry at 50 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "Td5%", "value": 214.0, "unit": "C", "condition": "pristine"},
+      {"name": "stress relaxation time", "value": 547.0, "unit": "s", "condition": "90 °C (50% strain)"},
+      {"name": "stress relaxation time", "value": 132.0, "unit": "s", "condition": "120 °C (50% strain)"},
+      {"name": "activation energy (Ea)", "value": 55.09, "unit": "kJ/mol", "condition": "stress relaxation (50-120 °C)"},
+      {"name": "Young's modulus", "value": 1.04, "unit": "MPa", "condition": "pristine (strain rate 0.004 s^-1)"},
+      {"name": "Young's modulus", "value": 4.64, "unit": "MPa", "condition": "pristine (strain rate 0.3 s^-1)"},
+      {"name": "self-healing efficiency", "value": 34.9, "unit": "%", "condition": "healed at 85 °C for 12 h"},
+      {"name": "self-healing efficiency", "value": 62.8, "unit": "%", "condition": "healed at 100 °C for 6 h"},
+      {"name": "self-healing efficiency", "value": 88.4, "unit": "%", "condition": "healed at 100 °C for 12 h"},
+      {"name": "monomer recovery (di(trimethylolpropane))", "value": 75.0, "unit": "%", "condition": "acid hydrolysis in 1 M HCl at 100 °C for 24 h"}
+    ]
+  },
+  {
+    "material": "PUE-5",
+    "synthesis": {
+      "target_compound": "PUE-5",
+      "starting_materials": [
+        {"name": "Bcc", "amount": 1.72, "unit": "mmol"},
+        {"name": "ATBN (Mn = 402 g/mol)", "amount": 60.0, "unit": "mmol"},
+        {"name": "C16H36O4Ti", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "React Bcc (0.5 g, 1.65 mmol) and ATBN (29 g, 60 mmol) in NMP at 100 °C under N2 for 24 h to form prepolymer.",
+        "Cross-link prepolymer with Bcc cross-linker (0.519 g, 1.720 mmol) in THF using C16H36O4Ti catalyst at 25 °C.",
+        "Cast solution into Teflon mold, heat at 40 °C for 12 h, ramp from 40 to 50 °C for 12 h, and vacuum dry at 50 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 2.09, "unit": "MPa", "condition": "pristine (strain rate 0.083 s^-1)"}
+    ]
+  }
+]

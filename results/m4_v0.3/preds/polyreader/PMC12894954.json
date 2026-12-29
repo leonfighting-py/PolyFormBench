@@ -1,0 +1,377 @@
+{
+  "metadata": {
+    "doi": "10.1038/s41467-025-68263-6",
+    "title": "Dynamic decrosslinking enables self-healing, reprocessability, and upcycling in polyurethane networks",
+    "year": 2026
+  },
+  "samples": [
+    {
+      "sample_id": "PHD",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 4.0,
+          "unit": "g"
+        },
+        {
+          "name": "HMDI",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "DEA",
+          "smiles": "OCCNCCO",
+          "amount": 0.14,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "optical transmittance",
+          "value": "90.2",
+          "unit": "%",
+          "condition": "as-synthesized, at 650 nm"
+        },
+        {
+          "name": "tensile strength",
+          "value": "31.4",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "273.5",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "first-cycle rebound efficiency",
+          "value": "85",
+          "unit": "%",
+          "condition": "as-synthesized, 500% strain cyclic loading-unloading"
+        },
+        {
+          "name": "fracture energy",
+          "value": "103.1",
+          "unit": "kJ/m^2",
+          "condition": "as-synthesized, single-edge notched tensile test"
+        },
+        {
+          "name": "puncture energy",
+          "value": "381.6",
+          "unit": "mJ",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "crosslinking density",
+          "value": "2.1",
+          "unit": "kmol/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "maximum decomposition temperature (TGA)",
+          "value": "414.8",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "-56.4",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "flow temperature (Tf)",
+          "value": "162.7",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "stress relaxation time",
+          "value": "398",
+          "unit": "s",
+          "condition": "110 C"
+        },
+        {
+          "name": "stress relaxation time",
+          "value": "10.2",
+          "unit": "s",
+          "condition": "140 C"
+        },
+        {
+          "name": "activation energy (Ea)",
+          "value": "157.8",
+          "unit": "kJ/mol",
+          "condition": "stress relaxation (110-140 C)"
+        }
+      ]
+    },
+    {
+      "sample_id": "PHP",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 4.0,
+          "unit": "g"
+        },
+        {
+          "name": "HMDI",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "PDO",
+          "smiles": "OCCCCCO",
+          "amount": 0.208,
+          "unit": "g"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PHT",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 4.0,
+          "unit": "g"
+        },
+        {
+          "name": "HMDI",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "TEA",
+          "smiles": "OCCN(CCO)CCO",
+          "amount": 0.199,
+          "unit": "g"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PHD-HA",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PHD",
+          "smiles": null,
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "n-hexylamine (HA)",
+          "smiles": "CCCCCCN",
+          "amount": 0.02,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "24.7",
+          "unit": "MPa",
+          "condition": "solvent decrosslinked with 0.1 M HA in DMF"
+        },
+        {
+          "name": "toughness",
+          "value": "209.8",
+          "unit": "MJ/m^3",
+          "condition": "solvent decrosslinked with 0.1 M HA in DMF"
+        },
+        {
+          "name": "Mn (GPC)",
+          "value": "28.4",
+          "unit": "kg/mol",
+          "condition": "solvent decrosslinked with 0.1 M HA in DMF"
+        },
+        {
+          "name": "PDI (GPC)",
+          "value": "2.8",
+          "unit": "",
+          "condition": "solvent decrosslinked with 0.1 M HA in DMF"
+        },
+        {
+          "name": "tensile strength",
+          "value": "23.7",
+          "unit": "MPa",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "name": "toughness",
+          "value": "201.1",
+          "unit": "MJ/m^3",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "name": "Mn (GPC)",
+          "value": "34.8",
+          "unit": "kg/mol",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "name": "PDI (GPC)",
+          "value": "3.3",
+          "unit": "",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "-50.2",
+          "unit": "C",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "name": "flow temperature (Tf)",
+          "value": "103.7",
+          "unit": "C",
+          "condition": "hot-pressed decrosslinked with HA at 120 C, 10 MPa for 2 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PHD-HDA",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PHD",
+          "smiles": null,
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "1,6-hexanediamine (HDA)",
+          "smiles": "NCCCCCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-47.1",
+          "unit": "C",
+          "condition": "hot-pressed decrosslinked with HDA"
+        },
+        {
+          "name": "Mn (GPC)",
+          "value": "68.3",
+          "unit": "kg/mol",
+          "condition": "hot-pressed decrosslinked with HDA"
+        }
+      ]
+    },
+    {
+      "sample_id": "PHD-HA/GF",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PHD-HA",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "glass fiber (GF)",
+          "smiles": null,
+          "amount": 2.3,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "355.1",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "63.8",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "impact strength",
+          "value": "2.6",
+          "unit": "MJ/m^2",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PHD-HA/CNT5%",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PHD-HA",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "multi-walled carbon nanotubes (CNTs)",
+          "smiles": null,
+          "amount": 0.05,
+          "unit": "g"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PHD-HA/CNT10%",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PHD-HA",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "multi-walled carbon nanotubes (CNTs)",
+          "smiles": null,
+          "amount": 0.1,
+          "unit": "g"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PHD-HA/CNT15%",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PHD-HA",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "multi-walled carbon nanotubes (CNTs)",
+          "smiles": null,
+          "amount": 0.15,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "EMI shielding effectiveness",
+          "value": "28.1",
+          "unit": "dB",
+          "condition": "as-synthesized, 2-18 GHz"
+        }
+      ]
+    }
+  ]
+}

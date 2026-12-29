@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "doi": "10.1002/advs.202516901",
+    "title": "Self-Healing and Reprocessable Soft Robots Using 3D Digital Light Printing",
+    "year": 2025
+  },
+  "samples": [
+    {
+      "sample_id": "Formulation 1 (mPPG-2000/EGMEA/IBOA 1:106:106)",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "mPPG-2000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "EGMEA",
+          "smiles": "COCCOC(=O)C=C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "IBOA",
+          "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "2.01",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "415",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "mPPG-2000/EGMEA/IBOA 1:106:86",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "mPPG-2000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "EGMEA",
+          "smiles": "COCCOC(=O)C=C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "IBOA",
+          "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+          "amount": 86.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "2.75",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "380",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Formulation 2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "mPPG-2000",
+          "smiles": null,
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "EGMEA",
+          "smiles": "COCCOC(=O)C=C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "IBOA",
+          "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "3.51",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "454",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "11.0",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "activation energy (Ea)",
+          "value": "51.5",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "40",
+          "unit": "%",
+          "condition": "healed at 25 C for 24 h"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "31",
+          "unit": "%",
+          "condition": "healed at 25 C for 24 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "43",
+          "unit": "%",
+          "condition": "healed at 40 C for 24 h"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "34",
+          "unit": "%",
+          "condition": "healed at 40 C for 24 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "2.4",
+          "unit": "MPa",
+          "condition": "reprocessed by cryogrinding and compression molding at 150 C for 1 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "480.1",
+          "unit": "%",
+          "condition": "reprocessed by cryogrinding and compression molding at 150 C for 1 h"
+        },
+        {
+          "name": "healing efficiency (gripper functional)",
+          "value": "94.5",
+          "unit": "%",
+          "condition": "3D-printed gripper punctured and healed at 25 C for 24 h"
+        },
+        {
+          "name": "healing efficiency (crawler functional)",
+          "value": "87.5",
+          "unit": "%",
+          "condition": "3D-printed crawler cut in half and healed at 25 C for 24 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "Formulation 6",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "mPPG-230",
+          "smiles": null,
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "EGMEA",
+          "smiles": "COCCOC(=O)C=C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "IBOA",
+          "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "18.7",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Formulation 7",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "mPPG-4000",
+          "smiles": null,
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "EGMEA",
+          "smiles": "COCCOC(=O)C=C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "IBOA",
+          "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "3.2",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "81",
+          "unit": "%",
+          "condition": "healed at 40 C for 48 h"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "73",
+          "unit": "%",
+          "condition": "healed at 40 C for 48 h"
+        }
+      ]
+    }
+  ]
+}

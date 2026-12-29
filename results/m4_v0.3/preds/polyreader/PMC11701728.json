@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "doi": "10.1039/d4sc06855f",
+    "title": "Chemodynamic covalent adaptable network-induced robust, self-healing, and degradable fluorescent elastomers for multicolor information encryption",
+    "year": 2024
+  },
+  "samples": [
+    {
+      "sample_id": "PICPU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "curcumin",
+          "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tm (DSC)",
+          "value": "40",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "0.10",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "2161.42",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB0.25PU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "curcumin",
+          "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "1,4-benzenediboronic acid (BDA)",
+          "smiles": "OB(O)c1ccc(B(O)O)cc1",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "9.35",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1983.62",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB0.5PU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "curcumin",
+          "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "1,4-benzenediboronic acid (BDA)",
+          "smiles": "OB(O)c1ccc(B(O)O)cc1",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "16.07",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1795.29",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB1.0PU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "curcumin",
+          "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "1,4-benzenediboronic acid (BDA)",
+          "smiles": "OB(O)c1ccc(B(O)O)cc1",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-40",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td (TGA)",
+          "value": "283",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "33.44",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1265.34",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "15.33",
+          "unit": "MPa",
+          "condition": "healed at room temperature for 72 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "45.83",
+          "unit": "%",
+          "condition": "healed at room temperature for 72 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "20.08",
+          "unit": "MPa",
+          "condition": "treated with ethanol/water for 5 min, healed at room temperature for 72 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "60.04",
+          "unit": "%",
+          "condition": "treated with ethanol/water for 5 min, healed at room temperature for 72 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "94.67",
+          "unit": "%",
+          "condition": "healed at 70 C for 24 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PCL-IPDI",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "0.2",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PCL-IPDI-BDA",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "polycaprolactone (PCL) polyol",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "1,4-benzenediboronic acid (BDA)",
+          "smiles": "OB(O)c1ccc(B(O)O)cc1",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "2",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    }
+  ]
+}

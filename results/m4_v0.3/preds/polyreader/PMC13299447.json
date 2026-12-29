@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "doi": "10.3390/gels12060555",
+    "title": "Robust Polyurethane Hydrogels Based on Dynamic Disulfide Bonds and Pendant Tertiary Amines with Room-Temperature Self-Healing and pH Responsiveness",
+    "year": 2026
+  },
+  "samples": [
+    {
+      "sample_id": "PUG-I",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PEG-600",
+          "smiles": null,
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-dimethylamino-1,2-propanediol (DAP)",
+          "smiles": "CN(C)CC(O)CO",
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 30.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3,3'-dithiodipropane-1,2-diol (DSO)",
+          "smiles": "OCC(O)CSSCC(O)CO",
+          "amount": 5.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-2.0",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "45",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "compressive strength",
+          "value": "0.633",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 90% strain)"
+        },
+        {
+          "name": "puncture strength",
+          "value": "0.121",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 70 mm displacement)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "94.5",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 6 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PUG-II",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PEG-1000",
+          "smiles": null,
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-dimethylamino-1,2-propanediol (DAP)",
+          "smiles": "CN(C)CC(O)CO",
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 30.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3,3'-dithiodipropane-1,2-diol (DSO)",
+          "smiles": "OCC(O)CSSCC(O)CO",
+          "amount": 5.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-3.8",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "45",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "tensile strength",
+          "value": "0.448",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "489",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "compressive strength",
+          "value": "0.371",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 90% strain)"
+        },
+        {
+          "name": "puncture strength",
+          "value": "0.089",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 70 mm displacement)"
+        },
+        {
+          "name": "stress retention ratio",
+          "value": "92.7",
+          "unit": "%",
+          "condition": "cyclic tension after 5 cycles at 200% strain"
+        },
+        {
+          "name": "residual strain",
+          "value": "15.9",
+          "unit": "%",
+          "condition": "cyclic tension after 5 cycles at 200% strain"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "72.5",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 2 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "90.2",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 6 h (1st cycle)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92.8",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 12 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "82.2",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 6 h (3rd cycle)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "68.9",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 6 h (5th cycle)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "61.2",
+          "unit": "%",
+          "condition": "healed at 25 C and 50% RH for 6 h (8th cycle)"
+        }
+      ]
+    },
+    {
+      "sample_id": "PUG-III",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PEG-1500",
+          "smiles": null,
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-dimethylamino-1,2-propanediol (DAP)",
+          "smiles": "CN(C)CC(O)CO",
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 30.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3,3'-dithiodipropane-1,2-diol (DSO)",
+          "smiles": "OCC(O)CSSCC(O)CO",
+          "amount": 5.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-7.5",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "45",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "puncture strength",
+          "value": "0.055",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 70 mm displacement)"
+        }
+      ]
+    },
+    {
+      "sample_id": "PUG-IV",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PEG-2000",
+          "smiles": null,
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-dimethylamino-1,2-propanediol (DAP)",
+          "smiles": "CN(C)CC(O)CO",
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 30.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3,3'-dithiodipropane-1,2-diol (DSO)",
+          "smiles": "OCC(O)CSSCC(O)CO",
+          "amount": 5.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-9.2",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "45",
+          "unit": "C",
+          "condition": "as-synthesized (freeze-dried)"
+        },
+        {
+          "name": "compressive strength",
+          "value": "0.086",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 90% strain)"
+        },
+        {
+          "name": "puncture strength",
+          "value": "0.032",
+          "unit": "MPa",
+          "condition": "as-synthesized (at 70 mm displacement)"
+        }
+      ]
+    }
+  ]
+}

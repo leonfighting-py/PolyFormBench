@@ -1,0 +1,184 @@
+[
+  {
+    "material": "VPU-10",
+    "synthesis": {
+      "target_compound": "VPU-10",
+      "starting_materials": [
+        {"name": "vanillin-based bisphenol (VBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 10.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize VBP from vanillin via Tf2O protection, SmI2-catalyzed Tishchenko coupling (50 °C, 12 h), and one-pot SmI2/TEA/H2O phenol deprotection (RT, 24 h).",
+        "Polymerize VBP, LDI, and glycerol (10 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 13.1, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 431.0, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 203.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "storage modulus", "value": 3000.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 29.1, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 28.0, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "VPU-20",
+    "synthesis": {
+      "target_compound": "VPU-20",
+      "starting_materials": [
+        {"name": "vanillin-based bisphenol (VBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 20.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize VBP from vanillin via Tf2O protection, SmI2-catalyzed Tishchenko coupling (50 °C, 12 h), and one-pot SmI2/TEA/H2O phenol deprotection (RT, 24 h).",
+        "Polymerize VBP, LDI, and glycerol (20 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film.",
+        "Reprocess shredded films via hot pressing at 150 °C under 3 MPa for 8 min."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 19.6, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 302.0, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 228.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "storage modulus", "value": 3300.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 29.0, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 34.0, "unit": "C", "condition": "pristine"},
+      {"name": "shape recovery ratio", "value": 96.5, "unit": "%", "condition": "pristine, average over 3 cycles"},
+      {"name": "shape recovery ratio", "value": 95.8, "unit": "%", "condition": "reconfigured at 140 °C for 20 min, average over 3 cycles"},
+      {"name": "tensile strength", "value": 18.7, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 292.0, "unit": "%", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 233.0, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "reprocessing efficiency (tensile strength)", "value": 95.4, "unit": "%", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "reprocessing efficiency (elongation at break)", "value": 96.8, "unit": "%", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile strength", "value": 18.3, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 286.0, "unit": "%", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 237.0, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "reprocessing efficiency (tensile strength)", "value": 93.3, "unit": "%", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "reprocessing efficiency (elongation at break)", "value": 95.3, "unit": "%", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"}
+    ]
+  },
+  {
+    "material": "VPU-30",
+    "synthesis": {
+      "target_compound": "VPU-30",
+      "starting_materials": [
+        {"name": "vanillin-based bisphenol (VBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 30.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize VBP from vanillin via Tf2O protection, SmI2-catalyzed Tishchenko coupling (50 °C, 12 h), and one-pot SmI2/TEA/H2O phenol deprotection (RT, 24 h).",
+        "Polymerize VBP, LDI, and glycerol (30 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 24.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 249.0, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 293.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "storage modulus", "value": 3500.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 30.5, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 40.0, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "VPU-50",
+    "synthesis": {
+      "target_compound": "VPU-50",
+      "starting_materials": [
+        {"name": "vanillin-based bisphenol (VBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 50.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize VBP from vanillin via Tf2O protection, SmI2-catalyzed Tishchenko coupling (50 °C, 12 h), and one-pot SmI2/TEA/H2O phenol deprotection (RT, 24 h).",
+        "Polymerize VBP, LDI, and glycerol (50 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 28.6, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 69.2, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 644.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "storage modulus", "value": 3700.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 16.1, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 50.0, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "HPU-20",
+    "synthesis": {
+      "target_compound": "HPU-20",
+      "starting_materials": [
+        {"name": "p-hydroxybenzaldehyde-based bisphenol (p-HBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 20.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize p-HBP from p-hydroxybenzaldehyde via Tf2O protection, SmI2-catalyzed Tishchenko coupling, and one-pot phenol deprotection.",
+        "Polymerize p-HBP, LDI, and glycerol (20 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film.",
+        "Reprocess shredded films via hot pressing at 150 °C under 3 MPa for 8 min."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 16.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 385.0, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 108.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "storage modulus", "value": 2000.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 29.2, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 34.0, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 16.2, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 371.0, "unit": "%", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 114.0, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile strength", "value": 15.4, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 356.0, "unit": "%", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 117.0, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"}
+    ]
+  },
+  {
+    "material": "SPU-20",
+    "synthesis": {
+      "target_compound": "SPU-20",
+      "starting_materials": [
+        {"name": "syringaldehyde-based bisphenol (SBP)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 20.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Synthesize SBP from syringaldehyde via Tf2O protection, SmI2-catalyzed Tishchenko coupling, and one-pot phenol deprotection.",
+        "Polymerize SBP, LDI, and glycerol (20 mol% of total hydroxyl groups from glycerol) to form crosslinked bio-based polyurethane vitrimer film.",
+        "Reprocess shredded films via hot pressing at 150 °C under 3 MPa for 8 min."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 33.2, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 10.0, "unit": "%", "condition": "pristine"},
+      {"name": "tensile modulus", "value": 774.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 1.6, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 35.0, "unit": "C", "condition": "pristine"},
+      {"name": "melting temperature (Tm)", "value": 143.0, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 31.3, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 9.5, "unit": "%", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 782.0, "unit": "MPa", "condition": "reprocessed 1 cycle (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile strength", "value": 29.5, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "elongation at break", "value": 9.1, "unit": "%", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"},
+      {"name": "tensile modulus", "value": 779.0, "unit": "MPa", "condition": "reprocessed 2 cycles (hot pressing at 150 °C, 3 MPa, 8 min)"}
+    ]
+  },
+  {
+    "material": "APU-20",
+    "synthesis": {
+      "target_compound": "APU-20",
+      "starting_materials": [
+        {"name": "bisphenol A (BPA)", "amount": null, "unit": null},
+        {"name": "lysine-derived diisocyanate (LDI)", "amount": null, "unit": null},
+        {"name": "glycerol", "amount": 20.0, "unit": "mol_pct"}
+      ],
+      "steps": [
+        "Polymerize BPA, LDI, and glycerol (20 mol% of total hydroxyl groups from glycerol) to form crosslinked BPA-based polyurethane control film."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": 60.0, "unit": "C", "condition": "pristine"}
+    ]
+  }
+]

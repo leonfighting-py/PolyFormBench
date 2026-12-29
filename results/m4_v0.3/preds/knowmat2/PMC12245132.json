@@ -1,0 +1,733 @@
+{
+  "compositions": [
+    {
+      "composition": "VPU-10",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "13.1 ± 1.5",
+          "value_numeric": 13.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "431 ± 15.2",
+          "value_numeric": 431.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "203 ± 24",
+          "value_numeric": 203.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "3.0",
+          "value_numeric": 3.0,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "DMA, glassy state"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "29.1 ± 2.1",
+          "value_numeric": 29.1,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "28",
+          "value_numeric": 28.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": "",
+          "value": "~41",
+          "value_numeric": 41.0,
+          "value_type": "approximate",
+          "unit": "%/day",
+          "measurement_condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "composition": "VPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "19.6 ± 1.2",
+          "value_numeric": 19.6,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "302 ± 12.8",
+          "value_numeric": 302.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "228 ± 18",
+          "value_numeric": 228.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "3.3",
+          "value_numeric": 3.3,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "DMA, glassy state"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "29.0 ± 1.8",
+          "value_numeric": 29.0,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "34",
+          "value_numeric": 34.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "tensile strength retention",
+          "property_symbol": "",
+          "value": "95.4",
+          "value_numeric": 95.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break retention",
+          "property_symbol": "",
+          "value": "96.8",
+          "value_numeric": 96.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "tensile strength retention",
+          "property_symbol": "",
+          "value": "93.3",
+          "value_numeric": 93.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break retention",
+          "property_symbol": "",
+          "value": "95.3",
+          "value_numeric": 95.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "shape recovery ratio",
+          "property_symbol": "",
+          "value": "96.5",
+          "value_numeric": 96.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "original specimen, average over 3 shape memory cycles"
+        },
+        {
+          "property_name": "shape recovery ratio",
+          "property_symbol": "",
+          "value": "95.8",
+          "value_numeric": 95.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reconfigured specimen, average over 3 shape memory cycles"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": "",
+          "value": "~29",
+          "value_numeric": 29.0,
+          "value_type": "approximate",
+          "unit": "%/day",
+          "measurement_condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": "",
+          "value": "~5.6",
+          "value_numeric": 5.6,
+          "value_type": "approximate",
+          "unit": "%/day",
+          "measurement_condition": "0.1 M NaOH in MeOH/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "composition": "Re1-VPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "18.7 ± 2.2",
+          "value_numeric": 18.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "292 ± 13.2",
+          "value_numeric": 292.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "233 ± 21",
+          "value_numeric": 233.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "Re2-VPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "18.3 ± 1.9",
+          "value_numeric": 18.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "286 ± 11.4",
+          "value_numeric": 286.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "237 ± 24",
+          "value_numeric": 237.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "VPU-30",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "24.7 ± 1.8",
+          "value_numeric": 24.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "249 ± 13.3",
+          "value_numeric": 249.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "293 ± 28",
+          "value_numeric": 293.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "3.5",
+          "value_numeric": 3.5,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "DMA, glassy state"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "30.5 ± 2.3",
+          "value_numeric": 30.5,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "40",
+          "value_numeric": 40.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        }
+      ]
+    },
+    {
+      "composition": "VPU-50",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "28.6 ± 2.1",
+          "value_numeric": 28.6,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "69.2 ± 3.9",
+          "value_numeric": 69.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "644 ± 48",
+          "value_numeric": 644.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "3.7",
+          "value_numeric": 3.7,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "DMA, glassy state"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "16.1 ± 1.2",
+          "value_numeric": 16.1,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "50",
+          "value_numeric": 50.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC (Table 1; text reports 54 C)"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": "",
+          "value": "~10",
+          "value_numeric": 10.0,
+          "value_type": "approximate",
+          "unit": "%/day",
+          "measurement_condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "composition": "HPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "16.7 ± 1.6",
+          "value_numeric": 16.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "385 ± 16.4",
+          "value_numeric": 385.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "108 ± 15",
+          "value_numeric": 108.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "2.0",
+          "value_numeric": 2.0,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "DMA, glassy state"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "29.2 ± 2.4",
+          "value_numeric": 29.2,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "34",
+          "value_numeric": 34.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        }
+      ]
+    },
+    {
+      "composition": "Re1-HPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "16.2 ± 2.4",
+          "value_numeric": 16.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "371 ± 14.7",
+          "value_numeric": 371.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "114 ± 17",
+          "value_numeric": 114.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "Re2-HPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "15.4 ± 2.1",
+          "value_numeric": 15.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "356 ± 15.3",
+          "value_numeric": 356.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "117 ± 13",
+          "value_numeric": 117.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "SPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "33.2 ± 2.3",
+          "value_numeric": 33.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "10.0 ± 1.6",
+          "value_numeric": 10.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "774 ± 83",
+          "value_numeric": 774.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile modulus"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "1.6 ± 0.2",
+          "value_numeric": 1.6,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "35",
+          "value_numeric": 35.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "melting temperature",
+          "property_symbol": "Tm",
+          "value": "~143",
+          "value_numeric": 143.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC endothermic melting peak"
+        }
+      ]
+    },
+    {
+      "composition": "Re1-SPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "31.3 ± 2.8",
+          "value_numeric": 31.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "9.5 ± 2.1",
+          "value_numeric": 9.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "782 ± 72",
+          "value_numeric": 782.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 1 cycle, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "Re2-SPU-20",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "29.5 ± 1.6",
+          "value_numeric": 29.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "9.1 ± 1.8",
+          "value_numeric": 9.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "779 ± 79",
+          "value_numeric": 779.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed 2 cycles, hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "composition": "APU-20",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "60",
+          "value_numeric": 60.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "degradation rate",
+          "property_symbol": "",
+          "value": "~1.7",
+          "value_numeric": 1.7,
+          "value_type": "approximate",
+          "unit": "%/day",
+          "measurement_condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "composition": "VPU-p",
+      "properties": [
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "~220-230",
+          "value_numeric": 225.0,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        }
+      ]
+    },
+    {
+      "composition": "L-VPU",
+      "properties": [
+        {
+          "property_name": "dissociation temperature",
+          "property_symbol": "TD",
+          "value": "~100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "in situ ATR-IR, free -NCO peak at 2270 cm^-1"
+        }
+      ]
+    },
+    {
+      "composition": "L-HPU",
+      "properties": [
+        {
+          "property_name": "dissociation temperature",
+          "property_symbol": "TD",
+          "value": "~70",
+          "value_numeric": 70.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "in situ ATR-IR, free -NCO peak at 2270 cm^-1"
+        }
+      ]
+    },
+    {
+      "composition": "L-SPU",
+      "properties": [
+        {
+          "property_name": "dissociation temperature",
+          "property_symbol": "TD",
+          "value": "~120",
+          "value_numeric": 120.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "in situ ATR-IR, free -NCO peak at 2270 cm^-1"
+        }
+      ]
+    },
+    {
+      "composition": "L-APU",
+      "properties": [
+        {
+          "property_name": "dissociation temperature",
+          "property_symbol": "TD",
+          "value": "~120-130",
+          "value_numeric": 125.0,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "in situ ATR-IR, free -NCO peak at 2270 cm^-1"
+        }
+      ]
+    }
+  ]
+}

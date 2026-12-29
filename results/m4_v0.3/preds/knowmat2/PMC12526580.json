@@ -1,0 +1,209 @@
+{
+  "compositions": [
+    {
+      "composition": "PU-S0",
+      "properties": [
+        {
+          "property_name": "light transmittance",
+          "property_symbol": "",
+          "value": "60.4",
+          "value_numeric": 60.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "UV-Vis, 320-800 nm, room temperature, 1.0 mm film thickness"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "11.2 ± 0.5",
+          "value_numeric": 11.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "586.6",
+          "value_numeric": 586.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PU-S2",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "10.0 ± 0.5",
+          "value_numeric": 10.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "495.2",
+          "value_numeric": 495.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PU-S5",
+      "properties": [
+        {
+          "property_name": "water contact angle",
+          "property_symbol": "WCA",
+          "value": "97.5",
+          "value_numeric": 97.5,
+          "value_type": "exact",
+          "unit": "deg",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "-30.1",
+          "value_numeric": -30.1,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "light transmittance",
+          "property_symbol": "",
+          "value": "70.6",
+          "value_numeric": 70.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "UV-Vis, 320-800 nm, room temperature, 1.0 mm film thickness"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "11.3 ± 0.5",
+          "value_numeric": 11.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "558.6",
+          "value_numeric": 558.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "density",
+          "property_symbol": "rho_foam",
+          "value": "0.12",
+          "value_numeric": 0.12,
+          "value_type": "exact",
+          "unit": "g/cm^3",
+          "measurement_condition": "foam after scCO2 foaming"
+        },
+        {
+          "property_name": "expansion ratio",
+          "property_symbol": "ER",
+          "value": "~10",
+          "value_numeric": 10.0,
+          "value_type": "approximate",
+          "unit": "fold",
+          "measurement_condition": "scCO2 foaming at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "property_name": "void fraction",
+          "property_symbol": "VF",
+          "value": "90",
+          "value_numeric": 90.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "scCO2 foaming at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "property_name": "average cell size",
+          "property_symbol": "Dn",
+          "value": "14.3",
+          "value_numeric": 14.3,
+          "value_type": "exact",
+          "unit": "um",
+          "measurement_condition": "scCO2 foaming at 15 MPa, 70 C, 1 h"
+        },
+        {
+          "property_name": "cell density",
+          "property_symbol": "Nf",
+          "value": "2.6 x 10^8",
+          "value_numeric": 260000000.0,
+          "value_type": "exact",
+          "unit": "cell/cm^3",
+          "measurement_condition": "scCO2 foaming at 15 MPa, 70 C, 1 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-S8",
+      "properties": [
+        {
+          "property_name": "light transmittance",
+          "property_symbol": "",
+          "value": "73.9",
+          "value_numeric": 73.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "UV-Vis, 320-800 nm, room temperature, 1.0 mm film thickness"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "13.7 ± 0.5",
+          "value_numeric": 13.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "656.2",
+          "value_numeric": 656.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PU-S10",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "14.0 ± 0.5",
+          "value_numeric": 14.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "611.0",
+          "value_numeric": 611.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine film, ~1 mm thickness, 100 mm/min, room temperature"
+        }
+      ]
+    }
+  ]
+}

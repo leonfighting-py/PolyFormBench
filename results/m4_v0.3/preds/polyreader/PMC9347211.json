@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "doi": "10.1039/d2ra03250c",
+    "title": "A stretchable and healable elastomer with shape memory capability based on multiple hydrogen bonds",
+    "year": 2022
+  },
+  "samples": [
+    {
+      "sample_id": "HM-PU1",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 2.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 6.7,
+          "unit": "mmol"
+        },
+        {
+          "name": "isophorone diamine (IPDA)",
+          "smiles": "CC1(C)CC(CC(C)(CN)C1)N",
+          "amount": 4.7,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-56.4",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td (TGA)",
+          "value": "273",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "39.7",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "111.65",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "shape recovery ratio",
+          "value": "100",
+          "unit": "%",
+          "condition": "stretched to 300%, fixed at room temperature, recovered at 70 C"
+        }
+      ]
+    },
+    {
+      "sample_id": "HM-PU2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diamine (IPDA)",
+          "smiles": "CC1(C)CC(CC(C)(CN)C1)N",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "HM-PU3",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "isophorone diamine (IPDA)",
+          "smiles": "CC1(C)CC(CC(C)(CN)C1)N",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "healing efficiency (stress)",
+          "value": "80",
+          "unit": "%",
+          "condition": "healed at 50 C for 10 h"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "90",
+          "unit": "%",
+          "condition": "healed at 50 C for 10 h"
+        },
+        {
+          "name": "healing efficiency",
+          "value": "96",
+          "unit": "%",
+          "condition": "healed at 50 C"
+        }
+      ]
+    }
+  ]
+}

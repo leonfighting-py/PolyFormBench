@@ -1,0 +1,279 @@
+[
+  {
+    "material": "D10A0WPU",
+    "synthesis": {
+      "target_compound": "D10A0WPU",
+      "starting_materials": [
+        {
+          "name": "PTMEG",
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 17.2,
+          "unit": "g"
+        },
+        {
+          "name": "DMG",
+          "amount": 10.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DBTDL",
+          "amount": 0.14,
+          "unit": "g"
+        },
+        {
+          "name": "DMPA",
+          "amount": 4.03,
+          "unit": "g"
+        },
+        {
+          "name": "TEA",
+          "amount": 3.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Place dehydrated PTMEG (30.0 g, 30 mmol) in a glass flask under N2 and add IPDI (17.2 g, 77.4 mmol) and DMG (DMG:AGM molar ratio 10:0) at 70 °C.",
+        "Cool to 60 °C, add DBTDL (0.14 g) dropwise, and react at 80 °C for 3 h.",
+        "Add DMPA (4.03 g) for chain extension for 3 h (using acetone to reduce viscosity if needed).",
+        "Neutralize dropwise with TEA (3.0 g) at 30 °C for 0.5 h to obtain polyurethane prepolymer.",
+        "Emulsify with deionized water at 1500 rpm for 1 h, cast into PTFE molds, and dry at room temperature for 7 days to constant weight."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 11.65,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1119.0,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td5%",
+        "value": 245.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Tg",
+        "value": -50.0,
+        "unit": "C",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "D8A2WPU",
+    "synthesis": {
+      "target_compound": "D8A2WPU",
+      "starting_materials": [
+        {
+          "name": "PTMEG",
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 17.2,
+          "unit": "g"
+        },
+        {
+          "name": "DMG",
+          "amount": 8.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "AGM",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DBTDL",
+          "amount": 0.14,
+          "unit": "g"
+        },
+        {
+          "name": "DMPA",
+          "amount": 4.03,
+          "unit": "g"
+        },
+        {
+          "name": "TEA",
+          "amount": 3.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Place dehydrated PTMEG (30.0 g, 30 mmol) in a glass flask under N2 and add IPDI (17.2 g, 77.4 mmol) and DMG (DMG:AGM molar ratio 8:2) at 70 °C.",
+        "Cool to 60 °C, add DBTDL (0.14 g) dropwise, and react at 80 °C for 3 h.",
+        "Add DMPA (4.03 g) for chain extension for 3 h (using acetone to reduce viscosity if needed).",
+        "Neutralize dropwise with TEA (3.0 g) at 30 °C for 0.5 h to obtain polyurethane prepolymer.",
+        "Emulsify with deionized water containing dissolved AGM at 1500 rpm for 1 h, cast into PTFE molds, and dry at room temperature for 7 days to constant weight."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 33.04,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 954.79,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "toughness",
+        "value": 90.66,
+        "unit": "MJ/m^3",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td5%",
+        "value": 239.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Tg",
+        "value": -50.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "healing efficiency (tensile strength)",
+        "value": 90.1,
+        "unit": "%",
+        "condition": "healed at 80 °C for 24 h"
+      },
+      {
+        "name": "healing efficiency (elongation at break)",
+        "value": 86.6,
+        "unit": "%",
+        "condition": "healed at 80 °C for 24 h"
+      },
+      {
+        "name": "residual strain",
+        "value": 88.02,
+        "unit": "%",
+        "condition": "cyclic tensile test at 100-600% strain"
+      }
+    ]
+  },
+  {
+    "material": "D6A4WPU",
+    "synthesis": {
+      "target_compound": "D6A4WPU",
+      "starting_materials": [
+        {
+          "name": "PTMEG",
+          "amount": 30.0,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 17.2,
+          "unit": "g"
+        },
+        {
+          "name": "DMG",
+          "amount": 6.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "AGM",
+          "amount": 4.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DBTDL",
+          "amount": 0.14,
+          "unit": "g"
+        },
+        {
+          "name": "DMPA",
+          "amount": 4.03,
+          "unit": "g"
+        },
+        {
+          "name": "TEA",
+          "amount": 3.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Place dehydrated PTMEG (30.0 g, 30 mmol) in a glass flask under N2 and add IPDI (17.2 g, 77.4 mmol) and DMG (DMG:AGM molar ratio 6:4) at 70 °C.",
+        "Cool to 60 °C, add DBTDL (0.14 g) dropwise, and react at 80 °C for 3 h.",
+        "Add DMPA (4.03 g) for chain extension for 3 h (using acetone to reduce viscosity if needed).",
+        "Neutralize dropwise with TEA (3.0 g) at 30 °C for 0.5 h to obtain polyurethane prepolymer.",
+        "Emulsify with deionized water containing dissolved AGM at 1500 rpm for 1 h, cast into PTFE molds, and dry at room temperature for 7 days to constant weight."
+      ]
+    },
+    "performance": [
+      {
+        "name": "Td5%",
+        "value": 233.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Tg",
+        "value": -50.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "healing efficiency (tensile strength)",
+        "value": 76.5,
+        "unit": "%",
+        "condition": "healed at 80 °C for 24 h"
+      },
+      {
+        "name": "healing efficiency (elongation at break)",
+        "value": 95.5,
+        "unit": "%",
+        "condition": "healed at 80 °C for 24 h"
+      }
+    ]
+  },
+  {
+    "material": "D8A2WPU-CNT-20%",
+    "synthesis": {
+      "target_compound": "D8A2WPU-CNT-20%",
+      "starting_materials": [
+        {
+          "name": "D8A2WPU",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "CNT",
+          "amount": 20.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "steps": [
+        "Mix CNT dispersed in acetone with D8A2WPU emulsion and 30 mL deionized water at 1000 rpm for 1 h.",
+        "Spread dispersion evenly on a PTFE mold and dry at 80 °C for 6 h to obtain D8A2WPU-CNT-20% composite conductor."
+      ]
+    },
+    "performance": [
+      {
+        "name": "square resistance",
+        "value": 379.4,
+        "unit": "Ohm",
+        "condition": "pristine"
+      }
+    ]
+  }
+]

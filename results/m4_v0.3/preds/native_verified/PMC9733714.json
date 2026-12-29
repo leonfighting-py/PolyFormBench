@@ -1,0 +1,1517 @@
+{
+  "paper_id": "PMC9733714",
+  "doi": "10.1039/d2ra07000f",
+  "title": "Preparation of ecofriendly water-borne polyurethane elastomer with mechanical robustness and self-healable ability based on multi-dynamic interactions",
+  "year": 2022,
+  "journal": "RSC Advances",
+  "license": "CC-BY-NC-3.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "IP-DAP50-BA0-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "IP-DAP50-BA0-WPU: IPDI 75.00 mmol"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "IP-DAP50-BA0-WPU: PTMG 24.00 mmol"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "IP-DAP50-BA0-WPU: DMPA 26.00 mmol"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 25.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "IP-DAP50-BA0-WPU: DAP 25.00 mmol; BA 0.00 mmol"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "Neutralizing agent TEA 26.00 mmol"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes",
+            "quote_or_note": "DBTDL (0.14 g, 0.2 wt%) as the catalyst"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -54.47,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal properties",
+                "quote_or_note": "DMA loss factor tan delta Tg = -54.47 C"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 18.89,
+              "std_dev": 0.92,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "18.89 +/- 0.92 MPa for the pure IP-DAP50-BA0-WPU film"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 898.16,
+              "std_dev": 46.32,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "898.16 +/- 46.32% for the pure IP-DAP50-BA0-WPU film"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 54.82,
+              "std_dev": 1.93,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "54.82 +/- 1.93 MJ m-3 for the pure IP-DAP50-BA0-WPU film"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_60C_36h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 60.0,
+          "duration_h": 36.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 60 C for 36 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 5.63,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strength healed at 60 C for 36 h was 5.63 MPa"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_40h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 40.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 80 C for 40 h without water",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 7.32,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "after thermal repair at 80 C for 40 h, strength was 7.32 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 38.61,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "low self-healing efficiency of 38.61%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Linear control without boric acid (only hydrogen bonds). TGA Td10% = 297.36 C, Td50% = 405.19 C. Full mechanical/healing tables are in SI Tables S2-S4."
+    },
+    {
+      "sample_id": "IP-DAP45-BA5-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "boronic_ester"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 22.5,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 1.67,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Exact pristine mechanical and healing numbers are reported only in SI Tables S2-S4 (not fabricated here)."
+    },
+    {
+      "sample_id": "IP-DAP40-BA10-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "boronic_ester"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 19.98,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 3.33,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -55.15,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal properties",
+                "quote_or_note": "DMA loss factor tan delta Tg = -55.15 C"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 23.88,
+              "std_dev": 0.69,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing mechanism",
+                "quote_or_note": "IP-DAP40-BA10-WPU film had strength of 23.88 +/- 0.69 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 857.98,
+              "std_dev": 26.88,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing mechanism",
+                "quote_or_note": "breaking strain of 857.98 +/- 26.88%"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 73.91,
+              "std_dev": 1.29,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing mechanism",
+                "quote_or_note": "toughness of 73.91 +/- 1.29 MJ m-3"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_60C_36h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 60.0,
+          "duration_h": 36.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 60 C for 36 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.41,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strength healed at 60 C for 36 h was 9.41 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 72.3,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "healing efficiency of elongation of 72.30%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_40h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 40.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 80 C for 40 h without water",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 21.26,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "exhibited stress of 21.26 MPa after 80 C 40 h without water"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 679.52,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strain of 679.52% after 80 C 40 h without water"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 89.07,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "89.07% stress self-healing efficiency"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 79.02,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "79.02% strain self-healing efficiency"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_36h_water_c1",
+          "stimulus": "water_or_moisture",
+          "temperature_C": 80.0,
+          "duration_h": 36.0,
+          "cycle_index": 1,
+          "stimulus_detail": "water-assisted thermal healing at 80 C for 36 h (cut soaked 30 s in water, periodic water dripping)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 21.67,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "healed at 80 C for 36 h with support of water, stress of 21.67 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 787.29,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strain of 787.29%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 90.74,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "90.74% stress healing efficiency"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 91.29,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "91.29% strain healing efficiency"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Optimal self-healing formulation. TGA Td10% = 300.62 C, Td50% = 407.12 C."
+    },
+    {
+      "sample_id": "IP-DAP35-BA15-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "boronic_ester"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 17.5,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 5.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Lowest water absorption (7.9%). Exact pristine mechanical and healing numbers are in SI Tables S2-S4."
+    },
+    {
+      "sample_id": "IP-DAP30-BA20-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "boronic_ester"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 15.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 6.67,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -53.46,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal properties",
+                "quote_or_note": "DMA loss factor tan delta Tg = -53.46 C"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 30.78,
+              "std_dev": 1.56,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "IP-DAP30-BA20-WPU film exhibited 30.78 +/- 1.56 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 930.12,
+              "std_dev": 48.54,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "930.12 +/- 48.54%"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 92.74,
+              "std_dev": 2.42,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical properties",
+                "quote_or_note": "92.74 +/- 2.42 MJ m-3"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_60C_36h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 60.0,
+          "duration_h": 36.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 60 C for 36 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.46,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strength healed at 60 C for 36 h was 9.46 MPa"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_40h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 40.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 80 C for 40 h without water",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 17.34,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "stress of 17.34 MPa after 80 C 40 h without water"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 627.76,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strain of 627.76% after 80 C 40 h without water"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 56.33,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "56.33% stress self-healing efficiency"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 69.85,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "69.85% strain self-healing efficiency"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Highest mechanical strength/toughness formulation. TGA Td10% = 303.18 C, Td50% = 410.34 C."
+    },
+    {
+      "sample_id": "IP-DAP25-BA25-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "boronic_ester"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DAP",
+            "raw_name_in_paper": "2,6-diaminopyridine (DAP)",
+            "smiles": "Nc1cccc(N)n1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 109.13
+          },
+          "amount": 12.5,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 8.33,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        },
+        {
+          "branch_id": "heal_80C_40h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 40.0,
+          "cycle_index": 1,
+          "stimulus_detail": "thermal healing in oven at 80 C for 40 h without water",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 8.73,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "IP-DAP25-BA25-WPU film had stress of 8.73 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 422.7,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "strain of 422.70%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 36.74,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "36.74% stress self-healing efficiency"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 55.12,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Self-healing properties",
+                "quote_or_note": "55.12% strain self-healing efficiency"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Pristine mechanical properties are reported only in SI Table S2."
+    },
+    {
+      "sample_id": "IP-DAP0-BA50-WPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "boronic_ester",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 75.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 7"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 24.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 7"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "Dimethylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 7"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BA",
+            "raw_name_in_paper": "boric acid (BA)",
+            "smiles": "OB(O)O",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 61.83
+          },
+          "amount": 16.67,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 7",
+            "quote_or_note": "DAP 0.00 mmol, BA 16.67 mmol"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 26.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 7"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.2,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of waterborne polyurethanes"
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Film-forming defects; poor mechanical and self-healing performance (SI Table S2)."
+    }
+  ],
+  "annotator_notes": "All 7 IP-DAPx-BAy-WPU formulations extracted from Table 1. Stoichiometric NCO/(OH+NH2) = 1.00 across all 7 samples. Only main-text values extracted; SI-only values in Tables S2-S4 not fabricated."
+}

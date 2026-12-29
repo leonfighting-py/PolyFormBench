@@ -1,0 +1,805 @@
+{
+  "paper_id": "PMC11280686",
+  "doi": "10.3390/polym16142029",
+  "title": "Self-Healing and Recyclable Polyurethane/Nanocellulose Elastomer Based on the Diels-Alder Reaction",
+  "year": 2024,
+  "journal": "Polymers",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "EPU-DA",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1 & 2.2.2",
+              "quote_or_note": "PTMG (120 g) in PU-M synthesis (total 163.60 g); 12.68 g PU-M used in final EPU-DA batch"
+            }
+          },
+          "amount": 9.301,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.2 & 2.2.3",
+            "quote_or_note": "Scaled from 120 g PTMG in 163.60 g PU-M (12.68 g PU-M used per batch)"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.068,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.2 & 2.2.3",
+            "quote_or_note": "Scaled from 26.68 g IPDI in 163.60 g PU-M (12.68 g PU-M used per batch)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEMI",
+            "raw_name_in_paper": "N-hydroxyethyl maleimide (M-E)",
+            "smiles": "O=C1C=CC(=O)N1CCO",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 141.13
+          },
+          "amount": 1.311,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.2 & 2.2.3",
+            "quote_or_note": "Scaled from 16.92 g M-E in 163.60 g PU-M (12.68 g PU-M used per batch)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "DGEBA",
+            "raw_name_in_paper": "Diglycidyl ether of bisphenol A (DGEBA)",
+            "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 340.42
+          },
+          "amount": 2.239,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1 & 2.2.3",
+            "quote_or_note": "Scaled from 200 g DGEBA in 268 g EP-FA (3 g EP-FA used per batch)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FA",
+            "raw_name_in_paper": "2-Furfurylamine (FA)",
+            "smiles": "NCc1ccco1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.761,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1 & 2.2.3",
+            "quote_or_note": "Scaled from 68 g FA in 268 g EP-FA (3 g EP-FA used per batch); furan:maleimide = 1:1 mol ratio"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "anhydrous N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 65.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 10.88,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "increasing the stress-at-break and strain-at-break from 10.88 MPa, 12.20 MPa, 16.31 MPa, 17.19 MPa, and 544%, 1024%, 1258%, 1215%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 544.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "strain-at-break: 544% for pure EPU-DA"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 50.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.1",
+                "quote_or_note": "EPU-DA exhibited characteristic endothermic peaks, including Tg of the hard segment (at about 50 C)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_180C_5min_65C_24h_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 180.0,
+          "duration_h": 24.08,
+          "cycle_index": 1,
+          "stimulus_detail": "Hot pressed at 180 C for 5 min (10 MPa), then annealed in oven at 65 C for 24 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 10.36,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "tensile strength (10.36 MPa) and strain-at-break (554%) for the EPU-DA-re"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 554.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "tensile strength (10.36 MPa) and strain-at-break (554%) for the EPU-DA-re"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Pure neat Diels-Alder crosslinked PU elastomer (0 wt% CNF). After hydrothermal aging (60 C, 90% RH, 100 h), tensile strength decreased by 16.18% (exact aged data in SI Table S2)."
+    },
+    {
+      "sample_id": "EPU-DA-01CNF",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 9.301,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.068,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEMI",
+            "raw_name_in_paper": "N-hydroxyethyl maleimide (M-E)",
+            "smiles": "O=C1C=CC(=O)N1CCO",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 141.13
+          },
+          "amount": 1.311,
+          "unit": "g"
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "DGEBA",
+            "raw_name_in_paper": "Diglycidyl ether of bisphenol A (DGEBA)",
+            "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 340.42
+          },
+          "amount": 2.239,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FA",
+            "raw_name_in_paper": "2-Furfurylamine (FA)",
+            "smiles": "NCc1ccco1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.761,
+          "unit": "g"
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "CNF",
+          "amount": 0.1,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.3",
+            "quote_or_note": "CNF (0.01568 g) with EP-FA (3 g) and PU-M (12.68 g) -> EPU-DA-01CNF (0.1 wt% CNF)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "anhydrous N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 65.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 12.2,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "stress-at-break: 10.88, 12.20, 16.31, 17.19 MPa for 0, 0.1, 0.3, 0.5 wt% CNF"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1024.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "strain-at-break: 544%, 1024%, 1258%, 1215% for 0, 0.1, 0.3, 0.5 wt% CNF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-03CNF",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 9.301,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.068,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEMI",
+            "raw_name_in_paper": "N-hydroxyethyl maleimide (M-E)",
+            "smiles": "O=C1C=CC(=O)N1CCO",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 141.13
+          },
+          "amount": 1.311,
+          "unit": "g"
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "DGEBA",
+            "raw_name_in_paper": "Diglycidyl ether of bisphenol A (DGEBA)",
+            "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 340.42
+          },
+          "amount": 2.239,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FA",
+            "raw_name_in_paper": "2-Furfurylamine (FA)",
+            "smiles": "NCc1ccco1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.761,
+          "unit": "g"
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "CNF",
+          "amount": 0.3,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.3",
+            "quote_or_note": "EPU-DA-03CNF: 0.3 wt% CNF"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "anhydrous N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 65.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 16.31,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "stress-at-break: 10.88, 12.20, 16.31, 17.19 MPa for 0, 0.1, 0.3, 0.5 wt% CNF"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1258.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "strain-at-break: 544%, 1024%, 1258%, 1215% for 0, 0.1, 0.3, 0.5 wt% CNF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-05CNF",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 9.301,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.068,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEMI",
+            "raw_name_in_paper": "N-hydroxyethyl maleimide (M-E)",
+            "smiles": "O=C1C=CC(=O)N1CCO",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 141.13
+          },
+          "amount": 1.311,
+          "unit": "g"
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "DGEBA",
+            "raw_name_in_paper": "Diglycidyl ether of bisphenol A (DGEBA)",
+            "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 340.42
+          },
+          "amount": 2.239,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FA",
+            "raw_name_in_paper": "2-Furfurylamine (FA)",
+            "smiles": "NCc1ccco1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.761,
+          "unit": "g"
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "CNF",
+          "amount": 0.5,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.3",
+            "quote_or_note": "EPU-DA-05CNF: 0.5 wt% CNF"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "anhydrous N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 65.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 17.19,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2 & Section 4",
+                "quote_or_note": "0.5 wt% CNF loading, which showed the highest tensile strength (17.19 MPa)"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1215.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "strain-at-break: 544%, 1024%, 1258%, 1215% for 0, 0.1, 0.3, 0.5 wt% CNF"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_180C_5min_65C_24h_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 180.0,
+          "duration_h": 24.08,
+          "cycle_index": 1,
+          "stimulus_detail": "Hot pressed at 180 C for 5 min (10 MPa), then annealed in oven at 65 C for 24 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 20.14,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "tensile strength (20.14 MPa) and strain-at-break (1230%) for the EPU-DA-05CNF-re"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1230.0,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "tensile strength (20.14 MPa) and strain-at-break (1230%) for the EPU-DA-05CNF-re"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "After hydrothermal aging (60 C, 90% RH, 100 h), tensile strength decreased by 2.39% (exact aged data in SI Table S2)."
+    },
+    {
+      "sample_id": "EPU-DA-07CNF",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Polytetrahydrofuran (PTMG, Mn = 2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 9.301,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.068,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEMI",
+            "raw_name_in_paper": "N-hydroxyethyl maleimide (M-E)",
+            "smiles": "O=C1C=CC(=O)N1CCO",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 141.13
+          },
+          "amount": 1.311,
+          "unit": "g"
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "DGEBA",
+            "raw_name_in_paper": "Diglycidyl ether of bisphenol A (DGEBA)",
+            "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 340.42
+          },
+          "amount": 2.239,
+          "unit": "g"
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FA",
+            "raw_name_in_paper": "2-Furfurylamine (FA)",
+            "smiles": "NCc1ccco1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.761,
+          "unit": "g"
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "CNF",
+          "amount": 0.7,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.3",
+            "quote_or_note": "EPU-DA-07CNF: 0.7 wt% CNF"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "anhydrous N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 65.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Exact tensile data for EPU-DA-07CNF reside in SI Table S2 / Fig. 3a (reported qualitatively as lower than pure EPU-DA due to CNF aggregation) and were not fabricated."
+    }
+  ],
+  "annotator_notes": "Contains 1 neat dynamic Diels-Alder polyurethane elastomer (EPU-DA) and 4 CNF-filled nanocomposites (EPU-DA-01CNF through EPU-DA-07CNF). Monomer masses scaled from EP-FA (3 g from 200 g DGEBA + 68 g FA) and PU-M (12.68 g from 120 g PTMG2000 + 26.68 g IPDI + 16.92 g M-E). Exact modulus, toughness, and EPU-DA-07CNF tensile values reside in SI Table S2 and were not fabricated."
+}

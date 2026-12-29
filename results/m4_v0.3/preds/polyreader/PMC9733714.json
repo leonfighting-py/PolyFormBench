@@ -1,0 +1,604 @@
+{
+  "metadata": {
+    "doi": "10.1039/d2ra07000f",
+    "title": "Preparation of ecofriendly water-borne polyurethane elastomer with mechanical robustness and self-healable ability based on multi-dynamic interactions",
+    "year": 2022
+  },
+  "samples": [
+    {
+      "sample_id": "IP-DAP50-BA0-WPU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 25.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "18.89",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "898.16",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "54.82",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA)",
+          "value": "-54.47",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10",
+          "value": "297.36",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50",
+          "value": "405.19",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "water contact angle",
+          "value": "86.09",
+          "unit": "deg",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "46.82",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "5.63",
+          "unit": "MPa",
+          "condition": "healed at 60 C for 36 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "7.32",
+          "unit": "MPa",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "38.61",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP45-BA5-WPU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 22.5,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 1.67,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "51.62",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP40-BA10-WPU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 19.98,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 3.33,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "23.88",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "857.98",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "73.91",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA)",
+          "value": "-55.15",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10",
+          "value": "300.62",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50",
+          "value": "407.12",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "53.80",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "9.41",
+          "unit": "MPa",
+          "condition": "healed at 60 C for 36 h"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "72.30",
+          "unit": "%",
+          "condition": "healed at 60 C for 36 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "21.26",
+          "unit": "MPa",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "elongation at break",
+          "value": "679.52",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "89.07",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "79.02",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "tensile strength",
+          "value": "21.67",
+          "unit": "MPa",
+          "condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "name": "elongation at break",
+          "value": "787.29",
+          "unit": "%",
+          "condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "90.74",
+          "unit": "%",
+          "condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "91.29",
+          "unit": "%",
+          "condition": "healed at 80 C for 36 h with water"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP35-BA15-WPU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 17.5,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 5.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "water absorption",
+          "value": "7.9",
+          "unit": "%",
+          "condition": "immersed in DI water at room temperature for 24 h"
+        },
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "43.79",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP30-BA20-WPU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 15.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 6.67,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "30.78",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "930.12",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "92.74",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA)",
+          "value": "-53.46",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10",
+          "value": "303.18",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50",
+          "value": "410.34",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "39.75",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "9.46",
+          "unit": "MPa",
+          "condition": "healed at 60 C for 36 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "17.34",
+          "unit": "MPa",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "elongation at break",
+          "value": "627.76",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "56.33",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "69.85",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP25-BA25-WPU",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DAP",
+          "smiles": "Nc1cccc(N)n1",
+          "amount": 12.5,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 8.33,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "water contact angle",
+          "value": "93.65",
+          "unit": "deg",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "water absorption",
+          "value": "20.85",
+          "unit": "%",
+          "condition": "immersed in DI water at room temperature for 24 h"
+        },
+        {
+          "name": "H-bonded C=O fraction",
+          "value": "31.25",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "8.73",
+          "unit": "MPa",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "elongation at break",
+          "value": "422.70",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "36.74",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "55.12",
+          "unit": "%",
+          "condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    },
+    {
+      "sample_id": "IP-DAP0-BA50-WPU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(CC(CC(C1)(C)CN=C=O)N=C=O)C",
+          "amount": 75.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 24.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMPA",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 26.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "BA",
+          "smiles": "OB(O)O",
+          "amount": 16.67,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 26.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": []
+    }
+  ]
+}

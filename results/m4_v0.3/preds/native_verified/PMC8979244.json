@@ -1,0 +1,963 @@
+{
+  "paper_id": "PMC8979244",
+  "doi": "10.1039/d1ra07083e",
+  "title": "Transparent, self-recoverable, highly tough, puncture and tear resistant polyurethane supramolecular elastomer with fast self-healing capacity via \"hard-soft\" hard domain design",
+  "year": 2022,
+  "journal": "RSC Advances",
+  "license": "CC-BY-NC-3.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L3_multimodal_scheme_chart",
+  "formulations": [
+    {
+      "sample_id": "PU-HM5-HP5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental section - Materials & Synthesis",
+              "quote_or_note": "polytetramethylene ether glycol (PTMEG, Mn = ~1000 g mol-1)"
+            }
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "PU-HM5-HP5: PTMEG 20 mmol"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental section - Materials",
+              "quote_or_note": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)"
+            }
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "PU-HM5-HP5: HMDI 40 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:HMIC",
+            "raw_name_in_paper": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+            "smiles": "Cc1nc(N)[nH]c(=O)c1CCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 169.18,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental section - Synthesis of PU elastomers",
+              "quote_or_note": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC, 1.352 g, 8 mmol, Fig. S1 and S2)"
+            }
+          },
+          "amount": 10.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "PU-HM5-HP5: HMIC 10 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental section - Synthesis of PU elastomers",
+              "quote_or_note": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL, 5.139 g, 12 mmol)"
+            }
+          },
+          "amount": 10.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 1",
+            "quote_or_note": "PU-HM5-HP5: GL 10 mmol"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of PU elastomers",
+            "quote_or_note": "DBTDL (2 drop)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of PU elastomers",
+            "quote_or_note": "DMF (20 ml)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 2.67,
+              "std_dev": 0.143,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "2.670 +/- 0.143 MPa of PU-HM5-HP5 (Fig. 2b)"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 27.237,
+              "std_dev": 1.051,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "resulted a tensile stress of 27.237 +/- 1.051 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1831.124,
+              "std_dev": 95.457,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "PU-HM5-HP5 exhibited the elongation of 1831.124 +/- 95.457%"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 211.935,
+              "std_dev": 12.957,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "resulted in the highest toughness of 211.935 +/- 12.957 MJ m-3 (Fig. 2d)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_3h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 3.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 36.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "the healing efficiency for PU-HM5-HP5 was only about 36% even after 3 h healing"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Fracture energy = 16.698 +/- 0.641 kJ m-2. General DSC Tg ~ -45 C (Fig. S21) and initial decomposition ~ 300 C (Fig. S23) reported collectively for PU-HM-HP series; exact per-sample thermal data in ESI."
+    },
+    {
+      "sample_id": "PU-HM4-HP6",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2",
+            "quote_or_note": "PU-HM4-HP6: PTMEG 20 mmol (20 g)"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2",
+            "quote_or_note": "PU-HM4-HP6: HMDI 40 mmol (9.81 mL)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:HMIC",
+            "raw_name_in_paper": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+            "smiles": "Cc1nc(N)[nH]c(=O)c1CCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 169.18
+          },
+          "amount": 8.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2",
+            "quote_or_note": "PU-HM4-HP6: HMIC 8 mmol (1.352 g)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59
+          },
+          "amount": 12.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 2",
+            "quote_or_note": "PU-HM4-HP6: GL 12 mmol (5.139 g)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1.896,
+              "std_dev": 0.082,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "1.896 +/- 0.082 MPa of PU-HM4-HP6 (Fig. 2b)"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 20.531,
+              "std_dev": 0.528,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "tensile strength of 20.531 +/- 0.528 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 2043.749,
+              "std_dev": 136.098,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "PU-HM4-HP6 exhibited the highest elongation of 2043.749 +/- 136.098%"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 146.097,
+              "std_dev": 8.241,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "resulted in a toughness of 146.097 +/- 8.241 MJ m-3"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_6h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 6.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "PU-HM4-HP6 (Fig. 4a), the tensile strength healed at room temperature (25 C) for 6 h could reach about 1.3 MPa"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_3h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 3.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 82.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion & Abstract",
+                "quote_or_note": "PU-HM4-HP6 showed a healing efficiency of above 82% after 3 h healing (at 80 C)"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Fracture energy = 13.798 +/- 0.184 kJ m-2. Healing efficiency at 80 C for 3 h reported as >82% (exact chart value in Fig. 4b)."
+    },
+    {
+      "sample_id": "PU-HM3-HP7",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3",
+            "quote_or_note": "PU-HM3-HP7: PTMEG 20 mmol"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3",
+            "quote_or_note": "PU-HM3-HP7: HMDI 40 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:HMIC",
+            "raw_name_in_paper": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+            "smiles": "Cc1nc(N)[nH]c(=O)c1CCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 169.18
+          },
+          "amount": 6.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3",
+            "quote_or_note": "PU-HM3-HP7: HMIC 6 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59
+          },
+          "amount": 14.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 3",
+            "quote_or_note": "PU-HM3-HP7: GL 14 mmol"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Exact pristine tensile properties plotted only in Fig. 2 (elongation >1450%); healing efficiency at 80 C for 2 h reported collectively as >92% for PU-HM0-HP10 to PU-HM3-HP7 (Fig. 4b)."
+    },
+    {
+      "sample_id": "PU-HM2-HP8",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4",
+            "quote_or_note": "PU-HM2-HP8: PTMEG 20 mmol"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4",
+            "quote_or_note": "PU-HM2-HP8: HMDI 40 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:HMIC",
+            "raw_name_in_paper": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+            "smiles": "Cc1nc(N)[nH]c(=O)c1CCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 169.18
+          },
+          "amount": 4.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4",
+            "quote_or_note": "PU-HM2-HP8: HMIC 4 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59
+          },
+          "amount": 16.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 4",
+            "quote_or_note": "PU-HM2-HP8: GL 16 mmol"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Exact pristine tensile properties plotted only in Fig. 2 (elongation >1450%); healing efficiency at 80 C for 2 h reported collectively as >92% for PU-HM0-HP10 to PU-HM3-HP7 (Fig. 4b)."
+    },
+    {
+      "sample_id": "PU-HM1-HP9",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5",
+            "quote_or_note": "PU-HM1-HP9: PTMEG 20 mmol"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5",
+            "quote_or_note": "PU-HM1-HP9: HMDI 40 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:HMIC",
+            "raw_name_in_paper": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+            "smiles": "Cc1nc(N)[nH]c(=O)c1CCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 169.18
+          },
+          "amount": 2.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5",
+            "quote_or_note": "PU-HM1-HP9: HMIC 2 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59
+          },
+          "amount": 18.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 5",
+            "quote_or_note": "PU-HM1-HP9: GL 18 mmol"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Exact pristine tensile properties plotted only in Fig. 2 (elongation >1450%); healing efficiency at 80 C for 2 h reported collectively as >92% for PU-HM0-HP10 to PU-HM3-HP7 (Fig. 4b)."
+    },
+    {
+      "sample_id": "PU-HM0-HP10",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn = ~1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6",
+            "quote_or_note": "PU-HM0-HP10: PTMEG 20 mmol"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "H12MDI",
+            "raw_name_in_paper": "4,4'-Dicyclohexylmethane diisocyanate (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 40.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6",
+            "quote_or_note": "PU-HM0-HP10: HMDI 40 mmol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:GL",
+            "raw_name_in_paper": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+            "smiles": "Cc1cc(CCC(=O)OCCCOCCSCC(O)CO)cc(C(C)(C)C)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 428.59
+          },
+          "amount": 20.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row 6",
+            "quote_or_note": "PU-HM0-HP10: GL 20 mmol (HMIC = 0 mmol)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "ditinbutyl dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "dimethyl formamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.283,
+              "std_dev": 0.016,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "PU-HM0-HP10 exhibited a young's modulus of 0.283 +/- 0.016 MPa"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.383,
+              "std_dev": 0.134,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "a tensile stress of 1.383 +/- 0.134 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1536.246,
+              "std_dev": 114.104,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "an elongation of 1536.246 +/- 114.104%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_6h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 6.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 100.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion",
+                "quote_or_note": "only PU-HM0-HP10 system had an excellent healing efficiency at room temperature (about 100% for 6 h healing)"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Contains only hindered phenol (HP) single-HB side chains (0 mmol HMIC). Healing efficiency at 80 C for 2 h reported collectively as >92% (Fig. 4b)."
+    }
+  ],
+  "annotator_notes": "Six neat supramolecular PU elastomers (PU-HM5-HP5 through PU-HM0-HP10) extracted from Table 1 and main text. A layered MWCNTs-UPy / PU-HM4-HP6 flexible sensor demo is also fabricated with no quantitative filler wt% or mechanical data. Per-sample GPC, DSC, TGA, and intermediate tensile/healing bars reside in ESI/charts and were not fabricated."
+}

@@ -1,0 +1,1962 @@
+{
+  "compositions": [
+    {
+      "composition": "DTe-WPU (Ref. 60)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "17.5",
+          "value_numeric": 17.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "860",
+          "value_numeric": 860.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "85.4",
+          "value_numeric": 85.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "visible light / NIR, 30 min, room temperature"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "91.99",
+          "value_numeric": 91.99,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "visible light / NIR, 30 min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "Diselenide-containing bio-based PU (Ref. 61)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "6.5",
+          "value_numeric": 6.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "468",
+          "value_numeric": 468.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress-relaxation)",
+          "property_symbol": "eta",
+          "value": "60.6",
+          "value_numeric": 60.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "D-CPU (Ref. 91)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "28.78",
+          "value_numeric": 28.78,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, highest DTDA content (Table 1)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "208.99",
+          "value_numeric": 208.99,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, highest DTDA content (Table 1)"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": ">99",
+          "value_numeric": 99.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 4 h"
+        }
+      ]
+    },
+    {
+      "composition": "Bio-based WPU with vanillin-derived imine bonds (Ref. 96)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "12.8",
+          "value_numeric": 12.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "60",
+          "value_numeric": 60.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "78.5",
+          "value_numeric": 78.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 30 min"
+        }
+      ]
+    },
+    {
+      "composition": "BPU (boroxine-based PU, Ref. 68)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.63",
+          "value_numeric": 1.63,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1577.79",
+          "value_numeric": 1577.79,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "92.02",
+          "value_numeric": 92.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "water assisted 1 min, 60 C for 20 min"
+        }
+      ]
+    },
+    {
+      "composition": "PBU (boroxine crosslinked PU coating, Ref. 97)",
+      "properties": [
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "94",
+          "value_numeric": 94.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "room temperature for 50 min"
+        },
+        {
+          "property_name": "recycling efficiency",
+          "property_symbol": "",
+          "value": "93",
+          "value_numeric": 93.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "recycled"
+        },
+        {
+          "property_name": "adhesion strength",
+          "property_symbol": "",
+          "value": "1.42",
+          "value_numeric": 1.42,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "cotton fabric"
+        }
+      ]
+    },
+    {
+      "composition": "Alkoxyamine-based PU elastomer (Ref. 100)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "<12",
+          "value_numeric": 12.0,
+          "value_type": "upper_bound",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": ">250",
+          "value_numeric": 250.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "70.7",
+          "value_numeric": 70.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st cycle, 80 C under Ar for 2.5 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "57.9",
+          "value_numeric": 57.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "2nd cycle, 80 C"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "42.6",
+          "value_numeric": 42.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd cycle, 80 C"
+        }
+      ]
+    },
+    {
+      "composition": "DAPU (Diels-Alder PU adhesive, Ref. 103)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "91.95",
+          "value_numeric": 91.95,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "16.53",
+          "value_numeric": 16.53,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "49.24",
+          "value_numeric": 49.24,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 130 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "WTA-0 (Ref. 112)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~2.5",
+          "value_numeric": 2.5,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "13.94",
+          "value_numeric": 13.94,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "WTA-3 (Ref. 112)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "15.3",
+          "value_numeric": 15.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1132.8",
+          "value_numeric": 1132.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "100.75",
+          "value_numeric": 100.75,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "83.6",
+          "value_numeric": 83.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 4 h"
+        }
+      ]
+    },
+    {
+      "composition": "Metal-ligand coordinated PU (Ref. 116)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.4",
+          "value_numeric": 1.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "2800",
+          "value_numeric": 2800.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "92",
+          "value_numeric": 92.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at RT for 6 h"
+        }
+      ]
+    },
+    {
+      "composition": "Host-guest supramolecular thermoset PU (Ref. 118)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "<1.0",
+          "value_numeric": 1.0,
+          "value_type": "upper_bound",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "157",
+          "value_numeric": 157.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "38",
+          "value_numeric": 38.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at RT for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "62",
+          "value_numeric": 62.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with pi-pi stacking (Ref. 123)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": ">28",
+          "value_numeric": 28.0,
+          "value_type": "lower_bound",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": ">750",
+          "value_numeric": 750.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "~100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 50 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "Ionic PU (Ref. 131)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "20.49",
+          "value_numeric": 20.49,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1007",
+          "value_numeric": 1007.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "50.38",
+          "value_numeric": 50.38,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "97",
+          "value_numeric": 97.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 1 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with Diels-Alder and imine bonds (Ref. 145)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~27.5",
+          "value_numeric": 27.5,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "25",
+          "value_numeric": 25.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "1st healed, 120 C for 120 min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "21",
+          "value_numeric": 21.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "3rd healed, 120 C for 120 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": ">500",
+          "value_numeric": 500.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "94.3",
+          "value_numeric": 94.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 120 C for 120 min"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "79.2",
+          "value_numeric": 79.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 120 C for 120 min"
+        }
+      ]
+    },
+    {
+      "composition": "PU with metal-ligand coordination bonds (Ref. 146)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~28",
+          "value_numeric": 28.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~1770",
+          "value_numeric": 1770.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "98.6",
+          "value_numeric": 98.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 50 W xenon lamp for 30 min"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "95.5",
+          "value_numeric": 95.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 50 W xenon lamp for 30 min"
+        }
+      ]
+    },
+    {
+      "composition": "PUAS (Ref. 147)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "12.95",
+          "value_numeric": 12.95,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "623",
+          "value_numeric": 623.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "fracture energy",
+          "property_symbol": "",
+          "value": "~100.7",
+          "value_numeric": 100.7,
+          "value_type": "approximate",
+          "unit": "kJ/m^2",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "92.5",
+          "value_numeric": 92.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 70 C for 150 min"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "73.4",
+          "value_numeric": 73.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 70 C for 150 min"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "95.2",
+          "value_numeric": 95.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 150 min (Table 4)"
+        }
+      ]
+    },
+    {
+      "composition": "PU with disulfide bonds (Ref. 148)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~35",
+          "value_numeric": 35.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~880",
+          "value_numeric": 880.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "91",
+          "value_numeric": 91.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, NIR for 15 min"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "~90",
+          "value_numeric": 90.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "3rd healed, NIR for 15 min"
+        }
+      ]
+    },
+    {
+      "composition": "PU with Diels-Alder bonds (Ref. 149)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "6.55",
+          "value_numeric": 6.55,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "444",
+          "value_numeric": 444.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "71",
+          "value_numeric": 71.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 120 C for 15 min then 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "38",
+          "value_numeric": 38.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 120 C for 15 min then 60 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with Diels-Alder and disulfide bonds (Ref. 150)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~10",
+          "value_numeric": 10.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~650",
+          "value_numeric": 650.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "90.6",
+          "value_numeric": 90.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 120 C for 10 min then 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "71",
+          "value_numeric": 71.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 120 C for 10 min then 60 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with Diels-Alder bonds (Ref. 151)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~14",
+          "value_numeric": 14.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~285",
+          "value_numeric": 285.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "96.4",
+          "value_numeric": 96.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st healed, 130 C for 15 min then 60 C for 12 h"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "71.4",
+          "value_numeric": 71.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd healed, 130 C for 15 min then 60 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU elastomer with H-bonds and disulfide bonds (Ref. 153)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "50",
+          "value_numeric": 50.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "45",
+          "value_numeric": 45.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "3rd recycling cycle, hot pressing 100 C, 5 MPa, 30 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~820",
+          "value_numeric": 820.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "DLPU4.1 (Ref. 154)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~30",
+          "value_numeric": 30.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~26",
+          "value_numeric": 26.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "3rd recycling cycle, hot pressing 105 C, 10 MPa, 10 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~1000",
+          "value_numeric": 1000.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "92.1",
+          "value_numeric": 92.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st damage-repair cycle after reprocessing"
+        }
+      ]
+    },
+    {
+      "composition": "DDCAN-NIPU (Ref. 155)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.22",
+          "value_numeric": 3.22,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "4.34",
+          "value_numeric": 4.34,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "3rd recycling cycle, hot pressing 140 C, 20 MPa, 10 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "234",
+          "value_numeric": 234.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "121",
+          "value_numeric": 121.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd recycling cycle, hot pressing 140 C, 20 MPa, 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "SDCAN-NIPU (Ref. 155)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.70",
+          "value_numeric": 2.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.02",
+          "value_numeric": 2.02,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "3rd recycling cycle, hot pressing 140 C, 20 MPa, 10 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~275",
+          "value_numeric": 275.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~140",
+          "value_numeric": 140.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "3rd recycling cycle, hot pressing 140 C, 20 MPa, 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "SPUE (Ref. 156)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "62",
+          "value_numeric": 62.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "44",
+          "value_numeric": 44.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "3rd recycling cycle, DMF 110 C for 20-30 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~700",
+          "value_numeric": 700.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "564",
+          "value_numeric": 564.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd recycling cycle, DMF 110 C for 20-30 min"
+        }
+      ]
+    },
+    {
+      "composition": "PU with disulfide and H-bonds (Ref. 165)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.35",
+          "value_numeric": 3.35,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "334",
+          "value_numeric": 334.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "Bio-based PU with UPy-modified cellulose and disulfide bonds (Ref. 166)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "<1",
+          "value_numeric": 1.0,
+          "value_type": "upper_bound",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1100",
+          "value_numeric": 1100.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "93",
+          "value_numeric": 93.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at -10 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "UPy/disulfide PU ionic conductor (Ref. 162)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "30",
+          "value_numeric": 30.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine (Table 4)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "850",
+          "value_numeric": 850.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine (Table 4)"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "~87",
+          "value_numeric": 87.0,
+          "value_type": "approximate",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, ionic conductor"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "35",
+          "value_numeric": 35.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at RT for 48 h"
+        }
+      ]
+    },
+    {
+      "composition": "UV-cured PU-urea with disulfide, H-bond, and Zn2+ coordination (Ref. 169)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "11.8",
+          "value_numeric": 11.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "2423",
+          "value_numeric": 2423.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "93",
+          "value_numeric": 93.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 8 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with disulfide and metal-ligand coordination bonds (Ref. 170)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "23.9",
+          "value_numeric": 23.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~1000",
+          "value_numeric": 1000.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "85",
+          "value_numeric": 85.0,
+          "value_type": "exact",
+          "unit": "kJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "85.5",
+          "value_numeric": 85.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with BHPS disulfide and FDME/BMI Diels-Alder bonds (Ref. 173)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "25.5",
+          "value_numeric": 25.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 100 C for 30 min / Table 4"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "<400",
+          "value_numeric": 400.0,
+          "value_type": "upper_bound",
+          "unit": "%",
+          "measurement_condition": "Table 4"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "82",
+          "value_numeric": 82.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 3 h (Table 4)"
+        }
+      ]
+    },
+    {
+      "composition": "SSDA-PU (Ref. 174)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "21.1",
+          "value_numeric": 21.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "755.17",
+          "value_numeric": 755.17,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "90.38",
+          "value_numeric": 90.38,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st cycle, 120 C for 30 min then 70 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "59.21",
+          "value_numeric": 59.21,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd cycle"
+        }
+      ]
+    },
+    {
+      "composition": "HTPB hybrid PU with quadruple dynamic mechanisms (Ref. 176)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.54",
+          "value_numeric": 2.54,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Zn2+-reinforced"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~1600",
+          "value_numeric": 1600.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "90",
+          "value_numeric": 90.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 48 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU with phenolic urethane, H-bonds, and pi-pi stacking (Ref. 177)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "16.14",
+          "value_numeric": 16.14,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "532",
+          "value_numeric": 532.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "94.8",
+          "value_numeric": 94.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 30 C for 50 h (Table 4)"
+        }
+      ]
+    },
+    {
+      "composition": "Cu2+-OUPCMs (Ref. 178)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "20.09",
+          "value_numeric": 20.09,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1040.65",
+          "value_numeric": 1040.65,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "89.49",
+          "value_numeric": 89.49,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 90 C for 25 h"
+        },
+        {
+          "property_name": "melting enthalpy",
+          "property_symbol": "",
+          "value": "~83",
+          "value_numeric": 83.0,
+          "value_type": "approximate",
+          "unit": "J/g",
+          "measurement_condition": "DSC"
+        }
+      ]
+    },
+    {
+      "composition": "Bio-based PU with Diels-Alder, disulfide, H-bonds, and van der Waals (Ref. 179)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~1",
+          "value_numeric": 1.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "300",
+          "value_numeric": 300.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "95",
+          "value_numeric": 95.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU / 2% graphene nanocomposite (Ref. 183)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "5",
+          "value_numeric": 5.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "<2500",
+          "value_numeric": 2500.0,
+          "value_type": "upper_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "88",
+          "value_numeric": 88.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 1 h"
+        }
+      ]
+    },
+    {
+      "composition": "PUU/E-GNP (7 vol% E-GNP, Ref. 184)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "19.73",
+          "value_numeric": 19.73,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "361.76",
+          "value_numeric": 361.76,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "65.36",
+          "value_numeric": 65.36,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h, solvent assisted"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "77.15",
+          "value_numeric": 77.15,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h, solvent assisted"
+        }
+      ]
+    },
+    {
+      "composition": "PU/GO supramolecular network (Ref. 39)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "78",
+          "value_numeric": 78.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1273",
+          "value_numeric": 1273.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "~505",
+          "value_numeric": 505.0,
+          "value_type": "approximate",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "89",
+          "value_numeric": 89.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "GO-Cu2+-OUPCMs (Ref. 187)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "18.65",
+          "value_numeric": 18.65,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": ">1000",
+          "value_numeric": 1000.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "92",
+          "value_numeric": 92.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 90 C for 15 h"
+        }
+      ]
+    },
+    {
+      "composition": "STPUa-BPGO (rGO PU coating, Ref. 189)",
+      "properties": [
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "90.29",
+          "value_numeric": 90.29,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "NIR for 10 min (text)"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "80.29",
+          "value_numeric": 80.29,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "NIR for 10 min (Table 5)"
+        }
+      ]
+    },
+    {
+      "composition": "SFPUHE-HTF-CNTs (Ref. 193)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "8",
+          "value_numeric": 8.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "88.4",
+          "value_numeric": 88.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 16 min or UV for 48 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU/CNT (Ref. 194)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "17.5",
+          "value_numeric": 17.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "420",
+          "value_numeric": 420.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "78",
+          "value_numeric": 78.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h, water assisted"
+        }
+      ]
+    },
+    {
+      "composition": "Ionic-liquid-functionalized CNT/PU (Ref. 195)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "22.2",
+          "value_numeric": 22.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": ">1000",
+          "value_numeric": 1000.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "90",
+          "value_numeric": 90.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 4 h"
+        }
+      ]
+    },
+    {
+      "composition": "PUMW4 (PU / MXene Ti3C2Tx / W18O49, Ref. 206)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "29.4",
+          "value_numeric": 29.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1009.3",
+          "value_numeric": 1009.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "95",
+          "value_numeric": 95.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "NIR for 5 min"
+        }
+      ]
+    },
+    {
+      "composition": "PU / MXene Ti3C2Tx / polydopamine (Ref. 207)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "58.8",
+          "value_numeric": 58.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "790",
+          "value_numeric": 790.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "~149",
+          "value_numeric": 149.0,
+          "value_type": "approximate",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "82.7",
+          "value_numeric": 82.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "NIR 808 nm, 30 min, 1.00 W/cm^2"
+        }
+      ]
+    },
+    {
+      "composition": "PU / MXene / ionic liquid ionogel (Ref. 208)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.65",
+          "value_numeric": 1.65,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "571",
+          "value_numeric": 571.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "81.3",
+          "value_numeric": 81.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "IR for 15 min"
+        }
+      ]
+    },
+    {
+      "composition": "PU / MXene / CNT fabric coating (Ref. 209)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "8.82",
+          "value_numeric": 8.82,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "809.1",
+          "value_numeric": 809.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "DA-PU / alkyl-UiO-66 MOF (Ref. 214)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "<30",
+          "value_numeric": 30.0,
+          "value_type": "upper_bound",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "818",
+          "value_numeric": 818.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    },
+    {
+      "composition": "PU / ZIF-7-UPy MOF composite (Ref. 218)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "48",
+          "value_numeric": 48.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1200",
+          "value_numeric": 1200.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "272",
+          "value_numeric": 272.0,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "87",
+          "value_numeric": 87.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at RT for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-SS-MOF (Ref. 219)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "5.16",
+          "value_numeric": 5.16,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1117.1",
+          "value_numeric": 1117.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "96.1",
+          "value_numeric": 96.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 110 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "WPU / TAPPDA-TFPPDA COF / AgNPs (Ref. 226)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "15.47",
+          "value_numeric": 15.47,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "552.81",
+          "value_numeric": 552.81,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "98.39",
+          "value_numeric": 98.39,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "NIR for 4 min"
+        }
+      ]
+    },
+    {
+      "composition": "Por-COF / bio-based WPU (Ref. 227)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "12",
+          "value_numeric": 12.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "2722",
+          "value_numeric": 2722.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "eta",
+          "value": "68",
+          "value_numeric": 68.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU / Sb3+-doped Cs2KTbCl6 COF (Ref. 45)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "31",
+          "value_numeric": 31.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "987",
+          "value_numeric": 987.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        }
+      ]
+    }
+  ]
+}

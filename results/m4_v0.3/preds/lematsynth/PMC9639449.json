@@ -1,0 +1,96 @@
+[
+  {
+    "material": "C-PU-PTMEG (0.65 K)",
+    "synthesis": {
+      "target_compound": "C-PU-PTMEG (0.65 K)",
+      "starting_materials": [
+        {"name": "PTMEG (Mn = 0.65 kDa)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "MDI", "amount": 2.0, "unit": "mol_ratio"},
+        {"name": "DMPA", "amount": null, "unit": "mol_ratio"},
+        {"name": "stannous octoate", "amount": 0.1, "unit": "wt_pct"},
+        {"name": "EDC", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "HOBT", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "DA", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "TEA", "amount": 3.5, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Stir PTMEG (0.65 kDa) in vacuum at 80 C for 2 h, then add twice the molar amount of MDI and react for 2 h.",
+        "Add 50 mL DMAc solution containing DMPA and 0.1% stannous octoate under argon at 60 C for 6 h to form PU-PTMEG (0.65 K).",
+        "Precipitate PU-PTMEG (0.65 K) in methanol and dry in vacuum for 72 h.",
+        "Dissolve PU-PTMEG (0.65 K) in DMF under argon and add 1.5 eq EDC and 1.5 eq HOBT (relative to carboxyl) in an ice bath for 30 min.",
+        "Slowly drop 1 eq DA solution and 3.5 eq TEA and react at room temperature for 24 h.",
+        "Precipitate C-PU-PTMEG (0.65 K) in water (pH 3) and dry in vacuum for 72 h; cast films from THF (2 g in 10 mL) in a PTFE mold."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": 18.6, "unit": "C", "condition": "pristine"},
+      {"name": "Tg (DMA tan delta)", "value": 16.5, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 274.0, "unit": "C", "condition": "pristine"},
+      {"name": "adhesion strength", "value": 2.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 14.9, "unit": "%", "condition": "37 C in PBS for 2 h"},
+      {"name": "healing efficiency", "value": 38.4, "unit": "%", "condition": "37 C in PBS for 12 h"}
+    ]
+  },
+  {
+    "material": "C-PU-PTMEG (1 K)",
+    "synthesis": {
+      "target_compound": "C-PU-PTMEG (1 K)",
+      "starting_materials": [
+        {"name": "PTMEG (Mn = 1 kDa)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "MDI", "amount": 2.0, "unit": "mol_ratio"},
+        {"name": "DMPA", "amount": null, "unit": "mol_ratio"},
+        {"name": "stannous octoate", "amount": 0.1, "unit": "wt_pct"},
+        {"name": "EDC", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "HOBT", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "DA", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "TEA", "amount": 3.5, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Stir PTMEG (1 kDa) in vacuum at 80 C for 2 h, then add twice the molar amount of MDI and react for 2 h.",
+        "Add 50 mL DMAc solution containing DMPA and 0.1% stannous octoate under argon at 60 C for 6 h to form PU-PTMEG (1 K).",
+        "Precipitate PU-PTMEG (1 K) in methanol and dry in vacuum for 72 h.",
+        "Dissolve PU-PTMEG (1 K) in DMF under argon and add 1.5 eq EDC and 1.5 eq HOBT (relative to carboxyl) in an ice bath for 30 min.",
+        "Slowly drop 1 eq DA solution and 3.5 eq TEA and react at room temperature for 24 h.",
+        "Precipitate C-PU-PTMEG (1 K) in water (pH 3) and dry in vacuum for 72 h; cast films from THF (2 g in 10 mL) in a PTFE mold."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 5.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1138.7, "unit": "%", "condition": "pristine"},
+      {"name": "Tg (DMA tan delta)", "value": 7.2, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 274.0, "unit": "C", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 92.8, "unit": "%", "condition": "37 C in PBS for 12 h"}
+    ]
+  },
+  {
+    "material": "C-PU-PTMEG (2 K)",
+    "synthesis": {
+      "target_compound": "C-PU-PTMEG (2 K)",
+      "starting_materials": [
+        {"name": "PTMEG (Mn = 2 kDa)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "MDI", "amount": 2.0, "unit": "mol_ratio"},
+        {"name": "DMPA", "amount": null, "unit": "mol_ratio"},
+        {"name": "stannous octoate", "amount": 0.1, "unit": "wt_pct"},
+        {"name": "EDC", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "HOBT", "amount": 1.5, "unit": "mol_ratio"},
+        {"name": "DA", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "TEA", "amount": 3.5, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Stir PTMEG (2 kDa) in vacuum at 80 C for 2 h, then add twice the molar amount of MDI and react for 2 h.",
+        "Add 50 mL DMAc solution containing DMPA and 0.1% stannous octoate under argon at 60 C for 6 h to form PU-PTMEG (2 K).",
+        "Precipitate PU-PTMEG (2 K) in methanol and dry in vacuum for 72 h.",
+        "Dissolve PU-PTMEG (2 K) in DMF under argon and add 1.5 eq EDC and 1.5 eq HOBT (relative to carboxyl) in an ice bath for 30 min.",
+        "Slowly drop 1 eq DA solution and 3.5 eq TEA and react at room temperature for 24 h.",
+        "Precipitate C-PU-PTMEG (2 K) in water (pH 3) and dry in vacuum for 72 h; cast films from THF (2 g in 10 mL) in a PTFE mold."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": -23.8, "unit": "C", "condition": "pristine"},
+      {"name": "Tg (DMA tan delta)", "value": -28.4, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 274.0, "unit": "C", "condition": "pristine"},
+      {"name": "shear adhesion strength", "value": 0.305, "unit": "MPa", "condition": "after 14 days immersion in wet environment (316L SS)"},
+      {"name": "healing efficiency", "value": 96.7, "unit": "%", "condition": "37 C in PBS for 2 h"}
+    ]
+  }
+]

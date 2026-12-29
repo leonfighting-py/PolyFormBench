@@ -1,0 +1,496 @@
+{
+  "compositions": [
+    {
+      "composition": "WPU1",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "71.27",
+          "value_numeric": 71.27,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.130",
+          "value_numeric": 0.13,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "",
+          "value": "-41.6",
+          "value_numeric": -41.6,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion, room temperature"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "256",
+          "value_numeric": 256.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "273",
+          "value_numeric": 273.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "361",
+          "value_numeric": 361.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "13.75",
+          "value_numeric": 13.75,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "820.01",
+          "value_numeric": 820.01,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.85",
+          "value_numeric": 3.85,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "71.67",
+          "value_numeric": 71.67,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "28.00",
+          "value_numeric": 28.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.99",
+          "value_numeric": 3.99,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "151.12",
+          "value_numeric": 151.12,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "29.02",
+          "value_numeric": 29.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.26",
+          "value_numeric": 3.26,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "23.9",
+          "value_numeric": 23.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "23.70",
+          "value_numeric": 23.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "WPU2",
+      "properties": [
+        {
+          "property_name": "solid content",
+          "property_symbol": "",
+          "value": "about 30",
+          "value_numeric": 30.0,
+          "value_type": "approximate",
+          "unit": "wt%",
+          "measurement_condition": "emulsion"
+        },
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "77.12",
+          "value_numeric": 77.12,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.084",
+          "value_numeric": 0.084,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "",
+          "value": "-40.7",
+          "value_numeric": -40.7,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion, room temperature"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "264",
+          "value_numeric": 264.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "278",
+          "value_numeric": 278.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "377",
+          "value_numeric": 377.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.85",
+          "value_numeric": 2.85,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1427.78",
+          "value_numeric": 1427.78,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.43",
+          "value_numeric": 2.43,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1213.34",
+          "value_numeric": 1213.34,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "85.26",
+          "value_numeric": 85.26,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.74",
+          "value_numeric": 2.74,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1365.01",
+          "value_numeric": 1365.01,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "96.14",
+          "value_numeric": 96.14,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "2.40",
+          "value_numeric": 2.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1235.01",
+          "value_numeric": 1235.01,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "84.21",
+          "value_numeric": 84.21,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "3.39",
+          "value_numeric": 3.39,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "reprocessed by hot pressing at 130 C for 20 min"
+        }
+      ]
+    },
+    {
+      "composition": "WPU3",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "131.6",
+          "value_numeric": 131.6,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.285",
+          "value_numeric": 0.285,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, emulsion, room temperature"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "",
+          "value": "-43.6",
+          "value_numeric": -43.6,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion, room temperature"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "270",
+          "value_numeric": 270.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "290",
+          "value_numeric": 290.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "382",
+          "value_numeric": 382.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.84",
+          "value_numeric": 1.84,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "2053.08",
+          "value_numeric": 2053.08,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 100 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.64",
+          "value_numeric": 1.64,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1719.64",
+          "value_numeric": 1719.64,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "89.13",
+          "value_numeric": 89.13,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 2 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.79",
+          "value_numeric": 1.79,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1880.01",
+          "value_numeric": 1880.01,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "97.28",
+          "value_numeric": 97.28,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 4 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "1.58",
+          "value_numeric": 1.58,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1671.88",
+          "value_numeric": 1671.88,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "85.86",
+          "value_numeric": 85.86,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 25 C for 24 h"
+        }
+      ]
+    }
+  ]
+}

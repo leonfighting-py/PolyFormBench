@@ -1,0 +1,121 @@
+[
+  {
+    "material": "PU-S0",
+    "synthesis": {
+      "target_compound": "PU-S0",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "polycarbonate diol (PCDL, Mn = 2000 g/mol)", "amount": null, "unit": null},
+        {"name": "dimethylglyoxime (DMG)", "amount": 10.0, "unit": "mol_ratio"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Dry PCDL at 120 °C under vacuum (-0.1 MPa) for 2 h.",
+        "React IPDI, purified PCDL, DBTDL (10 uL), and DMF (15 mL) at 100 °C for 2 h under N2 at 150 rpm (hard segment mass ratio 40 wt%, NCO/OH molar ratio R = 1.4).",
+        "Lower oil bath temperature to 80 °C and add DMG (HEDS:DMG molar ratio 0:10) for 1 h.",
+        "Pour onto PTFE plate, cool at room temperature for 12 h, and remove solvent in a blast oven from 80 °C to 120 °C (increasing by 10 °C every 1 h)."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 11.2, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 586.6, "unit": "%", "condition": "pristine"},
+      {"name": "light transmittance (320-800 nm)", "value": 60.4, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PU-S2",
+    "synthesis": {
+      "target_compound": "PU-S2",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "polycarbonate diol (PCDL, Mn = 2000 g/mol)", "amount": null, "unit": null},
+        {"name": "2,2'-dithiodiethanol (HEDS)", "amount": 2.0, "unit": "mol_ratio"},
+        {"name": "dimethylglyoxime (DMG)", "amount": 8.0, "unit": "mol_ratio"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Dry PCDL at 120 °C under vacuum (-0.1 MPa) for 2 h.",
+        "React IPDI, purified PCDL, DBTDL (10 uL), and DMF (15 mL) at 100 °C for 2 h under N2 at 150 rpm (hard segment mass ratio 40 wt%, NCO/OH molar ratio R = 1.4).",
+        "Lower oil bath temperature to 80 °C and sequentially add DMG and HEDS (HEDS:DMG molar ratio 2:8) for 1 h.",
+        "Pour onto PTFE plate, cool at room temperature for 12 h, and remove solvent in a blast oven from 80 °C to 120 °C (increasing by 10 °C every 1 h)."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 10.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 495.2, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PU-S5",
+    "synthesis": {
+      "target_compound": "PU-S5",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 47.0, "unit": "mmol"},
+        {"name": "polycarbonate diol (PCDL, Mn = 2000 g/mol)", "amount": 6.5, "unit": "mmol"},
+        {"name": "dimethylglyoxime (DMG)", "amount": 12.0, "unit": "mmol"},
+        {"name": "2,2'-dithiodiethanol (HEDS)", "amount": 12.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Dry PCDL at 120 °C under vacuum (-0.1 MPa) for 2 h.",
+        "React IPDI (10.5 g, 47.0 mmol), purified PCDL (13.0 g, 6.5 mmol), DBTDL (10 uL), and DMF (15 mL) at 100 °C for 2 h under N2 at 150 rpm.",
+        "Lower oil bath temperature to 80 °C and sequentially add DMG (1.4 g, 12.0 mmol) and HEDS (1.8 g, 12.0 mmol) (HEDS:DMG molar ratio 5:5) for 1 h.",
+        "Pour onto PTFE plate, cool at room temperature for 12 h, and remove solvent in a blast oven from 80 °C to 120 °C (increasing by 10 °C every 1 h).",
+        "Optionally hot press at 130 °C and 10 MPa for 10 min and perform scCO2 foaming (saturation pressure 15 MPa, 70 °C, 1 h foaming / 2 h infiltration, rapid pressure relief)."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 11.3, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 558.6, "unit": "%", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -30.1, "unit": "C", "condition": "pristine"},
+      {"name": "light transmittance (320-800 nm)", "value": 70.6, "unit": "%", "condition": "pristine"},
+      {"name": "void fraction", "value": 90.0, "unit": "%", "condition": "scCO2 foamed at 15 MPa, 70 °C, 1 h"}
+    ]
+  },
+  {
+    "material": "PU-S8",
+    "synthesis": {
+      "target_compound": "PU-S8",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "polycarbonate diol (PCDL, Mn = 2000 g/mol)", "amount": null, "unit": null},
+        {"name": "2,2'-dithiodiethanol (HEDS)", "amount": 8.0, "unit": "mol_ratio"},
+        {"name": "dimethylglyoxime (DMG)", "amount": 2.0, "unit": "mol_ratio"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Dry PCDL at 120 °C under vacuum (-0.1 MPa) for 2 h.",
+        "React IPDI, purified PCDL, DBTDL (10 uL), and DMF (15 mL) at 100 °C for 2 h under N2 at 150 rpm (hard segment mass ratio 40 wt%, NCO/OH molar ratio R = 1.4).",
+        "Lower oil bath temperature to 80 °C and sequentially add DMG and HEDS (HEDS:DMG molar ratio 8:2) for 1 h.",
+        "Pour onto PTFE plate, cool at room temperature for 12 h, and remove solvent in a blast oven from 80 °C to 120 °C (increasing by 10 °C every 1 h)."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 13.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 656.2, "unit": "%", "condition": "pristine"},
+      {"name": "light transmittance (320-800 nm)", "value": 73.9, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PU-S10",
+    "synthesis": {
+      "target_compound": "PU-S10",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "polycarbonate diol (PCDL, Mn = 2000 g/mol)", "amount": null, "unit": null},
+        {"name": "2,2'-dithiodiethanol (HEDS)", "amount": 10.0, "unit": "mol_ratio"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Dry PCDL at 120 °C under vacuum (-0.1 MPa) for 2 h.",
+        "React IPDI, purified PCDL, DBTDL (10 uL), and DMF (15 mL) at 100 °C for 2 h under N2 at 150 rpm (hard segment mass ratio 40 wt%, NCO/OH molar ratio R = 1.4).",
+        "Lower oil bath temperature to 80 °C and add HEDS (HEDS:DMG molar ratio 10:0) for 1 h.",
+        "Pour onto PTFE plate, cool at room temperature for 12 h, and remove solvent in a blast oven from 80 °C to 120 °C (increasing by 10 °C every 1 h)."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 14.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 611.0, "unit": "%", "condition": "pristine"}
+    ]
+  }
+]

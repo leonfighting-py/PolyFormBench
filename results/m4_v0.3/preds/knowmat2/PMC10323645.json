@@ -1,0 +1,371 @@
+{
+  "compositions": [
+    {
+      "composition": "CO-PIM-0",
+      "properties": [
+        {
+          "property_name": "swelling ratio",
+          "property_symbol": "",
+          "value": "0.93",
+          "value_numeric": 0.93,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": "99.8",
+          "value_numeric": 99.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "char yield at 800 C",
+          "property_symbol": "R800",
+          "value": "44.8",
+          "value_numeric": 44.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "TGA, N2"
+        },
+        {
+          "property_name": "exothermic enthalpy",
+          "property_symbol": "DeltaH",
+          "value": "165.4",
+          "value_numeric": 165.4,
+          "value_type": "exact",
+          "unit": "J/g",
+          "measurement_condition": "DSC, self-crosslinking peak 200-300 C in N2"
+        },
+        {
+          "property_name": "topology freezing temperature",
+          "property_symbol": "Tv",
+          "value": "~223",
+          "value_numeric": 223.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "dilatometry"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "51.6",
+          "value_numeric": 51.6,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E",
+          "value": "1049.8",
+          "value_numeric": 1049.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, elastic modulus, 2 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "7.8",
+          "value_numeric": 7.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "",
+          "value": "10.9 ± 0.8",
+          "value_numeric": 10.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "soaked in deionized water for 1 week"
+        },
+        {
+          "property_name": "water contact angle decrease",
+          "property_symbol": "",
+          "value": "28.57",
+          "value_numeric": 28.57,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "over 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "CO-PIM-25",
+      "properties": [
+        {
+          "property_name": "swelling ratio",
+          "property_symbol": "",
+          "value": "0.61",
+          "value_numeric": 0.61,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": "99.0",
+          "value_numeric": 99.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "char yield at 800 C",
+          "property_symbol": "R800",
+          "value": "43.3",
+          "value_numeric": 43.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "TGA, N2"
+        },
+        {
+          "property_name": "topology freezing temperature",
+          "property_symbol": "Tv",
+          "value": "~223",
+          "value_numeric": 223.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "dilatometry"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "2.50",
+          "value_numeric": 2.5,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "water contact angle decrease",
+          "property_symbol": "",
+          "value": "27.33",
+          "value_numeric": 27.33,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "over 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "CO-PIM-50",
+      "properties": [
+        {
+          "property_name": "swelling ratio",
+          "property_symbol": "",
+          "value": "0.86",
+          "value_numeric": 0.86,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": "99.7",
+          "value_numeric": 99.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "char yield at 800 C",
+          "property_symbol": "R800",
+          "value": "42.2",
+          "value_numeric": 42.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "TGA, N2"
+        },
+        {
+          "property_name": "topology freezing temperature",
+          "property_symbol": "Tv",
+          "value": "~203",
+          "value_numeric": 203.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "dilatometry"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "~62.9",
+          "value_numeric": 62.9,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 2 mm/min (Conclusion reports 63.7 MPa)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "~8.4",
+          "value_numeric": 8.4,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "",
+          "value": "2.8 ± 0.7",
+          "value_numeric": 2.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "soaked in deionized water for 1 week"
+        },
+        {
+          "property_name": "water contact angle decrease",
+          "property_symbol": "",
+          "value": "27.33",
+          "value_numeric": 27.33,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "over 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "CO-PIM-75",
+      "properties": [
+        {
+          "property_name": "swelling ratio",
+          "property_symbol": "",
+          "value": "0.63",
+          "value_numeric": 0.63,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": "99.8",
+          "value_numeric": 99.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "char yield at 800 C",
+          "property_symbol": "R800",
+          "value": "41.3",
+          "value_numeric": 41.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "TGA, N2"
+        },
+        {
+          "property_name": "exothermic enthalpy",
+          "property_symbol": "DeltaH",
+          "value": "102.6",
+          "value_numeric": 102.6,
+          "value_type": "exact",
+          "unit": "J/g",
+          "measurement_condition": "DSC, self-crosslinking peak 200-300 C in N2"
+        },
+        {
+          "property_name": "topology freezing temperature",
+          "property_symbol": "Tv",
+          "value": "~168",
+          "value_numeric": 168.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "dilatometry"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "62.5",
+          "value_numeric": 62.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "12.9",
+          "value_numeric": 12.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "5.94",
+          "value_numeric": 5.94,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 2 mm/min"
+        },
+        {
+          "property_name": "water contact angle decrease",
+          "property_symbol": "",
+          "value": "20.89",
+          "value_numeric": 20.89,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "over 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "CO-PIMs",
+      "properties": [
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "155-182",
+          "value_numeric": 168.5,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "53-67",
+          "value_numeric": 60.0,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "DSC"
+        },
+        {
+          "property_name": "cross-link density",
+          "property_symbol": "ve",
+          "value": "833.3-1214.6",
+          "value_numeric": 1023.95,
+          "value_type": "range",
+          "unit": "mol/m^3",
+          "measurement_condition": "rubber elasticity theory (DMA)"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5",
+          "value": ">242",
+          "value_numeric": 242.0,
+          "value_type": "lower_bound",
+          "unit": "C",
+          "measurement_condition": "TGA, N2"
+        },
+        {
+          "property_name": "tensile strength retention",
+          "property_symbol": "eta1",
+          "value": ">73",
+          "value_numeric": 73.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "wet state, soaked in deionized water for 24 h at ambient temperature"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "compositions": [
+    {
+      "composition": "IP-DAP50-BA0-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "29.42",
+          "value_numeric": 29.42,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "water contact angle",
+          "property_symbol": "WCA",
+          "value": "86.09",
+          "value_numeric": 86.09,
+          "value_type": "exact",
+          "unit": "deg",
+          "measurement_condition": "dried film"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": "46.82",
+          "value_numeric": 46.82,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "297.36",
+          "value_numeric": 297.36,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "405.19",
+          "value_numeric": 405.19,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-54.47",
+          "value_numeric": -54.47,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "18.89 ± 0.92",
+          "value_numeric": 18.89,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "898.16 ± 46.32",
+          "value_numeric": 898.16,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "54.82 ± 1.93",
+          "value_numeric": 54.82,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "5.63",
+          "value_numeric": 5.63,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 60 C for 36 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "7.32",
+          "value_numeric": 7.32,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "38.61",
+          "value_numeric": 38.61,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    },
+    {
+      "composition": "IP-DAP45-BA5-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "30.30",
+          "value_numeric": 30.3,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": "51.62",
+          "value_numeric": 51.62,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        }
+      ]
+    },
+    {
+      "composition": "IP-DAP40-BA10-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "30.77",
+          "value_numeric": 30.77,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": ">53.80",
+          "value_numeric": 53.8,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "300.62",
+          "value_numeric": 300.62,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "407.12",
+          "value_numeric": 407.12,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-55.15",
+          "value_numeric": -55.15,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "23.88 ± 0.69",
+          "value_numeric": 23.88,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "857.98 ± 26.88",
+          "value_numeric": 857.98,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "73.91 ± 1.29",
+          "value_numeric": 73.91,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "9.41",
+          "value_numeric": 9.41,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 60 C for 36 h"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "72.30",
+          "value_numeric": 72.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 36 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "21.26",
+          "value_numeric": 21.26,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "679.52",
+          "value_numeric": 679.52,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "89.07",
+          "value_numeric": 89.07,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "79.02",
+          "value_numeric": 79.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "21.67",
+          "value_numeric": 21.67,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "787.29",
+          "value_numeric": 787.29,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "90.74",
+          "value_numeric": 90.74,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 36 h with water"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "91.29",
+          "value_numeric": 91.29,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 36 h with water"
+        }
+      ]
+    },
+    {
+      "composition": "IP-DAP35-BA15-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "32.47",
+          "value_numeric": 32.47,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "WA",
+          "value": "7.9",
+          "value_numeric": 7.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "DI water at room temperature for 24 h"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": "43.79",
+          "value_numeric": 43.79,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        }
+      ]
+    },
+    {
+      "composition": "IP-DAP30-BA20-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "44.71",
+          "value_numeric": 44.71,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": "39.75",
+          "value_numeric": 39.75,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "303.18",
+          "value_numeric": 303.18,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Td50%",
+          "property_symbol": "Td50%",
+          "value": "410.34",
+          "value_numeric": 410.34,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-53.46",
+          "value_numeric": -53.46,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "30.78 ± 1.56",
+          "value_numeric": 30.78,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "930.12 ± 48.54",
+          "value_numeric": 930.12,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "92.74 ± 2.42",
+          "value_numeric": 92.74,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 50 mm/min, ambient temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "9.46",
+          "value_numeric": 9.46,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 60 C for 36 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "17.34",
+          "value_numeric": 17.34,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "627.76",
+          "value_numeric": 627.76,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "56.33",
+          "value_numeric": 56.33,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "69.85",
+          "value_numeric": 69.85,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    },
+    {
+      "composition": "IP-DAP25-BA25-WPU",
+      "properties": [
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "50.92",
+          "value_numeric": 50.92,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion, DLS at 25 C"
+        },
+        {
+          "property_name": "water contact angle",
+          "property_symbol": "WCA",
+          "value": "93.65",
+          "value_numeric": 93.65,
+          "value_type": "exact",
+          "unit": "deg",
+          "measurement_condition": "dried film"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "WA",
+          "value": "20.85",
+          "value_numeric": 20.85,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "DI water at room temperature for 24 h"
+        },
+        {
+          "property_name": "H-bonded C=O content",
+          "property_symbol": "",
+          "value": "31.25",
+          "value_numeric": 31.25,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR peak fitting"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "8.73",
+          "value_numeric": 8.73,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "422.70",
+          "value_numeric": 422.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "36.74",
+          "value_numeric": 36.74,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "55.12",
+          "value_numeric": 55.12,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 40 h without water"
+        }
+      ]
+    }
+  ]
+}

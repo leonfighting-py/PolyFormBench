@@ -1,0 +1,114 @@
+[
+  {
+    "material": "Formulation 2",
+    "synthesis": {
+      "target_compound": "Formulation 2",
+      "starting_materials": [
+        {"name": "vinylogous urethane-modified polypropylene glycol (mPPG 2000, from Jeffamine D-2000 and AAEM)", "amount": 1.1, "unit": "mol_ratio"},
+        {"name": "ethylene glycol methyl ether acrylate (EGMEA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "isobornyl acrylate (IBOA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize mPPG 2000 crosslinker by dispersing Jeffamine D-2000 in isopropanol (2:1 weight ratio) in an ice bath, adding acetoacetoxyethyl methacrylate (AAEM) dropwise, stirring at room temperature for 24 h, and removing solvent/water by vacuum distillation at 40 °C.",
+        "Stoichiometrically mix mPPG 2000, EGMEA, IBOA (1.1:106:106 molar ratio), and BAPO photoinitiator and keep at 25 °C for 1 h.",
+        "3D print via vat photopolymerization (405 nm, 25 um layer thickness, 5 s exposure), soak in isopropanol for 1 h, and post-cure under 405 nm UV at 35 °C for 30 min.",
+        "Reprocess by cryo-grinding printed parts into powder and compression molding at 150 °C for 60 min under 30 kN closing force."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 3.51, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 454.0, "unit": "%", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": 11.0, "unit": "C", "condition": "pristine"},
+      {"name": "activation energy (Ea)", "value": 51.5, "unit": "kJ/mol", "condition": "pristine, shear stress relaxation (80-130 °C)"},
+      {"name": "healing efficiency (tensile strength)", "value": 40.0, "unit": "%", "condition": "healed at 25 °C for 24 h"},
+      {"name": "healing efficiency (elongation at break)", "value": 31.0, "unit": "%", "condition": "healed at 25 °C for 24 h"},
+      {"name": "healing efficiency (tensile strength)", "value": 43.0, "unit": "%", "condition": "healed at 40 °C for 24 h"},
+      {"name": "healing efficiency (elongation at break)", "value": 34.0, "unit": "%", "condition": "healed at 40 °C for 24 h"},
+      {"name": "tensile strength", "value": 2.4, "unit": "MPa", "condition": "reprocessed by cryo-grinding and compression molding at 150 °C for 1 h"},
+      {"name": "elongation at break", "value": 480.1, "unit": "%", "condition": "reprocessed by cryo-grinding and compression molding at 150 °C for 1 h"},
+      {"name": "healing efficiency (gripper functional average)", "value": 94.5, "unit": "%", "condition": "punctured 3D-printed gripper healed at 25 °C for 24 h"},
+      {"name": "healing efficiency (crawler functional average)", "value": 87.5, "unit": "%", "condition": "cut-in-half 3D-printed crawler healed at 25 °C for 24 h"}
+    ]
+  },
+  {
+    "material": "EGMEA/IBOA 55:45",
+    "synthesis": {
+      "target_compound": "EGMEA/IBOA 55:45",
+      "starting_materials": [
+        {"name": "vinylogous urethane-modified polypropylene glycol (mPPG 2000, from Jeffamine D-2000 and AAEM)", "amount": null, "unit": null},
+        {"name": "ethylene glycol methyl ether acrylate (EGMEA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "isobornyl acrylate (IBOA)", "amount": 86.0, "unit": "mol_ratio"},
+        {"name": "phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Mix mPPG 2000 crosslinker, EGMEA, IBOA (106:86 / 55:45 molar ratio), and BAPO photoinitiator.",
+        "3D print via vat photopolymerization (405 nm, 25 um layer thickness, 5 s exposure), rinse in isopropanol, and post-cure under 405 nm UV at 35 °C for 30 min."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 2.75, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 380.0, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "EGMEA/IBOA 50:50",
+    "synthesis": {
+      "target_compound": "EGMEA/IBOA 50:50",
+      "starting_materials": [
+        {"name": "vinylogous urethane-modified polypropylene glycol (mPPG 2000, from Jeffamine D-2000 and AAEM)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "ethylene glycol methyl ether acrylate (EGMEA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "isobornyl acrylate (IBOA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Mix mPPG 2000 crosslinker, EGMEA, IBOA (1:106:106 molar ratio, EGMEA/IBOA 50:50), and BAPO photoinitiator.",
+        "3D print via vat photopolymerization (405 nm, 25 um layer thickness, 5 s exposure), rinse in isopropanol, and post-cure under 405 nm UV at 35 °C for 30 min."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 2.01, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 415.0, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "Formulation 6",
+    "synthesis": {
+      "target_compound": "Formulation 6",
+      "starting_materials": [
+        {"name": "vinylogous urethane-modified polypropylene glycol (mPPG 230, from Jeffamine D-230 and AAEM)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "ethylene glycol methyl ether acrylate (EGMEA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "isobornyl acrylate (IBOA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize mPPG 230 crosslinker from Jeffamine D-230 and AAEM in isopropanol (2:1 weight ratio) at room temperature for 24 h followed by vacuum distillation at 40 °C.",
+        "Mix mPPG 230, EGMEA, IBOA (1:106:106 molar ratio), and BAPO photoinitiator and 3D print via vat photopolymerization (405 nm) followed by UV post-curing at 35 °C for 30 min."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": 18.7, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "Formulation 7",
+    "synthesis": {
+      "target_compound": "Formulation 7",
+      "starting_materials": [
+        {"name": "vinylogous urethane-modified polypropylene glycol (mPPG 4000, from Jeffamine D-4000 and AAEM)", "amount": 1.0, "unit": "mol_ratio"},
+        {"name": "ethylene glycol methyl ether acrylate (EGMEA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "isobornyl acrylate (IBOA)", "amount": 106.0, "unit": "mol_ratio"},
+        {"name": "phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize mPPG 4000 crosslinker from Jeffamine D-4000 and AAEM in isopropanol (2:1 weight ratio) at room temperature for 24 h followed by vacuum distillation at 40 °C.",
+        "Mix mPPG 4000, EGMEA, IBOA (1:106:106 molar ratio), and BAPO photoinitiator and 3D print via vat photopolymerization (405 nm) followed by UV post-curing at 35 °C for 30 min."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": 3.2, "unit": "C", "condition": "pristine"},
+      {"name": "healing efficiency (tensile strength)", "value": 81.0, "unit": "%", "condition": "healed at 40 °C for 48 h"},
+      {"name": "healing efficiency (elongation at break)", "value": 73.0, "unit": "%", "condition": "healed at 40 °C for 48 h"}
+    ]
+  }
+]

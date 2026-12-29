@@ -1,0 +1,694 @@
+{
+  "paper_id": "PMC9042070",
+  "doi": "10.1039/d1ra04732a",
+  "title": "Preparation and characterization of self-healing furan-terminated polybutadiene (FTPB) based on Diels–Alder reaction",
+  "year": 2021,
+  "journal": "RSC Advances",
+  "license": "CC-BY-NC-3.0",
+  "has_si": false,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "formulations": [
+    {
+      "sample_id": "FTPB-DA1.5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials & Synthesis of FTPB-DA",
+              "quote_or_note": "synthesized samples of -NCO/-OH = 1.5 : 1 ... named FTPB-DA1.5"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "HTPB",
+            "raw_name_in_paper": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg KOH/g, fn ≈ 2.3)",
+            "repeat_unit_psmiles": "[*]CC=CC[*]",
+            "end_group": "OH",
+            "mn_g_mol": null,
+            "functionality": 2.3,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials",
+              "quote_or_note": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg per KOH per g, fn ≈ 2.3)"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FAm",
+            "raw_name_in_paper": "Furfuryl amine (FAm)",
+            "smiles": "NCc1ccco1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials & Synthesis of FTPB",
+              "quote_or_note": "Furfuryl amine (FAm, 99%) end-caps IPDI-HTPB-IPDI with furan groups"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "BMI",
+            "raw_name_in_paper": "1,1'-(methylenedi-1,4-phenylene) bismaleimide (BMI)",
+            "smiles": "O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 358.35,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials & Synthesis of FTPB-DA",
+              "quote_or_note": "1,1'-(methylenedi-1,4-phenylene) bismaleimide (BMI, 95%)"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "Tetrahydrofuran (THF)",
+            "smiles": "C1CCOC1",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 1.5,
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.0,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 1.5",
+                "quote_or_note": "R = 1.5 | Original Strength = 9 MPa"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -65.5,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row FTPB-DA1.5",
+                "quote_or_note": "FTPB-DA1.5 | Peak 1 (Tg) = -65.5 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_120C_20min_60C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 120.0,
+          "duration_h": 24.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "Heated at 120 C for 20 min (r-DA) then 60 C for 24 h (DA recrosslinking)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 7.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 1.5",
+                "quote_or_note": "R = 1.5 | Healed Strength = 7.8 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 86.78,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 1.5",
+                "quote_or_note": "R = 1.5 | eta = 86.78%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Hard segment content reported as 18.6%. Exact reactant masses only given for FTPB-DA2; FTPB-DA1.5 prepared at -NCO/-OH = 1.5:1."
+    },
+    {
+      "sample_id": "FTPB-DA2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 2.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of FTPB",
+            "quote_or_note": "IPDI (2 g) and HTPB (12 g) were charged into a 100 ml three-necked flask"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "HTPB",
+            "raw_name_in_paper": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg KOH/g, fn ≈ 2.3)",
+            "repeat_unit_psmiles": "[*]CC=CC[*]",
+            "end_group": "OH",
+            "mn_g_mol": null,
+            "functionality": 2.3,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Experimental - Materials",
+              "quote_or_note": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg per KOH per g, fn ≈ 2.3)"
+            }
+          },
+          "amount": 12.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of FTPB",
+            "quote_or_note": "IPDI (2 g) and HTPB (12 g)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FAm",
+            "raw_name_in_paper": "Furfuryl amine (FAm)",
+            "smiles": "NCc1ccco1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": 0.874,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of FTPB",
+            "quote_or_note": "furfuryl amine (0.874 g) dissolved in 2 ml of THF"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "BMI",
+            "raw_name_in_paper": "1,1'-(methylenedi-1,4-phenylene) bismaleimide (BMI)",
+            "smiles": "O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 358.35
+          },
+          "amount": 1.612,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of FTPB-DA",
+            "quote_or_note": "BMI (1.612 g) dissolved in THF (20 ml) was added to the FTPB solution ... to obtain the final product (FTPB-DA2)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "Tetrahydrofuran (THF)",
+            "smiles": "C1CCOC1",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          },
+          "amount": null,
+          "unit": null,
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental - Synthesis of FTPB & FTPB-DA",
+            "quote_or_note": "10 ml + 2 ml + 20 ml = 32 ml THF total"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 2.0,
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 14.35,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 2",
+                "quote_or_note": "R = 2 | Original Strength = 14.35 MPa"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -61.8,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row FTPB-DA2",
+                "quote_or_note": "FTPB-DA2 | Peak 1 (Tg) = -61.8 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_120C_20min_60C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 120.0,
+          "duration_h": 24.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "Heated at 120 C for 20 min (r-DA) then 60 C for 24 h (DA recrosslinking)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.25,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 2",
+                "quote_or_note": "R = 2 | Healed Strength = 13.25 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 92.33,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1 & Section Mechanical healing efficiency",
+                "quote_or_note": "FTPB-DA2 has the highest self-healing efficiency, which can reach 92.33%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Hard segment content reported as 27.36%. Second tan delta peak (r-DA dissociation) at 136.7 C."
+    },
+    {
+      "sample_id": "FTPB-DA2.5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "HTPB",
+            "raw_name_in_paper": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg KOH/g, fn ≈ 2.3)",
+            "repeat_unit_psmiles": "[*]CC=CC[*]",
+            "end_group": "OH",
+            "mn_g_mol": null,
+            "functionality": 2.3
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FAm",
+            "raw_name_in_paper": "Furfuryl amine (FAm)",
+            "smiles": "NCc1ccco1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "BMI",
+            "raw_name_in_paper": "1,1'-(methylenedi-1,4-phenylene) bismaleimide (BMI)",
+            "smiles": "O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 358.35
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "Tetrahydrofuran (THF)",
+            "smiles": "C1CCOC1",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 2.5,
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.82,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 2.5",
+                "quote_or_note": "R = 2.5 | Original Strength = 13.82 MPa"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -56.3,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row FTPB-DA2.5",
+                "quote_or_note": "FTPB-DA2.5 | Peak 1 (Tg) = -56.3 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_120C_20min_60C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 120.0,
+          "duration_h": 24.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "Heated at 120 C for 20 min (r-DA) then 60 C for 24 h (DA recrosslinking)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 11.97,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 2.5",
+                "quote_or_note": "R = 2.5 | Healed Strength = 11.97 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 86.61,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 2.5",
+                "quote_or_note": "R = 2.5 | eta = 86.61%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Hard segment content reported as 34.17%. Second tan delta peak (r-DA dissociation) at 147.7 C."
+    },
+    {
+      "sample_id": "FTPB-DA3",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "diels_alder"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "HTPB",
+            "raw_name_in_paper": "Hydroxyl-terminated polybutadiene (HTPB, 50.8 mg KOH/g, fn ≈ 2.3)",
+            "repeat_unit_psmiles": "[*]CC=CC[*]",
+            "end_group": "OH",
+            "mn_g_mol": null,
+            "functionality": 2.3
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "FAm",
+            "raw_name_in_paper": "Furfuryl amine (FAm)",
+            "smiles": "NCc1ccco1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 97.12
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "BMI",
+            "raw_name_in_paper": "1,1'-(methylenedi-1,4-phenylene) bismaleimide (BMI)",
+            "smiles": "O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 358.35
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "Tetrahydrofuran (THF)",
+            "smiles": "C1CCOC1",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 3.0,
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.51,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 3",
+                "quote_or_note": "R = 3 | Original Strength = 13.51 MPa"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -56.3,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row FTPB-DA3",
+                "quote_or_note": "FTPB-DA3 | Peak 1 (Tg) = -56.3 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_120C_20min_60C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 120.0,
+          "duration_h": 24.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "Heated at 120 C for 20 min (r-DA) then 60 C for 24 h (DA recrosslinking)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 8.59,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 3",
+                "quote_or_note": "R = 3 | Healed Strength = 8.59 MPa"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 63.58,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row R = 3",
+                "quote_or_note": "R = 3 | eta = 63.58%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Hard segment content reported as 39.92%. Second tan delta peak (r-DA dissociation) at 148.7 C."
+    }
+  ],
+  "annotator_notes": "Neat Diels-Alder crosslinked HTPB-based polyurethane binder films (not filled with energetic crystals in this study). Exact reactant weights are explicitly reported only for FTPB-DA2 (R=2); other R ratios are reported via -NCO/-OH molar ratio."
+}

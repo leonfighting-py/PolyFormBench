@@ -1,0 +1,163 @@
+{
+  "compositions": [
+    {
+      "composition": "PET",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-84",
+          "value_numeric": -84.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC cooling curve, 10 C/min"
+        },
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "4000",
+          "value_numeric": 4000.0,
+          "value_type": "exact",
+          "unit": "g/mol",
+          "measurement_condition": "prepolymer raw material"
+        },
+        {
+          "property_name": "hydroxyl value",
+          "property_symbol": null,
+          "value": "23.1",
+          "value_numeric": 23.1,
+          "value_type": "exact",
+          "unit": "mg KOH/g",
+          "measurement_condition": "prepolymer raw material"
+        }
+      ]
+    },
+    {
+      "composition": "PET-DA-PU",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-59",
+          "value_numeric": -59.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC cooling curve, 10 C/min"
+        },
+        {
+          "property_name": "crack healing time",
+          "property_symbol": null,
+          "value": "9",
+          "value_numeric": 9.0,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "POM at 100 C, 0.5 mm deep X-shaped crack"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.92",
+          "value_numeric": 0.92,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 500 mm/min, GB/T528-1998"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "151.3",
+          "value_numeric": 151.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 500 mm/min, GB/T528-1998"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.82",
+          "value_numeric": 0.82,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "137.5",
+          "value_numeric": 137.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "89.1",
+          "value_numeric": 89.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        },
+        {
+          "property_name": "retro-DA reaction efficiency",
+          "property_symbol": "x",
+          "value": "70",
+          "value_numeric": 70.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1H NMR after heating at 100 C for 20 min"
+        }
+      ]
+    },
+    {
+      "composition": "PET-DA-PU/Al/Na2SO4",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.82",
+          "value_numeric": 0.82,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, weight ratio 1/0.5/0.5, 500 mm/min, GB/T528-1998"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "138.8",
+          "value_numeric": 138.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, weight ratio 1/0.5/0.5, 500 mm/min, GB/T528-1998"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "0.72",
+          "value_numeric": 0.72,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "113",
+          "value_numeric": 113.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "87.8",
+          "value_numeric": 87.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 20 min then cooled to 60 C for 48 h"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "material": "4 wt% TA-WS2/PU",
+    "synthesis": {
+      "target_compound": "4 wt% TA-WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "TA-WS2", "amount": 4.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Exfoliate WS2 powder (240 mg) in 120 mL ultrapure water (pH ~6.0) containing tannic acid (120 mg) using an ultrasonic cell crusher at 300 W for 2 h, then centrifuge at 4024.8 x g for 15 min to collect TA-WS2 nanosheet supernatant.",
+        "Add TA-WS2 suspension (4 wt% ratio to PU) into waterborne PU latex suspension (1 g, 60 wt%) and stir for 30 min.",
+        "Vacuum filter the mixed latex onto a 0.22 um polypropylene filter membrane.",
+        "Dry the film in air at room temperature for 4 h and peel off from the membrane."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "8 wt% TA-WS2/PU",
+    "synthesis": {
+      "target_compound": "8 wt% TA-WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "TA-WS2", "amount": 8.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Exfoliate WS2 powder (240 mg) in 120 mL ultrapure water (pH ~6.0) containing tannic acid (120 mg) using an ultrasonic cell crusher at 300 W for 2 h, then centrifuge at 4024.8 x g for 15 min to collect TA-WS2 nanosheet supernatant.",
+        "Add TA-WS2 suspension (8 wt% ratio to PU) into waterborne PU latex suspension (1 g, 60 wt%) and stir for 30 min.",
+        "Vacuum filter the mixed latex onto a 0.22 um polypropylene filter membrane.",
+        "Dry the film in air at room temperature for 4 h and peel off from the membrane."
+      ]
+    },
+    "performance": [
+      {"name": "healing efficiency", "value": 105.1, "unit": "%", "condition": "room temperature (25 C, ~50% RH) for 12 h"}
+    ]
+  },
+  {
+    "material": "12 wt% TA-WS2/PU",
+    "synthesis": {
+      "target_compound": "12 wt% TA-WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "TA-WS2", "amount": 12.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Exfoliate WS2 powder (240 mg) in 120 mL ultrapure water (pH ~6.0) containing tannic acid (120 mg) using an ultrasonic cell crusher at 300 W for 2 h, then centrifuge at 4024.8 x g for 15 min to collect TA-WS2 nanosheet supernatant.",
+        "Add TA-WS2 suspension (12 wt% ratio to PU) into waterborne PU latex suspension (1 g, 60 wt%) and stir for 30 min.",
+        "Vacuum filter the mixed latex onto a 0.22 um polypropylene filter membrane.",
+        "Dry the film in air at room temperature for 4 h and peel off from the membrane."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "16 wt% TA-WS2/PU",
+    "synthesis": {
+      "target_compound": "16 wt% TA-WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "TA-WS2", "amount": 16.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Exfoliate WS2 powder (240 mg) in 120 mL ultrapure water (pH ~6.0) containing tannic acid (120 mg) using an ultrasonic cell crusher at 300 W for 2 h, then centrifuge at 4024.8 x g for 15 min to collect TA-WS2 nanosheet supernatant.",
+        "Add TA-WS2 suspension (16 wt% ratio to PU) into waterborne PU latex suspension (1 g, 60 wt%) and stir for 30 min.",
+        "Vacuum filter the mixed latex onto a 0.22 um polypropylene filter membrane.",
+        "Dry the film in air at room temperature for 4 h and peel off from the membrane."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 52.3, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 282.7, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1020.8, "unit": "%", "condition": "pristine"},
+      {"name": "Tg (DMA)", "value": 15.75, "unit": "C", "condition": "pristine"},
+      {"name": "binding energy", "value": 1356.9, "unit": "kJ/mol", "condition": "pristine"},
+      {"name": "healing efficiency", "value": 80.6, "unit": "%", "condition": "room temperature (25 C, ~50% RH) for 12 h"},
+      {"name": "actuation stress", "value": 0.0069, "unit": "MPa", "condition": "NIR irradiation (808 nm, 0.6 W, bilayer actuator with CNF)"}
+    ]
+  },
+  {
+    "material": "20 wt% TA-WS2/PU",
+    "synthesis": {
+      "target_compound": "20 wt% TA-WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "TA-WS2", "amount": 20.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Exfoliate WS2 powder (240 mg) in 120 mL ultrapure water (pH ~6.0) containing tannic acid (120 mg) using an ultrasonic cell crusher at 300 W for 2 h, then centrifuge at 4024.8 x g for 15 min to collect TA-WS2 nanosheet supernatant.",
+        "Add TA-WS2 suspension (20 wt% ratio to PU) into waterborne PU latex suspension (1 g, 60 wt%) and stir for 30 min.",
+        "Vacuum filter the mixed latex onto a 0.22 um polypropylene filter membrane.",
+        "Dry the film in air at room temperature for 4 h and peel off from the membrane."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "16 wt% WS2/PU",
+    "synthesis": {
+      "target_compound": "16 wt% WS2/PU",
+      "starting_materials": [
+        {"name": "waterborne PU latex (60 wt%)", "amount": 1.0, "unit": "g"},
+        {"name": "WS2", "amount": 16.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Mix unmodified WS2 (16 wt% ratio to PU) with waterborne PU latex suspension (1 g, 60 wt%).",
+        "Vacuum filter the mixture and dry directly to form control WS2/PU elastomer."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DMA)", "value": 7.35, "unit": "C", "condition": "pristine"},
+      {"name": "binding energy", "value": 10.9, "unit": "kJ/mol", "condition": "pristine"}
+    ]
+  }
+]

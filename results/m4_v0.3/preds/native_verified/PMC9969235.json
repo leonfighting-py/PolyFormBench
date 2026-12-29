@@ -1,0 +1,1132 @@
+{
+  "paper_id": "PMC9969235",
+  "doi": "10.1039/d2ra06829j",
+  "title": "Vitrimer ionogels towards sustainable solid-state electrolytes",
+  "year": 2023,
+  "journal": "RSC Advances",
+  "license": "CC-BY-NC-3.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "annotator_notes": "Contains BOTH neat polythioether (PTE) vitrimer networks (PTE-BuOBrs1, PTE-BuOBrs2, PTE-BuOBrs5), a non-dynamic control (PTE), AND two vitrimer ionogels containing 50 wt% ionic liquid (PTE-BuOBrs2-TFSI50, PTE-BuOBrs2-Trif50, tagged hydrogel_or_organogel). Dynamic exchange mechanism is associative S-transalkylation between alkylsulfonium salts and thioether nucleophiles (not in canonical DynamicBondType enum; tagged ionic_interaction for the sulfonium/sulfonate ionic species, with S-transalkylation documented in notes). All samples cured by UV thiol-ene Michael addition (30 scans) and thermally activated at 140 C for 1.5 h.",
+  "formulations": [
+    {
+      "sample_id": "PTE",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Control polythioether network without alkylation agent BuOBrs (PEGDA:DT:TT functional group ratio 100:50:50). UV cured then thermally treated at 140 C for 1.5 h. Extractable content: 3.9 wt% before / 3.6 wt% after thermal treatment (Table 1). No healing at 140 C for 2 h.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks",
+            "quote_or_note": "PEGDA (1.47 g, 2.1 mmol)"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks",
+            "quote_or_note": "DT (0.2502 g, 1.05 mmol)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks",
+            "quote_or_note": "TT (0.279 g, 0.7 mmol)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks",
+            "quote_or_note": "PBG (0.02 g, 0.049 mmol, 1 wt% of thiol and acrylate precursors)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "acetone",
+            "raw_name_in_paper": "acetone",
+            "smiles": "CC(C)=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 58.08
+          },
+          "amount": 2.205,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks",
+            "quote_or_note": "2.205 g acetone"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -44.7,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -30.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE",
+                "quote_or_note": "T_alpha (DMA) = -30.0 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1.7,
+              "std_dev": 0.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 90.0,
+              "std_dev": 11.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PTE-BuOBrs1",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "ionic_interaction"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Neat polythioether vitrimer with 1 mol% BuOBrs vs acrylate groups; S-transalkylation exchange between alkylsulfonium salts and thioethers (tagged ionic_interaction). Extractable content: 7 wt% before / 3.8 wt% after 140 C 1.5 h thermal activation (Table 1). Incomplete healing at 140 C for 2 h.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:BuOBrs",
+            "raw_name_in_paper": "butyl-4-bromobenzenesulfonate (BuOBrs)",
+            "smiles": "CCCCOS(=O)(=O)c1ccc(Br)cc1",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 293.18
+          },
+          "amount": 1.0,
+          "unit": "mol_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row PTE-BuOBrs1",
+            "quote_or_note": "1 mol% BuOBrs relative to acrylate functional groups"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "acetone",
+            "raw_name_in_paper": "acetone",
+            "smiles": "CC(C)=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 58.08
+          },
+          "amount": 2.205,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -44.5,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs1"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -25.6,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs1",
+                "quote_or_note": "T_alpha (DMA) = -25.6 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1.3,
+              "std_dev": 0.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs1"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 71.0,
+              "std_dev": 19.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PTE-BuOBrs2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "ionic_interaction"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Neat polythioether vitrimer with 2 mol% BuOBrs; S-transalkylation exchange between alkylsulfonium salts and thioethers (tagged ionic_interaction). Extractable content: 6.7 wt% before / 7.7 wt% after 140 C 1.5 h activation. Hypothetical Tv = 23 C (Table 2); tau(140 C) = 8.2 min (full relaxation in 86 min). Completely fused at 140 C for 2 h. Ionic conductivity 1.8e-7 S/cm at 60 C.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:BuOBrs",
+            "raw_name_in_paper": "butyl-4-bromobenzenesulfonate (BuOBrs)",
+            "smiles": "CCCCOS(=O)(=O)c1ccc(Br)cc1",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 293.18
+          },
+          "amount": 2.0,
+          "unit": "mol_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row PTE-BuOBrs2",
+            "quote_or_note": "2 mol% BuOBrs relative to acrylate functional groups"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "acetone",
+            "raw_name_in_paper": "acetone",
+            "smiles": "CC(C)=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 58.08
+          },
+          "amount": 2.205,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -44.6,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1 and Table 3, Row PTE-BuOBrs2"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -24.3,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1 and Table 3, Row PTE-BuOBrs2",
+                "quote_or_note": "T_alpha (DMA) = -24.3 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1.2,
+              "std_dev": 0.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1 and Table 3, Row PTE-BuOBrs2"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 71.0,
+              "std_dev": 1.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1 and Table 3, Row PTE-BuOBrs2"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 73.6,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row PTE-BuOBrs2",
+                "quote_or_note": "Transalkylation stress relaxation activation energy Ea = 73.6 kJ/mol"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PTE-BuOBrs5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "ionic_interaction"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Neat polythioether vitrimer with 5 mol% BuOBrs; S-transalkylation exchange between alkylsulfonium salts and thioethers (tagged ionic_interaction). Extractable content: 7.7 wt% before / 14.3 wt% after 140 C 1.5 h activation. Hypothetical Tv = 1 C (Table 2); full relaxation in 15 min at 140 C. Completely fused at 140 C for 2 h.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:BuOBrs",
+            "raw_name_in_paper": "butyl-4-bromobenzenesulfonate (BuOBrs)",
+            "smiles": "CCCCOS(=O)(=O)c1ccc(Br)cc1",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 293.18
+          },
+          "amount": 5.0,
+          "unit": "mol_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row PTE-BuOBrs5",
+            "quote_or_note": "5 mol% BuOBrs relative to acrylate functional groups"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "acetone",
+            "raw_name_in_paper": "acetone",
+            "smiles": "CC(C)=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 58.08
+          },
+          "amount": 2.205,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -45.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs5"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -21.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs5",
+                "quote_or_note": "T_alpha (DMA) = -21.0 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1.1,
+              "std_dev": 0.2,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs5"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 53.0,
+              "std_dev": 20.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row PTE-BuOBrs5"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 60.6,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row PTE-BuOBrs5",
+                "quote_or_note": "Transalkylation stress relaxation activation energy Ea = 60.6 kJ/mol"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PTE-BuOBrs2-TFSI50",
+      "material_scope": "hydrogel_or_organogel",
+      "dynamic_bonds": [
+        "ionic_interaction"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Vitrimer ionogel with 50 wt% EMIM TFSI ionic liquid; S-transalkylation exchange (tagged ionic_interaction). Extractable content 47.8 wt%. Ionic conductivity 2.8e-4 S/cm at 25/30 C (1.4e-3 S/cm at 80 C); VTF Ea = 5.6 kJ/mol. Hypothetical Tv ~ 79 C; tau(140 C) = 114.8 min.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:BuOBrs",
+            "raw_name_in_paper": "butyl-4-bromobenzenesulfonate (BuOBrs)",
+            "smiles": "CCCCOS(=O)(=O)c1ccc(Br)cc1",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 293.18
+          },
+          "amount": 2.0,
+          "unit": "mol_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel",
+            "quote_or_note": "2 mol% BuOBrs"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "EMIM_TFSI",
+            "raw_name_in_paper": "1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide (EMIM TFSI)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 391.31
+          },
+          "amount": 50.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 3, Row PTE-BUOBRS2-TFSI50",
+            "quote_or_note": "50 wt% EMIM TFSI relative to total mixture weight"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -51.2,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-TFSI50"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -29.5,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-TFSI50",
+                "quote_or_note": "T_alpha (DMA) = -29.5 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.9,
+              "std_dev": 0.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-TFSI50"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 55.0,
+              "std_dev": 1.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-TFSI50"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 119.0,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Dynamic behavior of the ionogels",
+                "quote_or_note": "calculated transalkylation exchange reaction Ea of 119.0 kJ mol-1 for PTE-BuOBrs2-TFSI50"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_140C_4h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 140.0,
+          "duration_h": 4.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Edge-to-edge healing pressed between 2 glass plates with clips at 140 C for 4 h (text notes elongation at break reduced sharply)",
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.8,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Healability of the ionogels",
+                "quote_or_note": "healed samples demonstrated very similar Young's modulus as pristine samples (about 0.8 MPa)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PTE-BuOBrs2-Trif50",
+      "material_scope": "hydrogel_or_organogel",
+      "dynamic_bonds": [
+        "ionic_interaction"
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 140.0,
+      "notes": "Vitrimer ionogel with 50 wt% EMIM triflate ionic liquid; S-transalkylation exchange (tagged ionic_interaction). Extractable content 49.2 wt%. Ionic conductivity 3.2e-4 S/cm at 25/30 C (2.9e-3 S/cm at 80 C); VTF Ea = 8.5 kJ/mol. Hypothetical Tv ~ 74 C; tau(140 C) = 190.8 min.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PEGDA",
+            "raw_name_in_paper": "Poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCO[*]",
+            "end_group": "acrylate",
+            "mn_g_mol": 700.0,
+            "functionality": 2.0
+          },
+          "amount": 2.1,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DT",
+            "raw_name_in_paper": "1,4-butanediol bis(thioglycolate) (dithiol, DT)",
+            "smiles": "O=C(CS)OCCCCOC(=O)CS",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 238.33
+          },
+          "amount": 1.05,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TMPMP",
+            "raw_name_in_paper": "trimethylolpropane tris(3-mercoptopropianate) (trithiol, TT)",
+            "smiles": "CCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 398.57
+          },
+          "amount": 0.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:BuOBrs",
+            "raw_name_in_paper": "butyl-4-bromobenzenesulfonate (BuOBrs)",
+            "smiles": "CCCCOS(=O)(=O)c1ccc(Br)cc1",
+            "functionality": 1.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 293.18
+          },
+          "amount": 2.0,
+          "unit": "mol_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of polythioether vitrimer ionogel",
+            "quote_or_note": "2 mol% BuOBrs"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "PBG",
+            "raw_name_in_paper": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 407.47
+          },
+          "amount": 0.049,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Preparation of PTE-BuOBrs polythioether vitrimer networks"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "EMIM_OTf",
+            "raw_name_in_paper": "1-ethyl-3-methylimidazolium trifluoromethanesulfonate (EMIM Triflate)",
+            "smiles": null,
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 260.24
+          },
+          "amount": 50.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 3, Row PTE-BUOBRS2-Trif50",
+            "quote_or_note": "50 wt% EMIM triflate relative to total mixture weight"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -55.8,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-Trif50"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -29.5,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-Trif50",
+                "quote_or_note": "T_alpha (DMA) = -29.5 C"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.9,
+              "std_dev": 0.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-Trif50"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 33.0,
+              "std_dev": 13.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Row PTE-BUOBRS2-Trif50"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 96.0,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Dynamic behavior of the ionogels",
+                "quote_or_note": "calculated transalkylation exchange reaction Ea of 96.0 kJ mol-1 for PTE-BuOBrs2-Trif50"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_140C_4h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 140.0,
+          "duration_h": 4.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Edge-to-edge healing pressed between 2 glass plates with clips at 140 C for 4 h (text notes elongation at break reduced sharply)",
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.8,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Healability of the ionogels",
+                "quote_or_note": "healed samples demonstrated very similar Young's modulus as pristine samples (about 0.8 MPa)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

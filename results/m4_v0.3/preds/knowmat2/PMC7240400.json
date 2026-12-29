@@ -1,0 +1,679 @@
+{
+  "compositions": [
+    {
+      "composition": "P-0",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E0",
+          "value": "0.57",
+          "value_numeric": 0.57,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ0",
+          "value": "0.16",
+          "value_numeric": 0.16,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε0",
+          "value": "1205",
+          "value_numeric": 1205.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": ">75",
+          "value_numeric": 75.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 37 C in air"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.084",
+          "value_numeric": 0.084,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22-2",
+      "properties": [
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "~3000",
+          "value_numeric": 3000.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "DMA at -100 C, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-42",
+          "value_numeric": -42.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, soft phase"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "11",
+          "value_numeric": 11.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, blend phase"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": ">75",
+          "value_numeric": 75.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 37 C in air"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22-4",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E0",
+          "value": "6.5",
+          "value_numeric": 6.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ0",
+          "value": "18.4",
+          "value_numeric": 18.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε0",
+          "value": "1260",
+          "value_numeric": 1260.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "~3000",
+          "value_numeric": 3000.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "DMA at -100 C, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-42",
+          "value_numeric": -42.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, soft phase"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "11",
+          "value_numeric": 11.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, blend phase"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "6.3",
+          "value_numeric": 6.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 37 C for 1 h in air"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "684",
+          "value_numeric": 684.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 37 C for 1 h in air"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "10.24",
+          "value_numeric": 10.24,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 50 C for 1 h in air"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "1024",
+          "value_numeric": 1024.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 50 C for 1 h in air"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "13.8",
+          "value_numeric": 13.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "1150",
+          "value_numeric": 1150.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "15.4",
+          "value_numeric": 15.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "1215",
+          "value_numeric": 1215.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "property_name": "self-healing efficiency (Young's modulus)",
+          "property_symbol": "HE",
+          "value": "81.0",
+          "value_numeric": 81.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 37 C in air"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "75.2",
+          "value_numeric": 75.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 37 C in air"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "Hε",
+          "value": "91.4",
+          "value_numeric": 91.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 37 C in air"
+        },
+        {
+          "property_name": "self-healing efficiency (Young's modulus)",
+          "property_symbol": "HE",
+          "value": "90.5",
+          "value_numeric": 90.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 50 C in air"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "83.8",
+          "value_numeric": 83.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 50 C in air"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "Hε",
+          "value": "96.9",
+          "value_numeric": 96.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "equilibrium value, healed at 50 C in air"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "5.8",
+          "value_numeric": 5.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "after repeated cutting-healing cycles"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "880",
+          "value_numeric": 880.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "after repeated cutting-healing cycles"
+        },
+        {
+          "property_name": "reprocessing mechanical recovery",
+          "property_symbol": "",
+          "value": "~100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        },
+        {
+          "property_name": "average particle diameter",
+          "property_symbol": "DT",
+          "value": "33.6",
+          "value_numeric": 33.6,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "TEM of WPUR dispersion"
+        },
+        {
+          "property_name": "particle size distribution",
+          "property_symbol": "PDIT",
+          "value": "1.12",
+          "value_numeric": 1.12,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "TEM of WPUR dispersion"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22-6",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ0",
+          "value": "20.3",
+          "value_numeric": 20.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "~3000",
+          "value_numeric": 3000.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "DMA at -100 C, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-42",
+          "value_numeric": -42.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, soft phase"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "32",
+          "value_numeric": 32.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 37 C in air"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ",
+          "value": "16",
+          "value_numeric": 16.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "ultrasound-assisted self-healing in water at 37 C for 30 min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "1056",
+          "value_numeric": 1056.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "ultrasound-assisted self-healing in water at 37 C for 30 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "80",
+          "value_numeric": 80.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "ultrasound-assisted self-healing in water at 37 C for 30 min"
+        },
+        {
+          "property_name": "particle size (z-average diameter)",
+          "property_symbol": "Dz",
+          "value": "35.8",
+          "value_numeric": 35.8,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22-8",
+      "properties": [
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "~3000",
+          "value_numeric": 3000.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "DMA at -100 C, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-42",
+          "value_numeric": -42.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, soft phase"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22-10",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "E0",
+          "value": "24.93",
+          "value_numeric": 24.93,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σ0",
+          "value": "30.0",
+          "value_numeric": 30.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε0",
+          "value": "1011",
+          "value_numeric": 1011.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 50 mm/min"
+        },
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "E'",
+          "value": "~3000",
+          "value_numeric": 3000.0,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "DMA at -100 C, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-42",
+          "value_numeric": -42.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, soft phase"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "42.2",
+          "value_numeric": 42.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, blend phase"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "140",
+          "value_numeric": 140.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, hard phase"
+        },
+        {
+          "property_name": "particle size (z-average diameter)",
+          "property_symbol": "Dz",
+          "value": "95.8",
+          "value_numeric": 95.8,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.268",
+          "value_numeric": 0.268,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "absolute zeta potential",
+          "property_symbol": "|ζ|",
+          "value": ">30",
+          "value_numeric": 30.0,
+          "value_type": "lower_bound",
+          "unit": "mV",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "P22 series",
+      "properties": [
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "123-140",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "DMA tan delta peak, hard phase across 22DTDA series"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε0",
+          "value": "1439-1011",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "pristine, across P22 series"
+        }
+      ]
+    },
+    {
+      "composition": "P44-4",
+      "properties": [
+        {
+          "property_name": "particle size (z-average diameter)",
+          "property_symbol": "Dz",
+          "value": "96",
+          "value_numeric": 96.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.32",
+          "value_numeric": 0.32,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "WPUR dispersion in water, DLS at 25 C"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "ε",
+          "value": "150",
+          "value_numeric": 150.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed film"
+        },
+        {
+          "property_name": "reprocessing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "~60",
+          "value_numeric": 60.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        },
+        {
+          "property_name": "reprocessing efficiency (strain)",
+          "property_symbol": "Hε",
+          "value": "~60",
+          "value_numeric": 60.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        },
+        {
+          "property_name": "reprocessing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": ">90",
+          "value_numeric": 90.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        },
+        {
+          "property_name": "reprocessing efficiency (strain)",
+          "property_symbol": "Hε",
+          "value": ">90",
+          "value_numeric": 90.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        }
+      ]
+    },
+    {
+      "composition": "P44′-4",
+      "properties": [
+        {
+          "property_name": "reprocessing efficiency (stress)",
+          "property_symbol": "Hσ",
+          "value": "31.5",
+          "value_numeric": 31.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        },
+        {
+          "property_name": "reprocessing efficiency (strain)",
+          "property_symbol": "Hε",
+          "value": "38.6",
+          "value_numeric": 38.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        }
+      ]
+    }
+  ]
+}

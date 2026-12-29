@@ -1,0 +1,536 @@
+{
+  "paper_id": "PMC10323645",
+  "doi": "10.1002/advs.202300958",
+  "title": "Mechanically Robust, Recyclable, and Self-Healing Polyimine Networks",
+  "year": 2023,
+  "journal": "Advanced Science",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "CO-PIM-0",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "TA",
+            "raw_name_in_paper": "TA (terephthalaldehyde)",
+            "smiles": "O=Cc1ccc(C=O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization",
+            "quote_or_note": "Aromatic dialdehyde TA; exact feed amounts in SI Table S1"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "2,4-ODA",
+            "raw_name_in_paper": "4-phenyl ether-1,3-diamine (2,4-ODA)",
+            "smiles": "Nc1ccc(Oc2ccccc2)c(N)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 200.24
+          },
+          "amount": 100.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Mechanical Properties of the CO-PIMs",
+            "quote_or_note": "CO-PIM-0 without flexible 6FAPB (100% 2,4-ODA among diamines)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TREN",
+            "raw_name_in_paper": "TREN",
+            "smiles": "NCCN(CCN)CCN",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Figure 1 caption",
+            "quote_or_note": "TREN as the crosslinking unit; exact amount in SI Table S1"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "NMP",
+            "raw_name_in_paper": "NMP",
+            "smiles": "CN1CCCC1=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 99.13
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 150.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "gel_content_pct",
+              "value": 99.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Structure Characterization",
+                "quote_or_note": "gel content of CO-PIM-0 is 99.8%"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 51.6,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "tensile strength of CO-PIM-0 is measured to be 51.6 MPa"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 1049.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "elastic modulus of 1049.8 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 7.8,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "elongation at break of 7.8%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Tv ~ 223 C, R800 = 44.8%, swelling ratio = 0.93%. Tg (DSC/DMA), Td5% (>242 C), and ve are reported per-sample only in SI Table S2. Hot-press recycled at 150 C 10 min 10 MPa (chart-only values in Fig 7)."
+    },
+    {
+      "sample_id": "CO-PIM-25",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "TA",
+            "raw_name_in_paper": "TA (terephthalaldehyde)",
+            "smiles": "O=Cc1ccc(C=O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "2,4-ODA",
+            "raw_name_in_paper": "4-phenyl ether-1,3-diamine (2,4-ODA)",
+            "smiles": "Nc1ccc(Oc2ccccc2)c(N)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 200.24
+          },
+          "amount": 75.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "25 mol% 6FAPB / 75 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "6FAPB",
+            "raw_name_in_paper": "1,4-bis(4-amino-2-trifluoromethylphenoxy)benzene (6FAPB)",
+            "smiles": "Nc1ccc(Oc2ccc(Oc3ccc(N)cc3C(F)(F)F)cc2)c(C(F)(F)F)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 428.33
+          },
+          "amount": 25.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "25 mol% 6FAPB / 75 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TREN",
+            "raw_name_in_paper": "TREN",
+            "smiles": "NCCN(CCN)CCN",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "NMP",
+            "raw_name_in_paper": "NMP",
+            "smiles": "CN1CCCC1=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 99.13
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 150.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "gel_content_pct",
+              "value": 99.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Structure Characterization",
+                "quote_or_note": "gel content of CO-PIM-25 is 99.0%"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 2.5,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "CO-PIM-25 (2.50 MJ m-3)"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Tv ~ 223 C, R800 = 43.3%, swelling ratio = 0.61%. Other tensile/thermal values in SI Table S2 or charts only."
+    },
+    {
+      "sample_id": "CO-PIM-50",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "TA",
+            "raw_name_in_paper": "TA (terephthalaldehyde)",
+            "smiles": "O=Cc1ccc(C=O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "2,4-ODA",
+            "raw_name_in_paper": "4-phenyl ether-1,3-diamine (2,4-ODA)",
+            "smiles": "Nc1ccc(Oc2ccccc2)c(N)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 200.24
+          },
+          "amount": 50.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "50 mol% 6FAPB / 50 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "6FAPB",
+            "raw_name_in_paper": "1,4-bis(4-amino-2-trifluoromethylphenoxy)benzene (6FAPB)",
+            "smiles": "Nc1ccc(Oc2ccc(Oc3ccc(N)cc3C(F)(F)F)cc2)c(C(F)(F)F)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 428.33
+          },
+          "amount": 50.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "50 mol% 6FAPB / 50 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TREN",
+            "raw_name_in_paper": "TREN",
+            "smiles": "NCCN(CCN)CCN",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "NMP",
+            "raw_name_in_paper": "NMP",
+            "smiles": "CN1CCCC1=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 99.13
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 150.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "gel_content_pct",
+              "value": 99.7,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Structure Characterization",
+                "quote_or_note": "gel content of CO-PIM-50 is 99.7%"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 62.9,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "Results: ~62.9 MPa (Conclusion states 63.7 MPa)"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 8.4,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "elongation at break of CO-PIM-50 reaches ~8.4%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Tv ~ 203 C, R800 = 42.2%, swelling ratio = 0.86%. Hot-press recycled at 150 C 10 min 10 MPa (chart-only values in Fig 7)."
+    },
+    {
+      "sample_id": "CO-PIM-75",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "imine_schiff_base"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "TA",
+            "raw_name_in_paper": "TA (terephthalaldehyde)",
+            "smiles": "O=Cc1ccc(C=O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "2,4-ODA",
+            "raw_name_in_paper": "4-phenyl ether-1,3-diamine (2,4-ODA)",
+            "smiles": "Nc1ccc(Oc2ccccc2)c(N)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 200.24
+          },
+          "amount": 25.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "75 mol% 6FAPB / 25 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "6FAPB",
+            "raw_name_in_paper": "1,4-bis(4-amino-2-trifluoromethylphenoxy)benzene (6FAPB)",
+            "smiles": "Nc1ccc(Oc2ccc(Oc3ccc(N)cc3C(F)(F)F)cc2)c(C(F)(F)F)c1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 428.33
+          },
+          "amount": 75.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Structure Characterization & Mechanical Properties",
+            "quote_or_note": "75 mol% 6FAPB / 25 mol% 2,4-ODA among diamines"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TREN",
+            "raw_name_in_paper": "TREN",
+            "smiles": "NCCN(CCN)CCN",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "NMP",
+            "raw_name_in_paper": "NMP",
+            "smiles": "CN1CCCC1=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 99.13
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 150.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "gel_content_pct",
+              "value": 99.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Structure Characterization",
+                "quote_or_note": "gel content of CO-PIM-75 is 99.8%"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 62.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "As for CO-PIM-75, tensile strength (62.5 MPa)"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 12.9,
+              "unit": "%",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "elongation at break (12.9%)"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 5.94,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 2.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical Properties of the CO-PIMs",
+                "quote_or_note": "CO-PIM-75 (5.94 MJ m-3)"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Tv ~ 168 C, R800 = 41.3%, swelling ratio = 0.63%. Shallow scratch heals at 150 C 1 h (CO-PIM-75-Origin heals deep scratch/slit at 80 C in minutes). Hot-press recycled at 150 C 10 min 10 MPa and chemically recycled in free amine at 30 C 5 h."
+    }
+  ],
+  "annotator_notes": "All 4 CO-PIM copolyimine vitrimer formulations extracted. Experimental Section and Tables S1-S2 are in SI; only explicitly reported main-text measurements were extracted."
+}

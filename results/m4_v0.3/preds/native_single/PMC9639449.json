@@ -1,0 +1,796 @@
+{
+  "paper_id": "PMC9639449",
+  "doi": "10.34133/2022/9795682",
+  "title": "Adhesive and Self-Healing Polyurethanes with Tunable Multifunctionality",
+  "year": 2022,
+  "journal": "Research",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "C-PU-PTMEG (0.65 K)",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 0.65 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 650.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 4.1 & 4.2",
+              "quote_or_note": "PTMEG (Mn:0.65, 1, 2 kDa)... before adding twice the molar amount of MDI"
+            }
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "PTMEG was stirred in vacuum at 80 C for 2 h before adding twice the molar amount of MDI"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "adding twice the molar amount of MDI"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.1 & 4.2",
+            "quote_or_note": "50 mL DMAc solution with DMPA and 0.1% stannous octoate (exact monomer feed in SI Table S1)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DA",
+            "raw_name_in_paper": "dopamine (DA)",
+            "smiles": "NCCc1ccc(O)c(O)c1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 153.18
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "1 eq DA solution (for carboxyl) with 1.5 eq EDC/HOBT and 3.5 eq TEA in DMF"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "0.1% stannous octoate"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": 18.6,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "DSC results showed a decreasing Tg from 18.6 to -23.8 C (Figure 2(b)) with increasing PTMEG MW (0.65 to 2 kDa)"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": 16.5,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "three strong relaxation peaks in loss factors (tan delta) were -28.4, 7.2, and 16.5 C, respectively (Figure S5B)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_PBS_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "in PBS at 37 C",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 14.9,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract & Section 2.3",
+                "quote_or_note": "self-healing efficiency (from 14.9% to 96.7% within 2 hours); C-PU-PTMEG (0.65 K) presented the worst mechanical recovery"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_PBS_12h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 12.0,
+          "cycle_index": 1,
+          "stimulus_detail": "in PBS at 37 C",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 38.4,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.3",
+                "quote_or_note": "C-PU-PTMEG (0.65 K) presented the worst mechanical recovery (Figure 4(d)) with a repair efficiency of only 38.4% through 12 h"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Dopamine grafted onto PU-PTMEG (0.65 K) using 1.5 eq EDC, 1.5 eq HOBT, 3.5 eq TEA in DMF at RT for 24 h. Exact tensile strength/elongation/modulus are in Fig. 2d-e (not explicitly separated in text for 0.65 K). Initial decomposition ~274 C across series."
+    },
+    {
+      "sample_id": "C-PU-PTMEG (1 K)",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 1 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "PTMEG (Mn: 1 kDa) with twice the molar amount of MDI"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DA",
+            "raw_name_in_paper": "dopamine (DA)",
+            "smiles": "NCCc1ccc(O)c(O)c1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 153.18
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 5.7,
+              "unit": "MPa",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "PTMEG segment with a molecular weight of 1 kDa... could be stretched to 1138.7% with a fracture strength of 5.7 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1138.7,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "could be stretched to 1138.7% with a fracture strength of 5.7 MPa"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": 7.2,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "three strong relaxation peaks in loss factors (tan delta) were -28.4, 7.2, and 16.5 C, respectively (Figure S5B)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_PBS_12h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 12.0,
+          "cycle_index": 1,
+          "stimulus_detail": "in PBS at 37 C",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 92.8,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.3",
+                "quote_or_note": "For C-PU-PTMEG (1 K)... After 12 h of repairing time, the healing efficiency reached 92.8%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Dopamine grafted onto PU-PTMEG (1 K) using 1.5 eq EDC, 1.5 eq HOBT, 3.5 eq TEA in DMF at RT for 24 h. Exact DSC Tg is plotted in Fig. 2b."
+    },
+    {
+      "sample_id": "C-PU-PTMEG (2 K)",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 2 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 4.2",
+            "quote_or_note": "PTMEG (Mn: 2 kDa) with twice the molar amount of MDI"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DA",
+            "raw_name_in_paper": "dopamine (DA)",
+            "smiles": "NCCc1ccc(O)c(O)c1",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 153.18
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -23.8,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "DSC results showed a decreasing Tg from 18.6 to -23.8 C (Figure 2(b))"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -28.4,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.1",
+                "quote_or_note": "three strong relaxation peaks in loss factors (tan delta) were -28.4, 7.2, and 16.5 C, respectively (Figure S5B)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_PBS_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "in PBS at 37 C",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 96.7,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.3",
+                "quote_or_note": "C-PU-PTMEG (2 K) had the highest self-repair efficiency, reaching 96.7% of the initial strength within only 2 h"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "wet_adhesion_14d",
+          "stimulus": "water_or_moisture",
+          "duration_h": 336.0,
+          "cycle_index": 1,
+          "stimulus_detail": "14 days immersion in wet environment, 316L SS lap shear (ASTM D1002)",
+          "measurements": [
+            {
+              "kind": "lap_shear_strength_MPa",
+              "value": 0.305,
+              "unit": "MPa",
+              "strain_rate_mm_min": 1.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 2.2",
+                "quote_or_note": "after 14 days of immersion, even the worst-performing C-PU-PTMEG (2 K) owned a shear adhesion strength of 305 KPa"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Dopamine grafted onto PU-PTMEG (2 K) using 1.5 eq EDC, 1.5 eq HOBT, 3.5 eq TEA in DMF at RT for 24 h. Exact tensile strength/elongation/modulus are in Fig. 2d-e."
+    },
+    {
+      "sample_id": "PU-PTMEG (0.65 K)",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 0.65 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 650.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Catechol-free carboxylated PU precursor/control used in XRD, cytocompatibility, inflammation, and hemocompatibility comparisons; no tensile or healing data reported in main text."
+    },
+    {
+      "sample_id": "PU-PTMEG (1 K)",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 1 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Catechol-free carboxylated PU precursor/control; no tensile or healing data reported in main text."
+    },
+    {
+      "sample_id": "PU-PTMEG (2 K)",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG (Mn: 2 kDa)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "MDI",
+            "raw_name_in_paper": "diphenyl-methane-diisocyanate (MDI)",
+            "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 250.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Bis(hydroxymethyl) propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "Sn(Oct)2",
+            "raw_name_in_paper": "stannous octoate",
+            "smiles": "CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 405.12
+          },
+          "amount": 0.1,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "N,N-Dimethylacetamide (DMAc)",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Catechol-free carboxylated PU precursor/control; no tensile or healing data reported in main text."
+    }
+  ],
+  "annotator_notes": "Exact monomer feed table (Table S1), GPC/DPS/catechol content (Tables S2-S4), and most chart values (Fig. 2d-e, Fig. 3e) are in SI or figures; only unambiguous main-text values were extracted without fabrication. Abstract mentions breaking strength range 1.3-5.7 MPa and max adhesion 2.7 MPa without unambiguous per-sample/substrate mapping for the lower bound."
+}

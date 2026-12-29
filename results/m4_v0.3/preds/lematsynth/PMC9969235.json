@@ -1,0 +1,178 @@
+[
+  {
+    "material": "PTE",
+    "synthesis": {
+      "target_compound": "PTE",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 0.049, "unit": "mmol"}
+      ],
+      "steps": [
+        "Mix DT (0.2502 g, 1.05 mmol), TT (0.279 g, 0.7 mmol), PEGDA (1.47 g, 2.1 mmol), and acetone (2.205 g) in a vial.",
+        "Dissolve PBG (0.02 g, 0.049 mmol, 1 wt%) in 400 uL EtOH and add under light-protected conditions.",
+        "Cast between two glass plates separated by a 0.5 mm Teflon spacer and UV-cure (100 W/cm^2 mercury lamp, 30 scans of 4 s each).",
+        "Evaporate acetone under vacuum at 50 °C for 1 day and thermally treat at 140 °C for 1.5 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -44.7, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -30.0, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DMA)"},
+      {"name": "Young's modulus", "value": 1.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 90.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 3.9, "unit": "%", "condition": "before thermal treatment"},
+      {"name": "extractable content", "value": 3.6, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"}
+    ]
+  },
+  {
+    "material": "PTE-BuOBrs1",
+    "synthesis": {
+      "target_compound": "PTE-BuOBrs1",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "butyl-4-bromobenzenesulfonate (BuOBrs)", "amount": 1.0, "unit": "mol_pct"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 0.049, "unit": "mmol"}
+      ],
+      "steps": [
+        "Add BuOBrs (1 mol% relative to acrylate groups) to DT (0.2502 g, 1.05 mmol), TT (0.279 g, 0.7 mmol), PEGDA (1.47 g, 2.1 mmol), and acetone (2.205 g).",
+        "Dissolve PBG (0.02 g, 0.049 mmol, 1 wt%) in 400 uL EtOH and add under light-protected conditions.",
+        "Cast between glass plates (0.5 mm Teflon spacer) and UV-cure (100 W/cm^2 mercury lamp, 30 scans of 4 s each).",
+        "Evaporate acetone under vacuum at 50 °C for 1 day, then thermally treat at 140 °C for 1.5 h to covalently incorporate BuOBrs."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -44.5, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -25.6, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DMA)"},
+      {"name": "Young's modulus", "value": 1.3, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 71.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 7.0, "unit": "%", "condition": "before thermal treatment"},
+      {"name": "extractable content", "value": 3.8, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"}
+    ]
+  },
+  {
+    "material": "PTE-BuOBrs2",
+    "synthesis": {
+      "target_compound": "PTE-BuOBrs2",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "butyl-4-bromobenzenesulfonate (BuOBrs)", "amount": 2.0, "unit": "mol_pct"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 0.049, "unit": "mmol"}
+      ],
+      "steps": [
+        "Add BuOBrs (2 mol% relative to acrylate groups) to DT (0.2502 g, 1.05 mmol), TT (0.279 g, 0.7 mmol), PEGDA (1.47 g, 2.1 mmol), and acetone (2.205 g).",
+        "Dissolve PBG (0.02 g, 0.049 mmol, 1 wt%) in 400 uL EtOH and add under light-protected conditions.",
+        "Cast between glass plates (0.5 mm Teflon spacer) and UV-cure (100 W/cm^2 mercury lamp, 30 scans of 4 s each).",
+        "Evaporate acetone under vacuum at 50 °C for 1 day, then thermally treat at 140 °C for 1.5 h to covalently incorporate BuOBrs."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -44.6, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -24.3, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DMA)"},
+      {"name": "Young's modulus", "value": 1.2, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 71.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 6.7, "unit": "%", "condition": "before thermal treatment"},
+      {"name": "extractable content", "value": 7.7, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"},
+      {"name": "topology freezing temperature (Tv)", "value": 23.0, "unit": "C", "condition": "pristine"},
+      {"name": "activation energy (Ea)", "value": 73.6, "unit": "kJ/mol", "condition": "stress relaxation (S-transalkylation exchange)"},
+      {"name": "ionic conductivity", "value": 1.8e-07, "unit": "S/cm", "condition": "60 °C after thermal treatment"}
+    ]
+  },
+  {
+    "material": "PTE-BuOBrs5",
+    "synthesis": {
+      "target_compound": "PTE-BuOBrs5",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "butyl-4-bromobenzenesulfonate (BuOBrs)", "amount": 5.0, "unit": "mol_pct"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 0.049, "unit": "mmol"}
+      ],
+      "steps": [
+        "Add BuOBrs (5 mol% relative to acrylate groups) to DT (0.2502 g, 1.05 mmol), TT (0.279 g, 0.7 mmol), PEGDA (1.47 g, 2.1 mmol), and acetone (2.205 g).",
+        "Dissolve PBG (0.02 g, 0.049 mmol, 1 wt%) in 400 uL EtOH and add under light-protected conditions.",
+        "Cast between glass plates (0.5 mm Teflon spacer) and UV-cure (100 W/cm^2 mercury lamp, 30 scans of 4 s each).",
+        "Evaporate acetone under vacuum at 50 °C for 1 day, then thermally treat at 140 °C for 1.5 h to covalently incorporate BuOBrs."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -45.0, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -21.0, "unit": "C", "condition": "pristine (after thermal treatment at 140 °C for 1.5 h, DMA)"},
+      {"name": "Young's modulus", "value": 1.1, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 53.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 7.7, "unit": "%", "condition": "before thermal treatment"},
+      {"name": "extractable content", "value": 14.3, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"},
+      {"name": "topology freezing temperature (Tv)", "value": 1.0, "unit": "C", "condition": "pristine"},
+      {"name": "activation energy (Ea)", "value": 60.6, "unit": "kJ/mol", "condition": "stress relaxation (S-transalkylation exchange)"}
+    ]
+  },
+  {
+    "material": "PTE-BuOBrs2-TFSI50",
+    "synthesis": {
+      "target_compound": "PTE-BuOBrs2-TFSI50",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "butyl-4-bromobenzenesulfonate (BuOBrs)", "amount": 2.0, "unit": "mol_pct"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 1.0, "unit": "wt_pct"},
+        {"name": "1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide (EMIM TFSI)", "amount": 50.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Mix PEGDA, DT, and TT (100:50:50 functional group ratio) with BuOBrs (2 mol%), PBG (1 wt%), and 50 wt% EMIM TFSI relative to total mixture weight.",
+        "Form the ionogel in situ via UV-initiated thiol-ene Michael addition between glass plates with a 0.5 mm spacer.",
+        "Thermally treat at 140 °C for 1.5 h to covalently incorporate BuOBrs."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -51.2, "unit": "C", "condition": "pristine (DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -29.5, "unit": "C", "condition": "pristine (DMA)"},
+      {"name": "Young's modulus", "value": 0.9, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 55.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 47.8, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"},
+      {"name": "ionic conductivity", "value": 0.00028, "unit": "S/cm", "condition": "25 °C / 30 °C pristine"},
+      {"name": "ionic conductivity", "value": 0.0014, "unit": "S/cm", "condition": "80 °C pristine"},
+      {"name": "ionic conduction activation energy (Ea, VTF)", "value": 5.6, "unit": "kJ/mol", "condition": "pristine (VTF fit)"},
+      {"name": "activation energy (Ea)", "value": 119.0, "unit": "kJ/mol", "condition": "stress relaxation (S-transalkylation exchange)"},
+      {"name": "topology freezing temperature (Tv)", "value": 79.0, "unit": "C", "condition": "pristine"},
+      {"name": "Young's modulus", "value": 0.8, "unit": "MPa", "condition": "edge-to-edge healed at 140 °C for 4 h"}
+    ]
+  },
+  {
+    "material": "PTE-BuOBrs2-Trif50",
+    "synthesis": {
+      "target_compound": "PTE-BuOBrs2-Trif50",
+      "starting_materials": [
+        {"name": "1,4-butanediol bis(thioglycolate) (DT)", "amount": 1.05, "unit": "mmol"},
+        {"name": "trimethylolpropane tris(3-mercaptopropionate) (TT)", "amount": 0.7, "unit": "mmol"},
+        {"name": "poly(ethylene glycol) diacrylate (PEGDA, Mn = 700 g/mol)", "amount": 2.1, "unit": "mmol"},
+        {"name": "butyl-4-bromobenzenesulfonate (BuOBrs)", "amount": 2.0, "unit": "mol_pct"},
+        {"name": "2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)", "amount": 1.0, "unit": "wt_pct"},
+        {"name": "1-ethyl-3-methylimidazolium trifluoromethanesulfonate (EMIM triflate)", "amount": 50.0, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Mix PEGDA, DT, and TT (100:50:50 functional group ratio) with BuOBrs (2 mol%), PBG (1 wt%), and 50 wt% EMIM triflate relative to total mixture weight.",
+        "Form the ionogel in situ via UV-initiated thiol-ene Michael addition between glass plates with a 0.5 mm spacer.",
+        "Thermally treat at 140 °C for 1.5 h to covalently incorporate BuOBrs."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -55.8, "unit": "C", "condition": "pristine (DSC)"},
+      {"name": "alpha relaxation temperature (Talpha)", "value": -29.5, "unit": "C", "condition": "pristine (DMA)"},
+      {"name": "Young's modulus", "value": 0.9, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 33.0, "unit": "%", "condition": "pristine"},
+      {"name": "extractable content", "value": 49.2, "unit": "%", "condition": "after thermal treatment at 140 °C for 1.5 h"},
+      {"name": "ionic conductivity", "value": 0.00032, "unit": "S/cm", "condition": "25 °C / 30 °C pristine"},
+      {"name": "ionic conductivity", "value": 0.0029, "unit": "S/cm", "condition": "80 °C pristine"},
+      {"name": "ionic conduction activation energy (Ea, VTF)", "value": 8.5, "unit": "kJ/mol", "condition": "pristine (VTF fit)"},
+      {"name": "activation energy (Ea)", "value": 96.0, "unit": "kJ/mol", "condition": "stress relaxation (S-transalkylation exchange)"},
+      {"name": "topology freezing temperature (Tv)", "value": 74.0, "unit": "C", "condition": "pristine"},
+      {"name": "Young's modulus", "value": 0.8, "unit": "MPa", "condition": "edge-to-edge healed at 140 °C for 4 h"}
+    ]
+  }
+]

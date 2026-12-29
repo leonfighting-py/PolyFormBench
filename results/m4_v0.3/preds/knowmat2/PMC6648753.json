@@ -1,0 +1,1228 @@
+{
+  "compositions": [
+    {
+      "composition": "WPU-5",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "39.13",
+          "value_numeric": 39.13,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.096",
+          "value_numeric": 0.096,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-37.20",
+          "value_numeric": -37.2,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "87.80",
+          "value_numeric": 87.8,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "58.85",
+          "value_numeric": 58.85,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "1.44",
+          "value_numeric": 1.44,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.035",
+          "value_numeric": 0.035,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-20.90",
+          "value_numeric": -20.9,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "58.09",
+          "value_numeric": 58.09,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "78.99",
+          "value_numeric": 78.99,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "47.14",
+          "value_numeric": 47.14,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "42.30",
+          "value_numeric": 42.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "30.90",
+          "value_numeric": 30.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "11.96",
+          "value_numeric": 11.96,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "27.96",
+          "value_numeric": 27.96,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "7.69",
+          "value_numeric": 7.69,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "41.63",
+          "value_numeric": 41.63,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "16.80",
+          "value_numeric": 16.8,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "6.07",
+          "value_numeric": 6.07,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "193.80",
+          "value_numeric": 193.8,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-6",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "41.21",
+          "value_numeric": 41.21,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.095",
+          "value_numeric": 0.095,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-40.83",
+          "value_numeric": -40.83,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "64.90",
+          "value_numeric": 64.9,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "54.25",
+          "value_numeric": 54.25,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "1.19",
+          "value_numeric": 1.19,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.063",
+          "value_numeric": 0.063,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-20.87",
+          "value_numeric": -20.87,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "56.44",
+          "value_numeric": 56.44,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "77.31",
+          "value_numeric": 77.31,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "72.84",
+          "value_numeric": 72.84,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "74.61",
+          "value_numeric": 74.61,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "67.31",
+          "value_numeric": 67.31,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "71.18",
+          "value_numeric": 71.18,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "64.79",
+          "value_numeric": 64.79,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "71.21",
+          "value_numeric": 71.21,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "24.17",
+          "value_numeric": 24.17,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "12.99",
+          "value_numeric": 12.99,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "5.29",
+          "value_numeric": 5.29,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "152.80",
+          "value_numeric": 152.8,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-7",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "71.18",
+          "value_numeric": 71.18,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.088",
+          "value_numeric": 0.088,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-39.47",
+          "value_numeric": -39.47,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "60.47",
+          "value_numeric": 60.47,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "53.54",
+          "value_numeric": 53.54,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "1.16",
+          "value_numeric": 1.16,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.098",
+          "value_numeric": 0.098,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-18.77",
+          "value_numeric": -18.77,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "54.98",
+          "value_numeric": 54.98,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "73.75",
+          "value_numeric": 73.75,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "93.41",
+          "value_numeric": 93.41,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "90.60",
+          "value_numeric": 90.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "89.82",
+          "value_numeric": 89.82,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "82.25",
+          "value_numeric": 82.25,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "88.75",
+          "value_numeric": 88.75,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "83.32",
+          "value_numeric": 83.32,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "16.05",
+          "value_numeric": 16.05,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "9.76",
+          "value_numeric": 9.76,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "4.20",
+          "value_numeric": 4.2,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "134.78",
+          "value_numeric": 134.78,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-8",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "73.33",
+          "value_numeric": 73.33,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.083",
+          "value_numeric": 0.083,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-39.00",
+          "value_numeric": -39.0,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "55.67",
+          "value_numeric": 55.67,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "44.27",
+          "value_numeric": 44.27,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "0.80",
+          "value_numeric": 0.8,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.107",
+          "value_numeric": 0.107,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg1",
+          "value": "-33.0",
+          "value_numeric": -33.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC, soft segment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-18.18",
+          "value_numeric": -18.18,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "53.77",
+          "value_numeric": 53.77,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "71.95",
+          "value_numeric": 71.95,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "100.00",
+          "value_numeric": 100.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "100.00",
+          "value_numeric": 100.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "100.00",
+          "value_numeric": 100.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "103.94",
+          "value_numeric": 103.94,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "94.56",
+          "value_numeric": 94.56,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "97.14",
+          "value_numeric": 97.14,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "microcrack healing time",
+          "property_symbol": null,
+          "value": "15",
+          "value_numeric": 15.0,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "optical microscopy at 75 C, 300 um deep microcrack"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "11.22",
+          "value_numeric": 11.22,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "5.55",
+          "value_numeric": 5.55,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "3.32",
+          "value_numeric": 3.32,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "122.67",
+          "value_numeric": 122.67,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-9",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "40.32",
+          "value_numeric": 40.32,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.085",
+          "value_numeric": 0.085,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-42.40",
+          "value_numeric": -42.4,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "59.73",
+          "value_numeric": 59.73,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "56.63",
+          "value_numeric": 56.63,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "1.31",
+          "value_numeric": 1.31,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.085",
+          "value_numeric": 0.085,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-22.02",
+          "value_numeric": -22.02,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "53.46",
+          "value_numeric": 53.46,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "75.48",
+          "value_numeric": 75.48,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "89.61",
+          "value_numeric": 89.61,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "96.98",
+          "value_numeric": 96.98,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "97.92",
+          "value_numeric": 97.92,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "101.04",
+          "value_numeric": 101.04,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "57.61",
+          "value_numeric": 57.61,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "57.93",
+          "value_numeric": 57.93,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "16.17",
+          "value_numeric": 16.17,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "7.22",
+          "value_numeric": 7.22,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "3.85",
+          "value_numeric": 3.85,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "144.54",
+          "value_numeric": 144.54,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-10",
+      "properties": [
+        {
+          "property_name": "mean particle size",
+          "property_symbol": null,
+          "value": "27.15",
+          "value_numeric": 27.15,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "Đ",
+          "value": "0.087",
+          "value_numeric": 0.087,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "Zeta-ζ",
+          "value": "-60.20",
+          "value_numeric": -60.2,
+          "value_type": "exact",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted to 1 wt% in DI water"
+        },
+        {
+          "property_name": "viscosity",
+          "property_symbol": null,
+          "value": "68.40",
+          "value_numeric": 68.4,
+          "value_type": "exact",
+          "unit": "mPa·s",
+          "measurement_condition": "emulsion at 25 C, 150 s^-1"
+        },
+        {
+          "property_name": "degree of hydrogen bonding",
+          "property_symbol": "XH",
+          "value": "56.64",
+          "value_numeric": 56.64,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "hydrogen bonding index",
+          "property_symbol": "HBI",
+          "value": "1.32",
+          "value_numeric": 1.32,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR C=O peak fitting"
+        },
+        {
+          "property_name": "soft-to-hard segment hydrogen bonding ratio",
+          "property_symbol": "SS/HS",
+          "value": "0.093",
+          "value_numeric": 0.093,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "FTIR -NH- peak fitting"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg1",
+          "value": "-22.14",
+          "value_numeric": -22.14,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, soft segment, 1 Hz"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg2",
+          "value": "59.33",
+          "value_numeric": 59.33,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, hard segment, 1 Hz"
+        },
+        {
+          "property_name": "ΔTg (DMA)",
+          "property_symbol": "ΔTg",
+          "value": "81.47",
+          "value_numeric": 81.47,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMTA, Tg2 - Tg1"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "98.95",
+          "value_numeric": 98.95,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "94.45",
+          "value_numeric": 94.45,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "91.76",
+          "value_numeric": 91.76,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "92.56",
+          "value_numeric": 92.56,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "88.27",
+          "value_numeric": 88.27,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "87.44",
+          "value_numeric": 87.44,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "20.94",
+          "value_numeric": 20.94,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 343 K (70 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "13.58",
+          "value_numeric": 13.58,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 348 K (75 C)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "4.41",
+          "value_numeric": 4.41,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "cohesive healing at 353 K (80 C)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "156.47",
+          "value_numeric": 156.47,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "cohesive healing activation energy, optical microscopy kinetic fitting"
+        },
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "18113",
+          "value_numeric": 18113.0,
+          "value_type": "exact",
+          "unit": "g/mol",
+          "measurement_condition": "GPC, THF, 35 C"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-L",
+      "properties": [
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "31372",
+          "value_numeric": 31372.0,
+          "value_type": "exact",
+          "unit": "g/mol",
+          "measurement_condition": "GPC, THF, 35 C"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-C",
+      "properties": [
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "84.36",
+          "value_numeric": 84.36,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "71.14",
+          "value_numeric": 71.14,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 70 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "66.65",
+          "value_numeric": 66.65,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "64.67",
+          "value_numeric": 64.67,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 75 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "69.90",
+          "value_numeric": 69.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": null,
+          "value": "63.66",
+          "value_numeric": 63.66,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 20 min"
+        }
+      ]
+    },
+    {
+      "composition": "WPU-10 + WPU-L",
+      "properties": [
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "20.42",
+          "value_numeric": 20.42,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "disulfide bond exchange reaction, zero-order fit (n=0, R^2=0.9953), GPC 65-80 C"
+        }
+      ]
+    }
+  ]
+}

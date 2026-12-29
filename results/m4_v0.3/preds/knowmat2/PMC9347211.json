@@ -1,0 +1,196 @@
+{
+  "compositions": [
+    {
+      "composition": "HM-PU1",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "39.7",
+          "value_numeric": 39.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 100 mm/min at room temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": null,
+          "value": "111.65",
+          "value_numeric": 111.65,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 100 mm/min at room temperature"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-56.4",
+          "value_numeric": -56.4,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC, 10 C/min"
+        },
+        {
+          "property_name": "free urethane amide C=O content",
+          "property_symbol": null,
+          "value": "7",
+          "value_numeric": 7.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O deconvolution"
+        },
+        {
+          "property_name": "ordered urea amide C=O hydrogen bond content",
+          "property_symbol": null,
+          "value": "19.5",
+          "value_numeric": 19.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O deconvolution"
+        },
+        {
+          "property_name": "notched elongation",
+          "property_symbol": null,
+          "value": "400",
+          "value_numeric": 400.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "film with 1 mm notch"
+        },
+        {
+          "property_name": "shape memory recovery time",
+          "property_symbol": null,
+          "value": "25",
+          "value_numeric": 25.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "angle recovery from 0 deg to 180 deg at 70 C"
+        },
+        {
+          "property_name": "shape memory recovery efficiency",
+          "property_symbol": null,
+          "value": "100",
+          "value_numeric": 100.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "stretched to 300%, fixed at RT, recovered at 70 C"
+        }
+      ]
+    },
+    {
+      "composition": "HM-PU2",
+      "properties": [
+        {
+          "property_name": "free urethane amide C=O content",
+          "property_symbol": null,
+          "value": "8",
+          "value_numeric": 8.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O deconvolution"
+        }
+      ]
+    },
+    {
+      "composition": "HM-PU3",
+      "properties": [
+        {
+          "property_name": "free urethane amide C=O content",
+          "property_symbol": null,
+          "value": "19",
+          "value_numeric": 19.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "FTIR C=O deconvolution"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "ηl",
+          "value": "90",
+          "value_numeric": 90.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 50 C for 10 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "ησ",
+          "value": "80",
+          "value_numeric": 80.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 50 C for 10 h"
+        }
+      ]
+    },
+    {
+      "composition": "HM-PUs",
+      "properties": [
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": null,
+          "value": "96",
+          "value_numeric": 96.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "maximum reported self-healing efficiency"
+        },
+        {
+          "property_name": "fracture energy",
+          "property_symbol": null,
+          "value": "45 to 60.34",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "kJ/m^2",
+          "measurement_condition": "pristine"
+        },
+        {
+          "property_name": "decomposition temperature",
+          "property_symbol": "Td",
+          "value": "273",
+          "value_numeric": 273.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA, 10 C/min"
+        },
+        {
+          "property_name": "visible light transmittance",
+          "property_symbol": null,
+          "value": "99",
+          "value_numeric": 99.0,
+          "value_type": "upper_bound",
+          "unit": "%",
+          "measurement_condition": "UV-vis, 300-800 nm"
+        }
+      ]
+    },
+    {
+      "composition": "PU1:1",
+      "properties": [
+        {
+          "property_name": "cohesive energy per chain",
+          "property_symbol": "Ece",
+          "value": "73.53",
+          "value_numeric": 73.53,
+          "value_type": "exact",
+          "unit": "kcal/mol",
+          "measurement_condition": "MD simulation, COMPASS force field"
+        }
+      ]
+    },
+    {
+      "composition": "PU2:1",
+      "properties": [
+        {
+          "property_name": "cohesive energy per chain",
+          "property_symbol": "Ece",
+          "value": "67.97",
+          "value_numeric": 67.97,
+          "value_type": "exact",
+          "unit": "kcal/mol",
+          "measurement_condition": "MD simulation, COMPASS force field"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "doi": "10.34133/2022/9795682",
+    "title": "Adhesive and Self-Healing Polyurethanes with Tunable Multifunctionality",
+    "year": 2022
+  },
+  "samples": [
+    {
+      "sample_id": "C-PU-PTMEG (0.65 K)",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-650",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "dopamine (DA)",
+          "smiles": "NCCc1ccc(O)c(O)c1",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "18.6",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA)",
+          "value": "16.5",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "initial decomposition temperature",
+          "value": "274",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "shear adhesion strength",
+          "value": "2.7",
+          "unit": "MPa",
+          "condition": "as-synthesized (dry)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "14.9",
+          "unit": "%",
+          "condition": "healed at 37 C in PBS for 2 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "38.4",
+          "unit": "%",
+          "condition": "healed at 37 C in PBS for 12 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "C-PU-PTMEG (1 K)",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "dopamine (DA)",
+          "smiles": "NCCc1ccc(O)c(O)c1",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DMA)",
+          "value": "7.2",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "initial decomposition temperature",
+          "value": "274",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "5.7",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1138.7",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92.8",
+          "unit": "%",
+          "condition": "healed at 37 C in PBS for 12 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "C-PU-PTMEG (2 K)",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "dopamine (DA)",
+          "smiles": "NCCc1ccc(O)c(O)c1",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-23.8",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA)",
+          "value": "-28.4",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "initial decomposition temperature",
+          "value": "274",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "shear adhesion strength",
+          "value": "0.305",
+          "unit": "MPa",
+          "condition": "wet environment on 316L SS after 14 days immersion"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "96.7",
+          "unit": "%",
+          "condition": "healed at 37 C in PBS for 2 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-PTMEG (0.65 K)",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-650",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PU-PTMEG (1 K)",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PU-PTMEG (2 K)",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "4,4'-diphenylmethane diisocyanate (MDI)",
+          "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+          "amount": 2.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": []
+    }
+  ]
+}

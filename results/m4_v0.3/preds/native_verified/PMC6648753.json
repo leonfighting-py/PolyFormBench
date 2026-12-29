@@ -1,0 +1,1971 @@
+{
+  "paper_id": "PMC6648753",
+  "doi": "10.1021/acsomega.8b02923",
+  "title": "Self-Healing Mechanism of Microcracks on Waterborne Polyurethane with Tunable Disulfide Bond Contents",
+  "year": 2019,
+  "journal": "ACS Omega",
+  "license": "ACS AuthorChoice",
+  "has_si": false,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "annotator_notes": "Thermoplastic self-healing waterborne polyurethanes (SHWPUs) with tunable BDO/HEDS molar ratios (WPU-5 to WPU-10), a higher-MW PPG-2000 variant (WPU-L), and a non-dynamic disulfide-free control (WPU-C). Table 1 reports molar feeds labeled '(Mol)' corresponding to molar ratios at prepolymer R = n(NCO)/n(OH) = 1.243 (excluding aqueous post-chain extender EDA = 0.166 mol; overall n(NCO)/n(OH+NH2) including EDA is 1.011) for WPU-5..WPU-10 and WPU-C. Table 5 reports two DMTA Tg values per sample (soft-segment Tg1 and hard-segment Tg2); Tg1 is stored as Tg_DMA_C and Tg2 is recorded in sample notes. Disulfide exchange activation energy from GPC mixing of WPU-10 and WPU-L is 20.42 kJ/mol (zero-order, Table 9); cohesive healing Ea values from optical microscopy are in Table 7. Pristine tensile stress/strain absolute values are only plotted in Figure 10 (not tabulated).",
+  "formulations": [
+    {
+      "sample_id": "WPU-5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 5:5 molar ratio. DMTA hard-segment Tg2 = 58.09 C (Delta Tg = 78.99 C, Table 5). Cohesive healing Ea = 193.80 kJ/mol (Table 7). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "PPG = 0.300 (Mol), Mn = 1000"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "IPDI = 0.900 (Mol)"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "DMPA = 0.224 (Mol)"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.1,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "BDO = 0.100 (Mol)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.1,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "HEDS = 0.100 (Mol)"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "TEA = 0.224 (Mol), neutralizing agent for DMPA"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-5",
+            "quote_or_note": "EDA = 0.166 (Mol), post-chain extender in DI water"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -20.9,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-5",
+                "quote_or_note": "Soft-segment Tg1 = -20.90 C by DMTA (hard-segment Tg2 = 58.09 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 193.8,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-5",
+                "quote_or_note": "Cohesive healing activation energy Ea = 193.80 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 47.14,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 70 C",
+                "quote_or_note": "Tensile strength self-healing efficiency = 47.14%"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 42.3,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 70 C",
+                "quote_or_note": "Elongation at break self-healing efficiency = 42.30%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 30.9,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 75 C",
+                "quote_or_note": "Tensile strength self-healing efficiency = 30.90%"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 11.96,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 75 C",
+                "quote_or_note": "Elongation at break self-healing efficiency = 11.96%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 27.96,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 80 C",
+                "quote_or_note": "Tensile strength self-healing efficiency = 27.96%"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 7.69,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-5, 80 C",
+                "quote_or_note": "Elongation at break self-healing efficiency = 7.69%"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-6",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 4:6 molar ratio. DMTA hard-segment Tg2 = 56.44 C (Delta Tg = 77.31 C, Table 5). Cohesive healing Ea = 152.80 kJ/mol (Table 7). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.08,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.12,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-6"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -20.87,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-6",
+                "quote_or_note": "Soft-segment Tg1 = -20.87 C by DMTA (hard-segment Tg2 = 56.44 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 152.8,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-6",
+                "quote_or_note": "Cohesive healing activation energy Ea = 152.80 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 72.84,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 74.61,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 67.31,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 71.18,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 64.79,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 71.21,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-6, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-7",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 3:7 molar ratio. DMTA hard-segment Tg2 = 54.98 C (Delta Tg = 73.75 C, Table 5). Cohesive healing Ea = 134.78 kJ/mol (Table 7). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.06,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.14,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-7"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -18.77,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-7",
+                "quote_or_note": "Soft-segment Tg1 = -18.77 C by DMTA (hard-segment Tg2 = 54.98 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 134.78,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-7",
+                "quote_or_note": "Cohesive healing activation energy Ea = 134.78 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 93.41,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 90.6,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 89.82,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 82.25,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 88.75,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 83.32,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-7, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-8",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 2:8 molar ratio; optimal self-healing formulation. DMTA hard-segment Tg2 = 53.77 C (Delta Tg = 71.95 C, Table 5). Optical microscopy microcrack healed visually in 15 min at 75 C. Cohesive healing Ea = 122.67 kJ/mol (Table 7). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.04,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.16,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-8"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -33.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and Discussion - Glass-Transition Temperatures for SHWPUs",
+                "quote_or_note": "Tg1 increased to the maximum value of -33.0 C for WPU-8"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -18.18,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-8",
+                "quote_or_note": "Soft-segment Tg1 = -18.18 C by DMTA (hard-segment Tg2 = 53.77 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 122.67,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-8",
+                "quote_or_note": "Cohesive healing activation energy Ea = 122.67 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 100.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 100.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 100.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 103.94,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 94.56,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 97.14,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-8, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-9",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 1:9 molar ratio. DMTA hard-segment Tg2 = 53.46 C (Delta Tg = 75.48 C, Table 5). Cohesive healing Ea = 144.54 kJ/mol (Table 7). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.02,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.18,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-9"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -22.02,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-9",
+                "quote_or_note": "Soft-segment Tg1 = -22.02 C by DMTA (hard-segment Tg2 = 53.46 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 144.54,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-9",
+                "quote_or_note": "Cohesive healing activation energy Ea = 144.54 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 89.61,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 96.98,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 97.92,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 101.04,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 57.61,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 57.93,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-9, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-10",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "BDO:HEDS = 0:10 molar ratio (no BDO). Mn = 18113 g/mol by GPC. DMTA hard-segment Tg2 = 59.33 C (Delta Tg = 81.47 C, Table 5). Cohesive healing Ea = 156.47 kJ/mol (Table 7). Mixed 1:1 with WPU-L for GPC disulfide exchange kinetic study yielding Ea = 20.42 kJ/mol (Table 9). Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.2,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-10"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -22.14,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 5, Column WPU-10",
+                "quote_or_note": "Soft-segment Tg1 = -22.14 C by DMTA (hard-segment Tg2 = 59.33 C)"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 156.47,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 7, Column WPU-10",
+                "quote_or_note": "Cohesive healing activation energy Ea = 156.47 kJ/mol"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 98.95,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 94.45,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 91.76,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 92.56,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 88.27,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 87.44,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-10, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-L",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "Higher-MW SHWPU synthesized using PPG (Mn = 2000 g/mol, Table 1 footnote a). Mn = 31372 g/mol by GPC. Used in 1:1 emulsion blend with WPU-10 to determine disulfide exchange activation energy Ea = 20.42 kJ/mol (zero-order, Table 9).",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "PPG (Mn = 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.6,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L and Footnote a",
+            "quote_or_note": "PPG = 0.600 (Mol); Molecular weight of PPG used for WPU-L was 2000."
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2-hydroxyethyl disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 0.2,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-L"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-C",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 85.0,
+      "notes": "Disulfide-free control sample (Table 1 footnote b: did not contain HEDS). Shows thermoplastic cohesive healing only. Paper reports prepolymer R = n(NCO)/n(OH) = 1.243 excluding post-chain extender EDA (0.166 mol); overall n(NCO)/n(OH+NH2) including EDA is 1.011.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PPG",
+            "raw_name_in_paper": "Poly(propylene glycol) (PPG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 0.3,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 0.9,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2-Bis(hydroxymethyl)propionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "BDO",
+            "raw_name_in_paper": "1,4-butylene glycol (BDO)",
+            "smiles": "OCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 90.12
+          },
+          "amount": 0.2,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 0.224,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "EDA",
+            "raw_name_in_paper": "ethylenediamine (EDA)",
+            "smiles": "NCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 60.1
+          },
+          "amount": 0.166,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU-C"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        },
+        {
+          "branch_id": "heal_70C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 70 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 84.36,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 70 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 71.14,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_75C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 75.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 75 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 66.65,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 75 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 64.67,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 75 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_80C_20min_c1",
+          "stimulus": "thermal",
+          "temperature_C": 80.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "300 um microcrack heated at 80 C for 20 min, rested 24 h at RT",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 69.9,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 80 C"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 63.66,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 6, Row WPU-C, 80 C"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

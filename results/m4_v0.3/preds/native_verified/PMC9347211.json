@@ -1,0 +1,396 @@
+{
+  "paper_id": "PMC9347211",
+  "doi": "10.1039/d2ra03250c",
+  "title": "A stretchable and healable elastomer with shape memory capability based on multiple hydrogen bonds",
+  "year": 2022,
+  "journal": "RSC Advances",
+  "license": "CC-BY-NC-3.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "annotator_notes": "Three multiple-hydrogen-bonded poly(urethane-urea) elastomers (HM-PU1, HM-PU2, HM-PU3) from PTMEG-1000, HMDI, and IPDA. Exact feed amounts for HM-PU1 are reported in the Experimental section; molar ratios for HM-PU2 and HM-PU3 and full mechanical table (Table S3) and self-healing plots (Fig. S5) are in SI and are not fabricated. Abstract mentions a maximum self-healing efficiency of 96%, but the exact condition/sample for 96% is not stated in the main text (only 80% stress / 90% elongation for HM-PU3 at 50 C for 10 h is explicitly stated). TGA decomposition temperature is ~273 C (not specified as Td5%).",
+  "formulations": [
+    {
+      "sample_id": "HM-PU1",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 70.0,
+      "notes": "Highest hard-segment / IPDA content. Linear macromolecule physically crosslinked by multiple urea/urethane hydrogen bonds (dissolves in THF in 8 h). Prepolymer reacted at 70 C for 10 h, IPDA added at 35 C for 48 h, vacuum dried at 80 C for 24 h. Note paper reports HMDI as '1.09 g, 6.7 mmol' (6.7 mmol matches stoichiometric PTMEG 2 mmol + IPDA 4.7 mmol).",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "amount": 2.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "PTMEG (2 g, 2 mmol)"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 6.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "HMDI (1.09 g, 6.7 mmol)"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "IPDA",
+            "raw_name_in_paper": "isophorone diamine (IPDA)",
+            "smiles": "CC1(C)CC(N)CC(C)(CN)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 170.3
+          },
+          "amount": 4.7,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "IPDA (0.8 g, 4.7 mmol)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.02,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "DBTDL (0.02 g)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "DMF (30 mL)"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 39.7,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and mechanical properties of HM-PUs",
+                "quote_or_note": "HM-PU1 shows an extreme tensile strength of 39.7 MPa (stretching speed 100 mm/min)"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 111.65,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract and Conclusions",
+                "quote_or_note": "maximum tensile strength of 39 MPa, toughness of 111.65 MJ m-3"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": -56.4,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Molecular design and general characterization",
+                "quote_or_note": "the glass transition temperature (Tg) of HM-PU1 reaches up to -56.4 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "HM-PU2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 70.0,
+      "notes": "Intermediate hard/soft segment ratio; exact molar ratio in SI Table S1 and mechanical properties in SI Table S3 (not present in main text). Scratch healed qualitatively at 70 C for 30 min; tensile healing curves in Fig. 4d.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "Exact molar ratio of HM-PU2 in SI Table S1"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "IPDA",
+            "raw_name_in_paper": "isophorone diamine (IPDA)",
+            "smiles": "CC1(C)CC(N)CC(C)(CN)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 170.3
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ]
+    },
+    {
+      "sample_id": "HM-PU3",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 70.0,
+      "notes": "Highest soft-segment content and fastest self-healing; exact molar ratio in SI Table S1 and pristine mechanical values in SI Table S3 (not present in main text).",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g mol-1)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs",
+            "quote_or_note": "Exact molar ratio of HM-PU3 in SI Table S1"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "IPDA",
+            "raw_name_in_paper": "isophorone diamine (IPDA)",
+            "smiles": "CC1(C)CC(N)CC(C)(CN)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 170.3
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental section - Synthesis of HM-PUs"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        },
+        {
+          "branch_id": "heal_50C_10h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 50.0,
+          "duration_h": 10.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut sample heated at 50 C for 10 h",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 80.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and mechanical properties of HM-PUs",
+                "quote_or_note": "After 10 h at 50 C, the healing efficiency of HM-PU3 exhibits appreciable value (90% in terms of elongation, 80% in terms of stress)."
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 90.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and mechanical properties of HM-PUs",
+                "quote_or_note": "90% in terms of elongation, 80% in terms of stress"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "material": "PUG–I",
+    "synthesis": {
+      "target_compound": "PUG–I",
+      "starting_materials": [
+        {"name": "PEG (600 g/mol)", "amount": 10.0, "unit": "mmol"},
+        {"name": "DAP", "amount": 10.0, "unit": "mmol"},
+        {"name": "IPDI", "amount": 30.0, "unit": "mmol"},
+        {"name": "DSO", "amount": 5.0, "unit": "mmol"},
+        {"name": "(Oct)2Sn", "amount": 0.25, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Synthesize DSO by reacting MPD (11.2 g, 100 mmol) in DMSO (20 mL) at 90 C for 12 h, precipitating in cold DCM (200 mL), filtering, washing with cold DCM, and vacuum drying.",
+        "Dissolve DAP and dehydrated PEG (600 g/mol) in anhydrous DMF, add IPDI and (Oct)2Sn (0.25 wt% relative to total monomers), and react at 65 C under N2 for ~50 min until theoretical -NCO content is reached.",
+        "Dilute with anhydrous DMF, cool to 40 C, add DSO solution in DMF (0.1 g/mL), stir for 5 min, and degas under reduced pressure.",
+        "Cast into a PTFE mold, seal, and cure at 40 C for ~24 h to obtain PU gel.",
+        "Immerse PU gel in deionized water for 7 days (refreshing water every 24 h) to yield PUG–I hydrogel."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": -2.0, "unit": "C", "condition": "pristine (freeze-dried DPUG–I)"},
+      {"name": "Tm (DSC)", "value": 45.0, "unit": "C", "condition": "pristine (freeze-dried DPUG–I)"},
+      {"name": "compressive strength", "value": 0.633, "unit": "MPa", "condition": "pristine (90% strain)"},
+      {"name": "puncture strength", "value": 0.121, "unit": "MPa", "condition": "pristine (70 mm displacement)"},
+      {"name": "healing efficiency", "value": 94.5, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 6 h"}
+    ]
+  },
+  {
+    "material": "PUG–II",
+    "synthesis": {
+      "target_compound": "PUG–II",
+      "starting_materials": [
+        {"name": "PEG (1000 g/mol)", "amount": 10.0, "unit": "mmol"},
+        {"name": "DAP", "amount": 10.0, "unit": "mmol"},
+        {"name": "IPDI", "amount": 30.0, "unit": "mmol"},
+        {"name": "DSO", "amount": 5.0, "unit": "mmol"},
+        {"name": "(Oct)2Sn", "amount": 0.25, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Synthesize DSO by reacting MPD (11.2 g, 100 mmol) in DMSO (20 mL) at 90 C for 12 h, precipitating in cold DCM (200 mL), filtering, washing with cold DCM, and vacuum drying.",
+        "Dissolve DAP and dehydrated PEG (1000 g/mol) in anhydrous DMF, add IPDI and (Oct)2Sn (0.25 wt% relative to total monomers), and react at 65 C under N2 for ~50 min until theoretical -NCO content is reached.",
+        "Dilute with anhydrous DMF, cool to 40 C, add DSO solution in DMF (0.1 g/mL), stir for 5 min, and degas under reduced pressure.",
+        "Cast into a PTFE mold, seal, and cure at 40 C for ~24 h to obtain PU gel.",
+        "Immerse PU gel in deionized water for 7 days (refreshing water every 24 h) to yield PUG–II hydrogel."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": -3.8, "unit": "C", "condition": "pristine (freeze-dried DPUG–II)"},
+      {"name": "Tm (DSC)", "value": 45.0, "unit": "C", "condition": "pristine (freeze-dried DPUG–II)"},
+      {"name": "tensile strength", "value": 0.448, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 489.0, "unit": "%", "condition": "pristine"},
+      {"name": "stress retention ratio", "value": 92.7, "unit": "%", "condition": "5 consecutive cyclic tensile cycles at 200% strain"},
+      {"name": "residual strain", "value": 15.9, "unit": "%", "condition": "5 consecutive cyclic tensile cycles at 200% strain"},
+      {"name": "compressive strength", "value": 0.371, "unit": "MPa", "condition": "pristine (90% strain)"},
+      {"name": "puncture strength", "value": 0.089, "unit": "MPa", "condition": "pristine (70 mm displacement)"},
+      {"name": "healing efficiency", "value": 72.5, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 2 h"},
+      {"name": "healing efficiency", "value": 90.2, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 6 h (1st healing cycle)"},
+      {"name": "healing efficiency", "value": 92.8, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 12 h"},
+      {"name": "healing efficiency", "value": 82.2, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 6 h (3rd healing cycle)"},
+      {"name": "healing efficiency", "value": 68.9, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 6 h (5th healing cycle)"},
+      {"name": "healing efficiency", "value": 61.2, "unit": "%", "condition": "room temperature (25 C, 50% RH) for 6 h (8th healing cycle)"}
+    ]
+  },
+  {
+    "material": "PUG–III",
+    "synthesis": {
+      "target_compound": "PUG–III",
+      "starting_materials": [
+        {"name": "PEG (1500 g/mol)", "amount": 10.0, "unit": "mmol"},
+        {"name": "DAP", "amount": 10.0, "unit": "mmol"},
+        {"name": "IPDI", "amount": 30.0, "unit": "mmol"},
+        {"name": "DSO", "amount": 5.0, "unit": "mmol"},
+        {"name": "(Oct)2Sn", "amount": 0.25, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Synthesize DSO by reacting MPD (11.2 g, 100 mmol) in DMSO (20 mL) at 90 C for 12 h, precipitating in cold DCM (200 mL), filtering, washing with cold DCM, and vacuum drying.",
+        "Dissolve DAP and dehydrated PEG (1500 g/mol) in anhydrous DMF, add IPDI and (Oct)2Sn (0.25 wt% relative to total monomers), and react at 65 C under N2 for ~50 min until theoretical -NCO content is reached.",
+        "Dilute with anhydrous DMF, cool to 40 C, add DSO solution in DMF (0.1 g/mL), stir for 5 min, and degas under reduced pressure.",
+        "Cast into a PTFE mold, seal, and cure at 40 C for ~24 h to obtain PU gel.",
+        "Immerse PU gel in deionized water for 7 days (refreshing water every 24 h) to yield PUG–III hydrogel."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": -7.5, "unit": "C", "condition": "pristine (freeze-dried DPUG–III)"},
+      {"name": "Tm (DSC)", "value": 45.0, "unit": "C", "condition": "pristine (freeze-dried DPUG–III)"},
+      {"name": "puncture strength", "value": 0.055, "unit": "MPa", "condition": "pristine (70 mm displacement)"}
+    ]
+  },
+  {
+    "material": "PUG–IV",
+    "synthesis": {
+      "target_compound": "PUG–IV",
+      "starting_materials": [
+        {"name": "PEG (2000 g/mol)", "amount": 10.0, "unit": "mmol"},
+        {"name": "DAP", "amount": 10.0, "unit": "mmol"},
+        {"name": "IPDI", "amount": 30.0, "unit": "mmol"},
+        {"name": "DSO", "amount": 5.0, "unit": "mmol"},
+        {"name": "(Oct)2Sn", "amount": 0.25, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Synthesize DSO by reacting MPD (11.2 g, 100 mmol) in DMSO (20 mL) at 90 C for 12 h, precipitating in cold DCM (200 mL), filtering, washing with cold DCM, and vacuum drying.",
+        "Dissolve DAP and dehydrated PEG (2000 g/mol) in anhydrous DMF, add IPDI and (Oct)2Sn (0.25 wt% relative to total monomers), and react at 65 C under N2 for ~50 min until theoretical -NCO content is reached.",
+        "Dilute with anhydrous DMF, cool to 40 C, add DSO solution in DMF (0.1 g/mL), stir for 5 min, and degas under reduced pressure.",
+        "Cast into a PTFE mold, seal, and cure at 40 C for ~24 h to obtain PU gel.",
+        "Immerse PU gel in deionized water for 7 days (refreshing water every 24 h) to yield PUG–IV hydrogel."
+      ]
+    },
+    "performance": [
+      {"name": "Tg (DSC)", "value": -9.2, "unit": "C", "condition": "pristine (freeze-dried DPUG–IV)"},
+      {"name": "Tm (DSC)", "value": 45.0, "unit": "C", "condition": "pristine (freeze-dried DPUG–IV)"},
+      {"name": "compressive strength", "value": 0.086, "unit": "MPa", "condition": "pristine (90% strain)"},
+      {"name": "puncture strength", "value": 0.032, "unit": "MPa", "condition": "pristine (70 mm displacement)"}
+    ]
+  }
+]

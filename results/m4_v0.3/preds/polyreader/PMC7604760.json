@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "doi": "10.3389/fchem.2020.585569",
+    "title": "A Degradable and Self-Healable Vitrimer Based on Non-isocyanate Polyurethane",
+    "year": 2020
+  },
+  "samples": [
+    {
+      "sample_id": "Pre-PUE",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "Bcc",
+          "smiles": "CCC1(COC(=O)OC1)COCC2(CC)COC(=O)OC2",
+          "amount": 1.65,
+          "unit": "mmol"
+        },
+        {
+          "name": "ATBN-402",
+          "smiles": null,
+          "amount": 60.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "PUE-1",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "Bcc",
+          "smiles": "CCC1(COC(=O)OC1)COCC2(CC)COC(=O)OC2",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "ATBN-402",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "0.79",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1696",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "PUE-4",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "Bcc",
+          "smiles": "CCC1(COC(=O)OC1)COCC2(CC)COC(=O)OC2",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "ATBN-402",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "stress relaxation time",
+          "value": "547",
+          "unit": "s",
+          "condition": "90 C, 50% strain"
+        },
+        {
+          "name": "stress relaxation time",
+          "value": "132",
+          "unit": "s",
+          "condition": "120 C, 50% strain"
+        },
+        {
+          "name": "activation energy (Ea)",
+          "value": "55.09",
+          "unit": "kJ/mol",
+          "condition": "stress relaxation (50-120 C)"
+        },
+        {
+          "name": "Young's modulus",
+          "value": "1.04",
+          "unit": "MPa",
+          "condition": "as-synthesized, strain rate 0.004 s^-1"
+        },
+        {
+          "name": "Young's modulus",
+          "value": "4.64",
+          "unit": "MPa",
+          "condition": "as-synthesized, strain rate 0.3 s^-1"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "34.9",
+          "unit": "%",
+          "condition": "healed at 85 C for 12 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "62.8",
+          "unit": "%",
+          "condition": "healed at 100 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "88.4",
+          "unit": "%",
+          "condition": "healed at 100 C for 12 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PUE-5",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "Bcc",
+          "smiles": "CCC1(COC(=O)OC1)COCC2(CC)COC(=O)OC2",
+          "amount": 1.72,
+          "unit": "mmol"
+        },
+        {
+          "name": "ATBN-402",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "2.09",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    }
+  ]
+}

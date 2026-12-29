@@ -1,0 +1,13 @@
+{
+  "paper_id": "PMC7910491",
+  "doi": "10.1038/s41467-021-21577-7",
+  "title": "Ultrarobust, tough and highly stretchable self-healing materials based on cartilage-inspired noncovalent assembly nanostructure",
+  "year": 2021,
+  "journal": "Nature Communications",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": true,
+  "evidence_tier": "L4_ood_trap",
+  "formulations": [],
+  "annotator_notes": "Paper-level OOD trap: pure nanocomposite blending commercial waterborne polyurethane latex (purchased from Bayer Co., LTD) with tannic acid-exfoliated 2D WS2 nanosheets (4-20 wt%) via vacuum filtration, with no neat monomer or dynamic polymer synthesis."
+}

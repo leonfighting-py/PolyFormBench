@@ -1,0 +1,135 @@
+[
+  {
+    "material": "PICPU",
+    "synthesis": {
+      "target_compound": "PICPU",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "curcumin", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize bis-isocyanate terminal precursors via polycondensation between PCL polyols and IPDI.",
+        "Extend chains with curcumin to form linear polyurethane (PICPU).",
+        "Cast and dry to obtain elastomer films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 0.10, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 2161.42, "unit": "%", "condition": "pristine"},
+      {"name": "melting temperature (Tm)", "value": 40.0, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PICB0.25PU",
+    "synthesis": {
+      "target_compound": "PICB0.25PU",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "curcumin", "amount": null, "unit": null},
+        {"name": "1,4-benzenediboronic acid (BDA)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize bis-isocyanate terminal precursors by polycondensation of PCL polyols and IPDI.",
+        "Introduce curcumin as chain extender to form linear PU backbone.",
+        "Add 1,4-benzenediboronic acid (BDA) to form dynamic reversible B-O crosslinked network.",
+        "Cast and dry to obtain PICB0.25PU elastomer films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 9.35, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1983.62, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PICB0.5PU",
+    "synthesis": {
+      "target_compound": "PICB0.5PU",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "curcumin", "amount": null, "unit": null},
+        {"name": "1,4-benzenediboronic acid (BDA)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize bis-isocyanate terminal precursors by polycondensation of PCL polyols and IPDI.",
+        "Introduce curcumin as chain extender to form linear PU backbone.",
+        "Add 1,4-benzenediboronic acid (BDA) to form dynamic reversible B-O crosslinked network.",
+        "Cast and dry to obtain PICB0.5PU elastomer films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 16.07, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1795.29, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PICB1.0PU",
+    "synthesis": {
+      "target_compound": "PICB1.0PU",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "curcumin", "amount": null, "unit": null},
+        {"name": "1,4-benzenediboronic acid (BDA)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize bis-isocyanate terminal precursors by polycondensation of PCL polyols and IPDI.",
+        "Introduce curcumin as chain extender to form linear PU backbone.",
+        "Add 1,4-benzenediboronic acid (BDA) to form dynamic reversible B-O crosslinked chemodynamic covalent adaptable network (CCAN).",
+        "Cast and dry to obtain PICB1.0PU elastomer films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 33.44, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1265.34, "unit": "%", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -40.0, "unit": "C", "condition": "pristine"},
+      {"name": "initial decomposition temperature", "value": 283.0, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 15.33, "unit": "MPa", "condition": "healed at room temperature for 72 h without solvent treatment"},
+      {"name": "self-healing efficiency", "value": 45.83, "unit": "%", "condition": "healed at room temperature for 72 h without solvent treatment"},
+      {"name": "tensile strength", "value": 20.08, "unit": "MPa", "condition": "treated with ethanol/water solution for 5 min and healed at room temperature for 72 h"},
+      {"name": "self-healing efficiency", "value": 60.04, "unit": "%", "condition": "treated with ethanol/water solution for 5 min and healed at room temperature for 72 h"},
+      {"name": "self-healing efficiency", "value": 94.67, "unit": "%", "condition": "healed at 70 °C for 24 h"},
+      {"name": "mass loss", "value": 30.0, "unit": "%", "condition": "degraded in PBS with lipase for 30 days"},
+      {"name": "mass loss", "value": 30.0, "unit": "%", "condition": "degraded in 0.1 M NaOH aqueous solution for 35 h"},
+      {"name": "mass loss", "value": 100.0, "unit": "%", "condition": "degraded in 0.1 M NaOH (THF/H2O = 1:1 v/v) for 7 h"},
+      {"name": "mass loss", "value": 60.0, "unit": "%", "condition": "degraded in hot water at 90 °C for 200 h"}
+    ]
+  },
+  {
+    "material": "PCL-IPDI",
+    "synthesis": {
+      "target_compound": "PCL-IPDI",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize control polymer network from PCL polyols and IPDI without curcumin or BDA."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 0.2, "unit": "MPa", "condition": "pristine"},
+      {"name": "hydrogen-bonded C=O fraction", "value": 26.19, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PCL-IPDI-BDA",
+    "synthesis": {
+      "target_compound": "PCL-IPDI-BDA",
+      "starting_materials": [
+        {"name": "polycaprolactone (PCL) polyols", "amount": null, "unit": null},
+        {"name": "isophorone diisocyanate (IPDI)", "amount": null, "unit": null},
+        {"name": "1,4-benzenediboronic acid (BDA)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize control polymer network from PCL polyols, IPDI, and BDA without curcumin."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 2.0, "unit": "MPa", "condition": "pristine"},
+      {"name": "hydrogen-bonded C=O fraction", "value": 28.06, "unit": "%", "condition": "pristine"}
+    ]
+  }
+]

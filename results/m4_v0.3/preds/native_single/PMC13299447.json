@@ -1,0 +1,13 @@
+{
+  "paper_id": "PMC13299447",
+  "doi": "10.3390/gels12060555",
+  "title": "Robust Polyurethane Hydrogels Based on Dynamic Disulfide Bonds and Pendant Tertiary Amines with Room-Temperature Self-Healing and pH Responsiveness",
+  "year": 2026,
+  "journal": "Gels",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": true,
+  "evidence_tier": "L4_ood_trap",
+  "formulations": [],
+  "annotator_notes": "Paper-level OOD trap: pure hydrogel paper (PUG-I to PUG-IV are PEG/IPDI/DAP/DSO polyurethane hydrogels prepared by solvent exchange into water for 7 days, ~45 wt% solid content; all mechanical, swelling, and room-temperature self-healing tests are performed on water-swollen hydrogels)."
+}

@@ -1,0 +1,887 @@
+{
+  "paper_id": "PMC12894954",
+  "doi": "10.1038/s41467-025-68263-6",
+  "title": "Dynamic decrosslinking enables self-healing, reprocessability, and upcycling in polyurethane networks",
+  "year": 2026,
+  "journal": "Nature Communications",
+  "license": "CC-BY-NC-ND-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "formulations": [
+    {
+      "sample_id": "PHD",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hindered_urea",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 4.0,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Synthesis of PHD networks",
+            "quote_or_note": "Four grams of PTMEG2000"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 1.2,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Synthesis of PHD networks",
+            "quote_or_note": "1.2 g of HMDI"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          },
+          "amount": 0.14,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Synthesis of PHD networks",
+            "quote_or_note": "0.14 g of DEA (diethanolamine, forms hindered urea crosslinks)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDL",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.02,
+          "unit": "g"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "DMF",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 31.4,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Design and synthesis of sustainable PUNs",
+                "quote_or_note": "the PHD exhibited a high tensile strength of 31.4 MPa and an impressive tensile toughness of 273.5 MJ m^-3."
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 273.5,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Design and synthesis of sustainable PUNs",
+                "quote_or_note": "tensile toughness of 273.5 MJ m^-3"
+              }
+            },
+            {
+              "kind": "crosslink_density_mol_cm3",
+              "value": 0.0021,
+              "unit": "mol/cm^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Design and synthesis of sustainable PUNs",
+                "quote_or_note": "crosslinking density ... was determined to be 2.1 kmol m^-3 (= 0.0021 mol/cm^3)."
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 157.8,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic behaviors of sustainable PUNs",
+                "quote_or_note": "The calculated activation energy for the dynamic bond exchange was 157.8 kJ mol^-1."
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": -56.4,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "thermal analysis revealed an increase in the glass transition temperature (Tg) from -56.4 to -50.2 C (Supplementary Figs. 29 and 30)."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_120C_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 120.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Surface scratch healed at 120 C for 2 h; visible scratches nearly disappeared",
+          "measurements": []
+        },
+        {
+          "branch_id": "reprocess_120C_2h_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 120.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Chopped pieces hot-pressed at 120 C, 10 MPa for 2 h; retained comparable mechanical performance (Fig. 3f)",
+          "measurements": []
+        }
+      ],
+      "notes": "PTMEG2000-HMDI-DEA dynamic hindered-urea polyurethane network. TGA T_max = 414.8 C; fracture energy = 103.1 kJ/m^2; puncture energy = 381.6 mJ; flow temperature Tf = 162.7 C."
+    },
+    {
+      "sample_id": "PHP",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 4.0,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "PDO",
+            "raw_name_in_paper": "PDO",
+            "smiles": "OCCCCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 104.15
+          },
+          "amount": 0.208,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Synthesis of linear PHP polymers and PHT networks",
+            "quote_or_note": "0.208 g of PDO (1,5-pentanediol)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDL",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.02,
+          "unit": "g"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "DMF",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [],
+      "notes": "Linear thermoplastic polyurethane control (PTMEG2000-HMDI-PDO) without hindered urea bonds."
+    },
+    {
+      "sample_id": "PHT",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 4.0,
+          "unit": "g"
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          },
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "TEOA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "OCCN(CCO)CCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 149.19
+          },
+          "amount": 0.199,
+          "unit": "g",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Synthesis of linear PHP polymers and PHT networks",
+            "quote_or_note": "0.199 g of TEA (triethanolamine)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDL",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.02,
+          "unit": "g"
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "DMF",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 80.0,
+      "branches": [],
+      "notes": "Permanently covalently crosslinked thermoset control (PTMEG2000-HMDI-triethanolamine); non-recyclable."
+    },
+    {
+      "sample_id": "PHD-HA",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "HA",
+            "raw_name_in_paper": "HA",
+            "smiles": "CCCCCCN",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Methods - Healing, recovery, and decrosslinking of PHD networks",
+            "quote_or_note": "n-hexylamine (HA) used for decrosslinking PHD via solvent (0.1 M in DMF), hot-pressing (20 mg HA / 0.5 g PHD), or screw extrusion."
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [
+        {
+          "branch_id": "solvent_decrosslink",
+          "stimulus": "solvent_assisted",
+          "cycle_index": 1,
+          "stimulus_detail": "0.3 g PHD dissolved in 10 mL of 0.1 M HA in DMF with heating and stirring, followed by solvent evaporation",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 24.7,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "As shown in Fig. 5e, PHD-HA exhibited a tensile strength of 24.7 MPa and a tensile toughness of 209.8 MJ m^-3."
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 209.8,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "tensile toughness of 209.8 MJ m^-3 (Mn = 28.4 kg/mol, PDI = 2.8)."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "hot_press_decrosslink_120C_2h",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 120.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "0.5 g PHD + 20 mg HA in DCM, dried, hot-pressed at 120 C under 10 MPa for 2 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 23.7,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "The hot-pressed recycled PHD-HA showed a tensile strength of 23.7 MPa and a tensile toughness of 201.1 MJ m^-3."
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 201.1,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "tensile toughness of 201.1 MJ m^-3 (Mn = 34.8 kg/mol, PDI = 3.3)."
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": -50.2,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "increase in the glass transition temperature (Tg) from -56.4 to -50.2 C and a decrease in the flow temperature (Tf) from 162.7 to 103.7 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Thermoplastic polyurethane formed by n-hexylamine decrosslinking of PHD; converts HUBs into ordinary urea bonds. Also processed via screw extrusion at 150 C."
+    },
+    {
+      "sample_id": "PHD-HDA",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "HDA",
+            "raw_name_in_paper": "HDA",
+            "smiles": "NCCCCCCN",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 116.21
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [
+        {
+          "branch_id": "hot_press_decrosslink_120C_2h",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 120.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Hot-press decrosslinking of PHD with 1,6-hexanediamine (HDA) at 120 C, 10 MPa for 2 h",
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": -47.1,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Decrosslinking of sustainable PUNs",
+                "quote_or_note": "after the PHD sample was depolymerized into the PHD-HDA sample, the Tg increased from -56.4 to -47.1 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Chain-extended linear polymer from PHD + 1,6-hexanediamine (Mn = 68.3 kg/mol)."
+    },
+    {
+      "sample_id": "PHD-HA/GF",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "HA",
+            "raw_name_in_paper": "HA",
+            "smiles": "CCCCCCN",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "glass fiber (GF) fabric",
+          "amount": 70.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Upcycling of decrosslinked PUNs & Methods",
+            "quote_or_note": "elastomer content was controlled at 30 wt% of the total composite mass (1 g PHD-HA brushed onto 2.3 g GF fabric)."
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 355.1,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Upcycling of decrosslinked PUNs",
+                "quote_or_note": "fracture stress and tensile toughness of the PHD-HA/GF composite reached 355.1 MPa and 63.8 MJ m^-3"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 63.8,
+              "unit": "MJ/m^3",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Upcycling of decrosslinked PUNs",
+                "quote_or_note": "tensile toughness of 63.8 MJ m^-3"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Upcycled glass-fiber composite (30 wt% PHD-HA / 70 wt% GF). Impact strength = 2.6 MJ/m^2."
+    },
+    {
+      "sample_id": "PHD-HA/CNT5%",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "HA",
+            "raw_name_in_paper": "HA",
+            "smiles": "CCCCCCN",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "multi-walled carbon nanotubes (CNTs)",
+          "amount": 5.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results & Methods - Fabrication of PHD-HA/CNTx composites",
+            "quote_or_note": "0.05 g CNTs added to 1 g PHD-HA (denoted 5 wt% in text)."
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [],
+      "notes": "Upcycled CNT composite for EMI shielding."
+    },
+    {
+      "sample_id": "PHD-HA/CNT10%",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "HA",
+            "raw_name_in_paper": "HA",
+            "smiles": "CCCCCCN",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "multi-walled carbon nanotubes (CNTs)",
+          "amount": 10.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results & Methods - Fabrication of PHD-HA/CNTx composites",
+            "quote_or_note": "0.1 g CNTs added to 1 g PHD-HA (denoted 10 wt% in text)."
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [],
+      "notes": "Upcycled CNT composite for EMI shielding."
+    },
+    {
+      "sample_id": "PHD-HA/CNT15%",
+      "material_scope": "nanocomposite_or_filled",
+      "dynamic_bonds": [
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG2000",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HMDI",
+            "raw_name_in_paper": "HMDI",
+            "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 262.35
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DEA",
+            "raw_name_in_paper": "DEA",
+            "smiles": "OCCNCCO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 105.14
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "HA",
+            "raw_name_in_paper": "HA",
+            "smiles": "CCCCCCN",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "filler_or_nanomaterial",
+          "filler_name": "multi-walled carbon nanotubes (CNTs)",
+          "amount": 15.0,
+          "unit": "wt_pct",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results & Methods - Fabrication of PHD-HA/CNTx composites",
+            "quote_or_note": "0.15 g CNTs added to 1 g PHD-HA (denoted 15 wt% in text)."
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "branches": [],
+      "notes": "Upcycled CNT composite; average EMI SE = 28.1 dB (2-18 GHz)."
+    }
+  ],
+  "annotator_notes": "Contains neat dynamic polymer (PHD), non-dynamic controls (PHP, PHT), amine-decrosslinked thermoplastics (PHD-HA, PHD-HDA), and upcycled filled composites (PHD-HA/GF, PHD-HA/CNT5%/10%/15%)."
+}

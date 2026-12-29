@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "doi": "10.1038/s41467-021-21577-7",
+    "title": "Ultrarobust, tough and highly stretchable self-healing materials based on cartilage-inspired noncovalent assembly nanostructure",
+    "year": 2021
+  },
+  "samples": [
+    {
+      "sample_id": "pristine PU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 100.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "16 wt% WS2/PU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 84.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tungsten disulfide nanosheets (WS2)",
+          "smiles": null,
+          "amount": 16.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DMA)",
+          "value": "7.35",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "binding energy",
+          "value": "10.9",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized (molecular dynamics simulation)"
+        }
+      ]
+    },
+    {
+      "sample_id": "4 wt% TA-WS2/PU",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 96.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tannic acid-modified tungsten disulfide nanosheets (TA-WS2)",
+          "smiles": null,
+          "amount": 4.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "8 wt% TA-WS2/PU",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 92.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tannic acid-modified tungsten disulfide nanosheets (TA-WS2)",
+          "smiles": null,
+          "amount": 8.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "healing efficiency (toughness)",
+          "value": "105.1",
+          "unit": "%",
+          "condition": "healed at 25 C and ~50% RH for 12 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "12 wt% TA-WS2/PU",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 88.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tannic acid-modified tungsten disulfide nanosheets (TA-WS2)",
+          "smiles": null,
+          "amount": 12.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "16 wt% TA-WS2/PU",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 84.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tannic acid-modified tungsten disulfide nanosheets (TA-WS2)",
+          "smiles": null,
+          "amount": 16.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DMA)",
+          "value": "15.75",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "binding energy",
+          "value": "1356.9",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized (molecular dynamics simulation)"
+        },
+        {
+          "name": "tensile strength",
+          "value": "52.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1020.8",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "282.7",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (toughness)",
+          "value": "80.6",
+          "unit": "%",
+          "condition": "healed at 25 C and ~50% RH for 12 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "20 wt% TA-WS2/PU",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "waterborne polyurethane (PU)",
+          "smiles": null,
+          "amount": 80.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "tannic acid-modified tungsten disulfide nanosheets (TA-WS2)",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": []
+    }
+  ]
+}

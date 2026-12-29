@@ -1,0 +1,13 @@
+{
+  "paper_id": "PMC11054932",
+  "doi": "10.3390/polym16081025",
+  "title": "Recyclable and Biobased Vitrimers for Carbon Fibre-Reinforced Composites—A Review",
+  "year": 2024,
+  "journal": "Polymers",
+  "license": "CC-BY-4.0",
+  "has_si": false,
+  "paper_level_ood": true,
+  "evidence_tier": "L4_ood_trap",
+  "formulations": [],
+  "annotator_notes": "Review article (JATS type: review-article) surveying recyclable bio-based vitrimers for carbon fibre-reinforced composites. No original polymer formulation synthesis reported; paper_level_ood=true."
+}

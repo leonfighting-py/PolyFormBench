@@ -1,0 +1,113 @@
+[
+  {
+    "material": "EPU–DA",
+    "synthesis": {
+      "target_compound": "EPU–DA",
+      "starting_materials": [
+        {"name": "EP–FA", "amount": 3.0, "unit": "g"},
+        {"name": "PU–M", "amount": 12.68, "unit": "g"}
+      ],
+      "steps": [
+        "Synthesize EP–FA by reacting DGEBA (200 g) and FA (68 g) in anhydrous DMF (400 mL) at 100 C for 6 h under N2, followed by concentration and vacuum drying at 60 C for 12 h.",
+        "Synthesize PU–M by reacting IPDI (26.68 g) with PTMG (120 g, Mn = 2000 g/mol) and DBTDL in DMF at 80 C for 3 h under N2, then adding M–E (16.92 g) in DMF and stirring at 50 C for 8 h, followed by concentration and vacuum drying at 60 C for 12 h.",
+        "Dissolve EP–FA (3 g) and PU–M (12.68 g) at a 1:1 furan-to-maleimide molar ratio in DMF (30 mL).",
+        "Pour into a PTFE mold and cure in an oven at 65 C for 24 h to remove solvent and form the Diels-Alder cross-linked polyurethane elastomer."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 10.88, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 544.0, "unit": "%", "condition": "pristine"},
+      {"name": "Tg (hard segment)", "value": 50.0, "unit": "C", "condition": "pristine"},
+      {"name": "Tm (hard segment)", "value": 160.0, "unit": "C", "condition": "pristine"},
+      {"name": "residual mass at 800 C", "value": 2.62, "unit": "%", "condition": "pristine"},
+      {"name": "tensile strength", "value": 10.36, "unit": "MPa", "condition": "reprocessed (hot-pressed at 180 C, 10 MPa for 5 min, then healed at 65 C for 24 h)"},
+      {"name": "elongation at break", "value": 554.0, "unit": "%", "condition": "reprocessed (hot-pressed at 180 C, 10 MPa for 5 min, then healed at 65 C for 24 h)"},
+      {"name": "tensile strength decrease", "value": 16.18, "unit": "%", "condition": "hydrothermal aging at 60 C and 90% RH for 100 h"}
+    ]
+  },
+  {
+    "material": "EPU–DA–01CNF",
+    "synthesis": {
+      "target_compound": "EPU–DA–01CNF",
+      "starting_materials": [
+        {"name": "EP–FA", "amount": 3.0, "unit": "g"},
+        {"name": "PU–M", "amount": 12.68, "unit": "g"},
+        {"name": "CNF", "amount": 0.1, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Disperse CNF (0.01568 g, 0.1 wt%) in DMF (30 mL) by ultrasonication for 1 h.",
+        "Dissolve EP–FA (3 g, from DGEBA and FA) and PU–M (12.68 g, from IPDI, PTMG2000, M–E, and DBTDL) at a 1:1 furan-to-maleimide molar ratio in the CNF dispersion.",
+        "Pour into a PTFE mold and cure in an oven at 65 C for 24 h to remove solvent and form the Diels-Alder cross-linked composite."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 12.2, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1024.0, "unit": "%", "condition": "pristine"},
+      {"name": "residual mass at 800 C", "value": 1.26, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "EPU–DA–03CNF",
+    "synthesis": {
+      "target_compound": "EPU–DA–03CNF",
+      "starting_materials": [
+        {"name": "EP–FA", "amount": 3.0, "unit": "g"},
+        {"name": "PU–M", "amount": 12.68, "unit": "g"},
+        {"name": "CNF", "amount": 0.3, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Disperse CNF (0.3 wt%) in DMF (30 mL) by ultrasonication for 1 h.",
+        "Dissolve EP–FA (3 g, from DGEBA and FA) and PU–M (12.68 g, from IPDI, PTMG2000, M–E, and DBTDL) at a 1:1 furan-to-maleimide molar ratio in the CNF dispersion.",
+        "Pour into a PTFE mold and cure in an oven at 65 C for 24 h to remove solvent and form the Diels-Alder cross-linked composite."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 16.31, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1258.0, "unit": "%", "condition": "pristine"},
+      {"name": "residual mass at 800 C", "value": 2.65, "unit": "%", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "EPU–DA–05CNF",
+    "synthesis": {
+      "target_compound": "EPU–DA–05CNF",
+      "starting_materials": [
+        {"name": "EP–FA", "amount": 3.0, "unit": "g"},
+        {"name": "PU–M", "amount": 12.68, "unit": "g"},
+        {"name": "CNF", "amount": 0.5, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Disperse CNF (0.5 wt%) in DMF (30 mL) by ultrasonication for 1 h.",
+        "Dissolve EP–FA (3 g, from DGEBA and FA) and PU–M (12.68 g, from IPDI, PTMG2000, M–E, and DBTDL) at a 1:1 furan-to-maleimide molar ratio in the CNF dispersion.",
+        "Pour into a PTFE mold and cure in an oven at 65 C for 24 h to remove solvent and form the Diels-Alder cross-linked composite."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 17.19, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 1215.0, "unit": "%", "condition": "pristine"},
+      {"name": "residual mass at 800 C", "value": 2.71, "unit": "%", "condition": "pristine"},
+      {"name": "tensile strength", "value": 20.14, "unit": "MPa", "condition": "reprocessed (hot-pressed at 180 C, 10 MPa for 5 min, then healed at 65 C for 24 h)"},
+      {"name": "elongation at break", "value": 1230.0, "unit": "%", "condition": "reprocessed (hot-pressed at 180 C, 10 MPa for 5 min, then healed at 65 C for 24 h)"},
+      {"name": "tensile strength decrease", "value": 2.39, "unit": "%", "condition": "hydrothermal aging at 60 C and 90% RH for 100 h"}
+    ]
+  },
+  {
+    "material": "EPU–DA–07CNF",
+    "synthesis": {
+      "target_compound": "EPU–DA–07CNF",
+      "starting_materials": [
+        {"name": "EP–FA", "amount": 3.0, "unit": "g"},
+        {"name": "PU–M", "amount": 12.68, "unit": "g"},
+        {"name": "CNF", "amount": 0.7, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Disperse CNF (0.7 wt%) in DMF (30 mL) by ultrasonication for 1 h.",
+        "Dissolve EP–FA (3 g, from DGEBA and FA) and PU–M (12.68 g, from IPDI, PTMG2000, M–E, and DBTDL) at a 1:1 furan-to-maleimide molar ratio in the CNF dispersion.",
+        "Pour into a PTFE mold and cure in an oven at 65 C for 24 h to remove solvent and form the Diels-Alder cross-linked composite."
+      ]
+    },
+    "performance": [
+      {"name": "residual mass at 800 C", "value": 2.78, "unit": "%", "condition": "pristine"}
+    ]
+  }
+]

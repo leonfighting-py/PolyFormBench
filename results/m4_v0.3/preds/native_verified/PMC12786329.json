@@ -1,0 +1,1049 @@
+{
+  "paper_id": "PMC12786329",
+  "doi": "10.1002/advs.202516901",
+  "title": "Self-Healing and Reprocessable Soft Robots Using 3D Digital Light Printing",
+  "year": 2025,
+  "journal": "Advanced Science",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "Formulation 2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.1,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Mechanical and Thermal Properties of 3D Printing",
+            "quote_or_note": "mPPG/EGMEA/IBOA = 1.1:106:106 (Formulation 2) with PPG spacer 2000 g/mol"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Mechanical and Thermal Properties of 3D Printing",
+            "quote_or_note": "mPPG/EGMEA/IBOA = 1.1:106:106"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Mechanical and Thermal Properties of 3D Printing",
+            "quote_or_note": "mPPG/EGMEA/IBOA = 1.1:106:106"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials",
+            "quote_or_note": "Photoinitiator BAPO; exact amount in SI Table S2"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 3.51,
+              "std_dev": 0.1,
+              "unit": "MPa",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract & Results - Mechanical and Thermal Properties",
+                "quote_or_note": "tensile strength of 3.51 +/- 0.1 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 454.0,
+              "std_dev": 56.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract & Results - Mechanical and Thermal Properties",
+                "quote_or_note": "elongation at break of 454 +/- 56%"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 11.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "DSC Tg = 11.0 C for mPPG 2000"
+              }
+            },
+            {
+              "kind": "Ea_kJ_mol",
+              "value": 51.5,
+              "unit": "kJ/mol",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "calculated Ea = 51.5 kJ mol-1 from shear stress relaxation (80-130 C)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_24h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "stimulus_detail": "half-cut tensile specimen healed at 25 C for 24 h",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 40.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "At room temperature (25 C), recovery is 40% for tensile strength"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 31.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "At room temperature (25 C), recovery is 31% for elongation"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_40C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 40.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "stimulus_detail": "half-cut tensile specimen healed at 40 C for 24 h",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 43.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "At 40 C for 24 h, recovery is 43% for tensile strength"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 34.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "At 40 C for 24 h, recovery is 34% for elongation"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_1h_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 1.0,
+          "cycle_index": 1,
+          "stimulus_detail": "cryo-grinding and compression molding at 150 C for 1 h at 30 kN closing force",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.4,
+              "unit": "MPa",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "reprocessed elastomers show tensile strength of 2.4 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 480.1,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "elongation at break of 480.1%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Optimized 3D-printable VPP elastomer (post-cured 35 C 30 min under 405 nm UV). Full tensile recovery reported qualitatively at 80 C 24 h. Printed soft gripper and crawler showed 94.5% and 87.5% average functional recovery at 25 C 24 h."
+    },
+    {
+      "sample_id": "mPPG2000-EGMEA106-IBOA86",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Mechanical and Thermal Properties & Fig 2B"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2B caption",
+            "quote_or_note": "EGMEA/IBOA = 106:86 (55:45 mol/mol)"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 86.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2B caption",
+            "quote_or_note": "EGMEA/IBOA = 106:86 (55:45 mol/mol)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.75,
+              "unit": "MPa",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "tensile strength and elongation at break were 2.75 MPa and 380% for 55:45"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 380.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "380% for 55:45 EGMEA/IBOA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "mPPG2000-EGMEA106-IBOA106",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2A-C captions",
+            "quote_or_note": "1:106:106 mPPG/EGMEA/IBOA"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.01,
+              "unit": "MPa",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "2.01 MPa and 415% for 50:50 EGMEA/IBOA"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 415.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "415% for 50:50 EGMEA/IBOA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "Formulation 6",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 230)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 230.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2A, 2D, 3B captions",
+            "quote_or_note": "mPPG 230 crosslinker at 1:106:106 (Formulation 6 in Table S2)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": 18.7,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "DSC Tg = 18.7 C for mPPG 230"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Crosslinked with mPPG 230 (Jeffamine D-230 + AAEM)."
+    },
+    {
+      "sample_id": "Formulation 7",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 4000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 4000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2A, 2D, 3B captions",
+            "quote_or_note": "mPPG 4000 crosslinker at 1:106:106 (Formulation 7 in Table S2)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": 3.2,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Mechanical and Thermal Properties",
+                "quote_or_note": "DSC Tg = 3.2 C for mPPG 4000"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_40C_48h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 40.0,
+          "duration_h": 48.0,
+          "cycle_index": 1,
+          "stimulus_detail": "half-cut tensile specimen healed at 40 C for 48 h",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 81.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "sample cured with mPPG 4000 recovered up to 81% tensile strength at 40 C 48 h"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 73.0,
+              "unit": "%",
+              "strain_rate_mm_min": 200.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Dynamic Network and Self-Healing Mechanism",
+                "quote_or_note": "sample cured with mPPG 4000 recovered up to 73% elongation at 40 C 48 h"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Crosslinked with mPPG 4000 (Jeffamine D-4000 + AAEM)."
+    },
+    {
+      "sample_id": "mPPG2000-1.2-EGMEA106-IBOA106",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.2,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2C caption"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Mechanical curve shown only in Fig 2C; exact values not printed in main text."
+    },
+    {
+      "sample_id": "mPPG2000-1.5-EGMEA106-IBOA106",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 1.5,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2C caption"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Mechanical curve shown only in Fig 2C; exact values not printed in main text."
+    },
+    {
+      "sample_id": "mPPG2000-2.0-EGMEA106-IBOA106",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "vinylogous_urethane"
+      ],
+      "components": [
+        {
+          "role": "dynamic_linker",
+          "oligomer": {
+            "canonical_id": "mPPG",
+            "raw_name_in_paper": "vinylogous urethane-modified polypropylene glycol (mPPG 2000)",
+            "repeat_unit_psmiles": "[*]CC(C)O[*]",
+            "end_group": "vinylogous_urethane_methacrylate",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Fig 2C caption"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "AAEM",
+            "raw_name_in_paper": "Acetoacetoxyethyl methacrylate (AAEM)",
+            "smiles": "C=C(C)C(=O)OCCOC(=O)CC(=O)C",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 214.22
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Experimental Section - Materials & Synthesis of Vinylogous Urethane-Modified Cross-linkers",
+            "quote_or_note": "AAEM condensed with diamine-terminated PPG (Jeffamine D) to form vinylogous urethane-modified mPPG crosslinker; exact stoichiometry in SI Table S2"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "EGMEA",
+            "raw_name_in_paper": "ethylene glycol methyl ether acrylate (EGMEA)",
+            "smiles": "C=CC(=O)OCCOC",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 130.14
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "IBOA",
+            "raw_name_in_paper": "isobornyol acrylate (IBOA)",
+            "smiles": "C=CC(=O)OC1CC2CCC1(C)C2(C)C",
+            "functionality": 1.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 208.3
+          },
+          "amount": 106.0,
+          "unit": "mol_ratio"
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "BAPO",
+            "raw_name_in_paper": "Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide (BAPO)",
+            "smiles": "Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 418.47
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "synthesis_temp_C": 25.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": []
+        }
+      ],
+      "notes": "Mechanical curve shown only in Fig 2C; exact values not printed in main text."
+    }
+  ],
+  "annotator_notes": "All VPP 3D-printed vinylogous urethane elastomer formulations described in the main text extracted. Detailed SI Table S2 compositions and chart-only curves were not fabricated."
+}

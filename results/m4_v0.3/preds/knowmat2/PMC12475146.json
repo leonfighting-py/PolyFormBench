@@ -1,0 +1,424 @@
+{
+  "compositions": [
+    {
+      "composition": "WPU-VAN-OH",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "12.8",
+          "value_numeric": 12.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, ASTM D638, 50 mm/min, 25 C (Test 10, DMPA 1.0 g, VAN-OH 1.2 g, IPDI 6 g, PTHF 15 g)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon_b",
+          "value": "~60.9",
+          "value_numeric": 60.9,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine, ASTM D638, 50 mm/min, 25 C"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "9.97",
+          "value_numeric": 9.97,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "healed at 80 C for 30 min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "~78.5",
+          "value_numeric": 78.5,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 30 min"
+        },
+        {
+          "property_name": "total solids content",
+          "property_symbol": "TSC",
+          "value": "33",
+          "value_numeric": 33.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "text, ISO 124:1997, 70 C"
+        },
+        {
+          "property_name": "total solids content",
+          "property_symbol": "TSC",
+          "value": "31",
+          "value_numeric": 31.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "Table 3, ISO 124:1997, 70 C"
+        },
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "81",
+          "value_numeric": 81.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, 1 week, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.18",
+          "value_numeric": 0.18,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, 1 week, room temperature"
+        },
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "91",
+          "value_numeric": 91.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, 3 months, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.22",
+          "value_numeric": 0.22,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, 3 months, room temperature"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "W",
+          "value": "14",
+          "value_numeric": 14.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "water immersion, day 1"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "W",
+          "value": "22.8",
+          "value_numeric": 22.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "water immersion, day 7"
+        },
+        {
+          "property_name": "water contact angle",
+          "property_symbol": "",
+          "value": "88.6",
+          "value_numeric": 88.6,
+          "value_type": "exact",
+          "unit": "deg",
+          "measurement_condition": "goniometer, water"
+        },
+        {
+          "property_name": "surface free energy",
+          "property_symbol": "",
+          "value": "24.05",
+          "value_numeric": 24.05,
+          "value_type": "exact",
+          "unit": "mJ/m^2",
+          "measurement_condition": "Owen-Wendt theory, water and ethylene glycol"
+        },
+        {
+          "property_name": "pull-off adhesion strength",
+          "property_symbol": "",
+          "value": "18.17",
+          "value_numeric": 18.17,
+          "value_type": "exact",
+          "unit": "kgf/cm^2",
+          "measurement_condition": "ASTM D4541, stainless steel substrate"
+        }
+      ]
+    },
+    {
+      "composition": "WPU",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "4.3",
+          "value_numeric": 4.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, ASTM D638, 50 mm/min, 25 C (Test 11, DMPA 1.0 g, VAN-OH 0.0 g, IPDI 6 g, PTHF 15 g)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon_b",
+          "value": "~85.1",
+          "value_numeric": 85.1,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine, ASTM D638, 50 mm/min, 25 C"
+        },
+        {
+          "property_name": "total solids content",
+          "property_symbol": "TSC",
+          "value": "38",
+          "value_numeric": 38.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "text, ISO 124:1997, 70 C"
+        },
+        {
+          "property_name": "total solids content",
+          "property_symbol": "TSC",
+          "value": "25",
+          "value_numeric": 25.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "Table 3, ISO 124:1997, 70 C"
+        },
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "73",
+          "value_numeric": 73.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, 1 week, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.1",
+          "value_numeric": 0.1,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, 1 week, room temperature"
+        },
+        {
+          "property_name": "average particle size",
+          "property_symbol": "",
+          "value": "85",
+          "value_numeric": 85.0,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "DLS, 3 months, room temperature"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "0.14",
+          "value_numeric": 0.14,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "DLS, 3 months, room temperature"
+        },
+        {
+          "property_name": "initial degradation peak temperature",
+          "property_symbol": "Td",
+          "value": "333",
+          "value_numeric": 333.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DTG, N2, 10 C/min"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "W",
+          "value": "~24",
+          "value_numeric": 24.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "water immersion, day 1"
+        },
+        {
+          "property_name": "water absorption",
+          "property_symbol": "W",
+          "value": "32.2",
+          "value_numeric": 32.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "water immersion, day 7"
+        },
+        {
+          "property_name": "water contact angle",
+          "property_symbol": "",
+          "value": "71.2",
+          "value_numeric": 71.2,
+          "value_type": "exact",
+          "unit": "deg",
+          "measurement_condition": "goniometer, water"
+        },
+        {
+          "property_name": "surface free energy",
+          "property_symbol": "",
+          "value": "37.87",
+          "value_numeric": 37.87,
+          "value_type": "exact",
+          "unit": "mJ/m^2",
+          "measurement_condition": "Owen-Wendt theory, water and ethylene glycol"
+        },
+        {
+          "property_name": "pull-off adhesion strength",
+          "property_symbol": "",
+          "value": "8.23",
+          "value_numeric": 8.23,
+          "value_type": "exact",
+          "unit": "kgf/cm^2",
+          "measurement_condition": "ASTM D4541, stainless steel substrate"
+        }
+      ]
+    },
+    {
+      "composition": "Test 1 (DMPA 0.5 g, VAN-OH 0.5 g, IPDI 3 g, PTHF 7 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "5.1",
+          "value_numeric": 5.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 2 (DMPA 0.5 g, VAN-OH 1.2 g, IPDI 6 g, PTHF 15 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "11.8",
+          "value_numeric": 11.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 3 (DMPA 0.5 g, VAN-OH 2.4 g, IPDI 9 g, PTHF 30 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "5.2",
+          "value_numeric": 5.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 4 (DMPA 1.0 g, VAN-OH 0.5 g, IPDI 6 g, PTHF 30 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "9.3",
+          "value_numeric": 9.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 5 (DMPA 1.0 g, VAN-OH 1.2 g, IPDI 9 g, PTHF 7 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "9.9",
+          "value_numeric": 9.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 6 (DMPA 1.0 g, VAN-OH 2.4 g, IPDI 3 g, PTHF 15 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "10.8",
+          "value_numeric": 10.8,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 7 (DMPA 1.5 g, VAN-OH 0.5 g, IPDI 9 g, PTHF 15 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "6.1",
+          "value_numeric": 6.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 8 (DMPA 1.5 g, VAN-OH 1.2 g, IPDI 3 g, PTHF 30 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "11.5",
+          "value_numeric": 11.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "Test 9 (DMPA 1.5 g, VAN-OH 2.4 g, IPDI 6 g, PTHF 7 g)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma_b",
+          "value": "6.3",
+          "value_numeric": 6.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, Taguchi screening, ASTM D638, 50 mm/min, 25 C"
+        }
+      ]
+    },
+    {
+      "composition": "VAN-OH",
+      "properties": [
+        {
+          "property_name": "yield",
+          "property_symbol": "",
+          "value": "92.62",
+          "value_numeric": 92.62,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "synthesis of vanillin diol"
+        },
+        {
+          "property_name": "melting point",
+          "property_symbol": "Tm",
+          "value": "232-233",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "dried powder"
+        }
+      ]
+    }
+  ]
+}

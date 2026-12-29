@@ -1,0 +1,656 @@
+{
+  "paper_id": "PMC11701728",
+  "doi": "10.1039/d4sc06855f",
+  "title": "Chemodynamic covalent adaptable network-induced robust, self-healing, and degradable fluorescent elastomers for multicolor information encryption",
+  "year": 2024,
+  "journal": "Chemical Science",
+  "license": "CC-BY-NC-3.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "annotator_notes": "Exact feed stoichiometry (Table S1), PCL polyol Mn, and full mechanical/thermal data (Tables S2-S3, Figs. S1-S23) reside in SI, which is not included in the main text markdown; feed amounts and PCL Mn are therefore left null rather than fabricated. Main text reports pristine mechanical properties for PICPU, PICB0.25PU, PICB0.5PU, PICB1.0PU, and controls PCL-IPDI and PCL-IPDI-BDA, plus RT, ethanol/water-assisted RT, and 70 C thermal healing for PICB1.0PU. TGA initial decomposition temperature is reported as ~283 C (not specified as Td5%).",
+  "formulations": [
+    {
+      "sample_id": "PICPU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["phenol_carbamate", "hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "notes": "Linear curcumin-extended polyurethane without BDA crosslinker. Exhibits PCL melting peak at 40 C by DSC. Exact feed amounts in SI Table S1.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers",
+            "quote_or_note": "polycondensation between polycaprolactone (PCL) polyols and IPDI; feed amounts in SI Table S1"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "curcumin",
+            "raw_name_in_paper": "curcumin",
+            "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 368.39
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers",
+            "quote_or_note": "curcumin is introduced into the polymer network as a chain extender"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 0.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "tensile strength and fracture elongation of the curcumin-extended PICPU elastomer are 0.10 MPa and 2161.42 +/- 3.76%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 2161.42,
+              "std_dev": 3.76,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "2161.42 +/- 3.76%"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB0.25PU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["boronic_ester", "phenol_carbamate", "hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "notes": "CCAN elastomer crosslinked with BDA (0.25 level; exact feed in SI Table S1). Tg reported in range -40 to -30 C.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "curcumin",
+            "raw_name_in_paper": "curcumin",
+            "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 368.39
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BDA",
+            "raw_name_in_paper": "1,4-benzenediboronic acid (BDA)",
+            "smiles": "OB(O)c1ccc(B(O)O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 165.75
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers",
+            "quote_or_note": "1,4-benzenediboronic acid (BDA) introduced for dynamic reversible B-O crosslinking; exact amounts in SI Table S1"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 9.35,
+              "std_dev": 0.96,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "tensile strengths of PICB0.25PU, PICB0.5PU, and PICB1.0PU are 9.35 +/- 0.96, 16.07 +/- 0.95, and 33.44 +/- 1.49 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1983.62,
+              "std_dev": 95.69,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "fracture elongations are 1983.62 +/- 95.69%, 1795.29 +/- 142.21%, and 1265.34 +/- 43.75%"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB0.5PU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["boronic_ester", "phenol_carbamate", "hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "notes": "CCAN elastomer crosslinked with BDA (0.5 level; exact feed in SI Table S1). Tg reported in range -40 to -30 C.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "curcumin",
+            "raw_name_in_paper": "curcumin",
+            "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 368.39
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BDA",
+            "raw_name_in_paper": "1,4-benzenediboronic acid (BDA)",
+            "smiles": "OB(O)c1ccc(B(O)O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 165.75
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 16.07,
+              "std_dev": 0.95,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "16.07 +/- 0.95 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1795.29,
+              "std_dev": 142.21,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "1795.29 +/- 142.21%"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PICB1.0PU",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": ["boronic_ester", "phenol_carbamate", "hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "notes": "Optimal CCAN fluorescent elastomer (B content 0.35 wt% by ICP-OES vs 0.37 wt% theoretical). TGA initial decomposition temperature ~283 C. Reprocessable in DMF at 70 C for 3 cycles (curves only in Fig. 4f). Exact feed amounts in SI Table S1.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "curcumin",
+            "raw_name_in_paper": "curcumin",
+            "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 368.39
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BDA",
+            "raw_name_in_paper": "1,4-benzenediboronic acid (BDA)",
+            "smiles": "OB(O)c1ccc(B(O)O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 165.75
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 33.44,
+              "std_dev": 1.49,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "33.44 +/- 1.49 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1265.34,
+              "std_dev": 43.75,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "1265.34 +/- 43.75%"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": -40.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "with Tg of PICB1.0PU around -40 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_RT_72h_c1",
+          "stimulus": "room_temperature",
+          "duration_h": 72.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut dumbbell sample healed at room temperature for 72 h without solvent treatment",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 15.33,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and reprocessing properties",
+                "quote_or_note": "When healed for 72 h at room temperature, the tensile strength can recover to 15.33 MPa, with a self-healing efficiency of 45.83%."
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 45.83,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and reprocessing properties",
+                "quote_or_note": "self-healing efficiency of 45.83%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_RT_EtOH_H2O_72h_c1",
+          "stimulus": "solvent_assisted",
+          "duration_h": 72.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Fracture interface treated with ethanol/water mixed solution for 5 min, then healed at room temperature for 72 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 20.08,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and reprocessing properties",
+                "quote_or_note": "treated with a mixed solution of ethanol and water for 5 min and then healed for 72 h at room temperature, the tensile strength can recover to 20.08 MPa, with a self-healing efficiency of 60.04%."
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 60.04,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and reprocessing properties",
+                "quote_or_note": "self-healing efficiency of 60.04%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Heated at 70 C for 24 h (activates phenol-carbamate dissociation)",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 94.67,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Self-healing and reprocessing properties",
+                "quote_or_note": "self-healing efficiency reaching as high as 94.67% after only 24 h of healing at 70 C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PCL-IPDI",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": ["none"],
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "notes": "Control sample without curcumin or BDA (Fig. S7). Percentage of hydrogen-bonded C=O is 26.19%.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 0.2,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "tensile strength of the PCL-IPDI sample was around 0.2 MPa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "PCL-IPDI-BDA",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": ["hydrogen_bond"],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "notes": "Curcumin-free control sample with BDA (Fig. S7); forms partial hydrogen bonds (28.06% H-bonded C=O) and B-N coordination bonds without boronic ester CCAN.",
+      "components": [
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCL",
+            "raw_name_in_paper": "polycaprolactone (PCL) polyols",
+            "repeat_unit_psmiles": "[*]CCCCC(=O)O[*]",
+            "end_group": "OH",
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BDA",
+            "raw_name_in_paper": "1,4-benzenediboronic acid (BDA)",
+            "smiles": "OB(O)c1ccc(B(O)O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 165.75
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results and discussion - Synthesis and characterization of elastomers"
+          }
+        }
+      ],
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results and discussion - Synthesis and characterization of elastomers",
+                "quote_or_note": "increased to around 2 MPa with the addition of BDA"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

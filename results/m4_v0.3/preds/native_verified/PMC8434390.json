@@ -1,0 +1,1065 @@
+{
+  "paper_id": "PMC8434390",
+  "doi": "10.3390/polym13172936",
+  "title": "Preparation and Properties of Self-Healing Waterborne Polyurethane Based on Dynamic Disulfide Bond",
+  "year": 2021,
+  "journal": "Polymers",
+  "license": "CC-BY-4.0",
+  "has_si": false,
+  "paper_level_ood": false,
+  "evidence_tier": "L1_text_table",
+  "formulations": [
+    {
+      "sample_id": "WPU1",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HDI",
+            "raw_name_in_paper": "Hexamethylene diisocyanate (HDI)",
+            "smiles": "O=C=NCCCCCCN=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 168.2,
+            "provenance": {
+              "document": "main",
+              "modality": "main_table",
+              "location": "Section 2.1 & Table 1",
+              "quote_or_note": "Hexamethylene diisocyanate (HDI) listed in Section 2.1 and Table 1 (3.5 mol ratio); note Section 2.2/4 text mentions IPDI inconsistently."
+            }
+          },
+          "amount": 3.5,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU1",
+            "quote_or_note": "WPU1: HDI = 3.5"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Poly-tetrahydrofuran (PTMG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "Poly-tetrahydrofuran (PTMG, Mn = 1000)"
+            }
+          },
+          "amount": 0.55,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU1",
+            "quote_or_note": "WPU1: PTMG = 0.55"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Dimthylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "2,2-Dimthylolpropionic acid (DMPA)"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU1",
+            "quote_or_note": "WPU1: DMPA = 0.85"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "bis (2-alkylethyl) disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 1 & 2.1",
+              "quote_or_note": "bis (2-alkylethyl) disulfide (HEDS) containing -OH groups (2,2'-dithiodiethanol)"
+            }
+          },
+          "amount": 1.1,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU1",
+            "quote_or_note": "WPU1: HEDS = 1.10"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "Triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1 & 2.2",
+              "quote_or_note": "Triethylamine (TEA) added to neutralize -COOH in DMPA"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU1",
+            "quote_or_note": "WPU1: TEA = 0.85"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1 & 2.2",
+              "quote_or_note": "DBTDL was used as a catalyst"
+            }
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "DMAc",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.2",
+              "quote_or_note": "DMAc was used as a solvent"
+            }
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.75,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 pristine",
+                "quote_or_note": "WPU1 | / | 13.75 MPa | 820.01%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 820.01,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 pristine",
+                "quote_or_note": "WPU1 | / | 13.75 MPa | 820.01%"
+              }
+            },
+            {
+              "kind": "Td_5pct_C",
+              "value": 256.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, WPU1",
+                "quote_or_note": "WPU1 Td5% = 256 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 3.85,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 2 h",
+                "quote_or_note": "WPU1 | 2 h (70 C) | 3.85 MPa | 71.67% | 28.00%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 71.67,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 2 h",
+                "quote_or_note": "WPU1 | 2 h (70 C) | 3.85 MPa | 71.67% | 28.00%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 28.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 2 h",
+                "quote_or_note": "WPU1 | 2 h (70 C) | Healing Efficiency = 28.00% (Eq. 2: sigma/sigma0)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_4h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 4.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 3.99,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 4 h",
+                "quote_or_note": "WPU1 | 4 h (70 C) | 3.99 MPa | 151.12% | 29.02%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 151.12,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 4 h",
+                "quote_or_note": "WPU1 | 4 h (70 C) | 3.99 MPa | 151.12% | 29.02%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 29.02,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3 & Section 3.5",
+                "quote_or_note": "The self-healing efficiency of WPU1 is only 29.02% after 4 h at 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_24h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 3.26,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 24 h (25 C)",
+                "quote_or_note": "WPU1 | 24(25 C) | 3.26 MPa | 23.9% | 23.70%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 23.9,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 24 h (25 C)",
+                "quote_or_note": "WPU1 | 24(25 C) | 3.26 MPa | 23.9% | 23.70%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 23.7,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU1 24 h (25 C)",
+                "quote_or_note": "WPU1 | 24(25 C) | Healing Efficiency = 23.70%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "PTMG:HEDS molar ratio = 1:2. Section 2.1 and Table 1 specify HDI, whereas Section 2.2 text and Conclusions inconsistently mention IPDI."
+    },
+    {
+      "sample_id": "WPU2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HDI",
+            "raw_name_in_paper": "Hexamethylene diisocyanate (HDI)",
+            "smiles": "O=C=NCCCCCCN=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 168.2,
+            "provenance": {
+              "document": "main",
+              "modality": "main_table",
+              "location": "Section 2.1 & Table 1",
+              "quote_or_note": "HDI in Section 2.1 and Table 1 (3.5 mol ratio); note text typo mentioning IPDI in Sec 2.2/4."
+            }
+          },
+          "amount": 3.5,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU2",
+            "quote_or_note": "WPU2: HDI = 3.5"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Poly-tetrahydrofuran (PTMG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "Poly-tetrahydrofuran (PTMG, Mn = 1000)"
+            }
+          },
+          "amount": 0.83,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU2",
+            "quote_or_note": "WPU2: PTMG = 0.83"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Dimthylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "2,2-Dimthylolpropionic acid (DMPA)"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU2",
+            "quote_or_note": "WPU2: DMPA = 0.85"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "bis (2-alkylethyl) disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 1 & 2.1",
+              "quote_or_note": "bis (2-alkylethyl) disulfide (HEDS) containing -OH groups"
+            }
+          },
+          "amount": 0.83,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU2",
+            "quote_or_note": "WPU2: HEDS = 0.83"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "Triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1 & 2.2",
+              "quote_or_note": "Triethylamine (TEA) neutralizing agent"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU2",
+            "quote_or_note": "WPU2: TEA = 0.85"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "DMAc",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.85,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 pristine",
+                "quote_or_note": "WPU2 | / | 2.85 MPa | 1427.78%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1427.78,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 pristine",
+                "quote_or_note": "WPU2 | / | 2.85 MPa | 1427.78%"
+              }
+            },
+            {
+              "kind": "Td_5pct_C",
+              "value": 264.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, WPU2",
+                "quote_or_note": "WPU2 Td5% = 264 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.43,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 2 h",
+                "quote_or_note": "WPU2 | 2 h (70 C) | 2.43 MPa | 1213.34% | 85.26%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1213.34,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 2 h",
+                "quote_or_note": "WPU2 | 2 h (70 C) | 2.43 MPa | 1213.34% | 85.26%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 85.26,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 2 h",
+                "quote_or_note": "WPU2 | 2 h (70 C) | Healing Efficiency = 85.26%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_4h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 4.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.74,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 4 h",
+                "quote_or_note": "WPU2 | 4 h (70 C) | 2.74 MPa | 1365.01% | 96.14%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1365.01,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 4 h",
+                "quote_or_note": "WPU2 | 4 h (70 C) | 2.74 MPa | 1365.01% | 96.14%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 96.14,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, Abstract & Section 3.5",
+                "quote_or_note": "healing efficiency of WPU2 reached 96.14% after 4 h at 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_24h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 2.4,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 24 h (25 C)",
+                "quote_or_note": "WPU2 | 24(25 C) | 2.40 MPa | 1235.01% | 84.21%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1235.01,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU2 24 h (25 C)",
+                "quote_or_note": "WPU2 | 24(25 C) | 2.40 MPa | 1235.01% | 84.21%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 84.21,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3 & Section 3.5",
+                "quote_or_note": "WPU2 had a self-healing efficiency of 84.21% after 24 h at 25 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_130C_20min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 130.0,
+          "duration_h": 0.3333,
+          "cycle_index": 1,
+          "stimulus_detail": "Hot pressed at 130 C for 20 min by a flat vulcanizing machine",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 3.39,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract, Section 3.6 & Section 4",
+                "quote_or_note": "cut WPU2 film fragments were hot pressed at 130 C for 20 min... tensile strength of the reprocessed WPU2 film was 3.39 MPa"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "PTMG:HEDS molar ratio = 1:1. Section 2.1 and Table 1 specify HDI, whereas Section 2.2 text and Conclusions inconsistently mention IPDI."
+    },
+    {
+      "sample_id": "WPU3",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "HDI",
+            "raw_name_in_paper": "Hexamethylene diisocyanate (HDI)",
+            "smiles": "O=C=NCCCCCCN=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 168.2,
+            "provenance": {
+              "document": "main",
+              "modality": "main_table",
+              "location": "Section 2.1 & Table 1",
+              "quote_or_note": "HDI in Section 2.1 and Table 1 (3.5 mol ratio)"
+            }
+          },
+          "amount": 3.5,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU3",
+            "quote_or_note": "WPU3: HDI = 3.5"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "Poly-tetrahydrofuran (PTMG, Mn = 1000)",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 1000.0,
+            "functionality": 2.0,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "Poly-tetrahydrofuran (PTMG, Mn = 1000)"
+            }
+          },
+          "amount": 1.1,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU3",
+            "quote_or_note": "WPU3: PTMG = 1.10"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMPA",
+            "raw_name_in_paper": "2,2-Dimthylolpropionic acid (DMPA)",
+            "smiles": "CC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 134.13,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1",
+              "quote_or_note": "2,2-Dimthylolpropionic acid (DMPA)"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU3",
+            "quote_or_note": "WPU3: DMPA = 0.85"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "bis (2-alkylethyl) disulfide (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 1 & 2.1",
+              "quote_or_note": "bis (2-alkylethyl) disulfide (HEDS) containing -OH groups"
+            }
+          },
+          "amount": 0.55,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU3",
+            "quote_or_note": "WPU3: HEDS = 0.55"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "Triethylamine (TEA)",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19,
+            "provenance": {
+              "document": "main",
+              "modality": "main_text",
+              "location": "Section 2.1 & 2.2",
+              "quote_or_note": "Triethylamine (TEA) neutralizing agent"
+            }
+          },
+          "amount": 0.85,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_table",
+            "location": "Table 1, Row WPU3",
+            "quote_or_note": "WPU3: TEA = 0.85"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "Dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCC[Sn](CCCC)(OC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": null,
+          "unit": null
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMAc",
+            "raw_name_in_paper": "DMAc",
+            "smiles": "CC(=O)N(C)C",
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 87.12
+          },
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 80.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.84,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 pristine",
+                "quote_or_note": "WPU3 | / | 1.84 MPa | 2053.08%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 2053.08,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 pristine",
+                "quote_or_note": "WPU3 | / | 1.84 MPa | 2053.08%"
+              }
+            },
+            {
+              "kind": "Td_5pct_C",
+              "value": 270.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, WPU3",
+                "quote_or_note": "WPU3 Td5% = 270 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_2h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 2.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.64,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 2 h",
+                "quote_or_note": "WPU3 | 2 h (70 C) | 1.64 MPa | 1719.64% | 89.13%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1719.64,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 2 h",
+                "quote_or_note": "WPU3 | 2 h (70 C) | 1.64 MPa | 1719.64% | 89.13%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 89.13,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 2 h",
+                "quote_or_note": "WPU3 | 2 h (70 C) | Healing Efficiency = 89.13%"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_70C_4h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 70.0,
+          "duration_h": 4.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.79,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 4 h",
+                "quote_or_note": "WPU3 | 4 h (70 C) | 1.79 MPa | 1880.01% | 97.28%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1880.01,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 4 h",
+                "quote_or_note": "WPU3 | 4 h (70 C) | 1.79 MPa | 1880.01% | 97.28%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 97.28,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3 & Section 3.5",
+                "quote_or_note": "healing efficiency of WPU3 reached 97.28% after 4 h at 70 C"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_25C_24h_c1",
+          "stimulus": "room_temperature",
+          "temperature_C": 25.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 1.58,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 24 h (25 C)",
+                "quote_or_note": "WPU3 | 24(25 C) | 1.58 MPa | 1671.88% | 85.86%"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1671.88,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3, WPU3 24 h (25 C)",
+                "quote_or_note": "WPU3 | 24(25 C) | 1.58 MPa | 1671.88% | 85.86%"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 85.86,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 3 & Section 3.5",
+                "quote_or_note": "WPU3 had a self-healing efficiency of 85.86% after 24 h at 25 C"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "PTMG:HEDS molar ratio = 2:1. Section 2.1 and Table 1 specify HDI, whereas Section 2.2 text and Conclusions inconsistently mention IPDI."
+    }
+  ],
+  "annotator_notes": "All three formulations (WPU1, WPU2, WPU3) are neat dynamic disulfide waterborne polyurethanes. Table 1 and Section 2.1 specify HDI, while Section 2.2 and Section 4 text contain an inconsistency naming IPDI; HDI is extracted per Materials and Table 1. DMA Tg is only stated qualitatively (-70 to -60 C) and not extracted as fabricated point values."
+}

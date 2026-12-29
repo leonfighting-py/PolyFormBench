@@ -1,0 +1,187 @@
+{
+  "PMC12786329": [
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[Formulation 2].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[mPPG2000-EGMEA106-IBOA86].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[mPPG2000-EGMEA106-IBOA106].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[Formulation 6].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[Formulation 7].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[mPPG2000-1.2-EGMEA106-IBOA106].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[mPPG2000-1.5-EGMEA106-IBOA106].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    },
+    {
+      "rule_id": "V04_DYNAMIC_BOND_SMARTS_MISMATCH",
+      "path": "formulations[mPPG2000-2.0-EGMEA106-IBOA106].dynamic_bonds",
+      "message": "Formulation claims dynamic bond 'vinylogous_urethane', but none of the 3 parsed monomer SMILES match expected SMARTS."
+    }
+  ],
+  "PMC6648753": [
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-5].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-6].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-7].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-8].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-9].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-10].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    },
+    {
+      "rule_id": "V06_STOICHIOMETRY_R_MISMATCH",
+      "path": "formulations[WPU-C].reported_r_nco_oh",
+      "message": "Calculated r(NCO/OH)=1.011 conflicts with reported r=1.243 (diff=18.6% > 15%)."
+    }
+  ],
+  "PMC7240400": [
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P22-2].components",
+      "message": "Component wt_pct sum is 7.00% (expected 100% +/- 2.5%)."
+    },
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P22-6].components",
+      "message": "Component wt_pct sum is 11.00% (expected 100% +/- 2.5%)."
+    },
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P22-8].components",
+      "message": "Component wt_pct sum is 13.00% (expected 100% +/- 2.5%)."
+    },
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P22-10].components",
+      "message": "Component wt_pct sum is 15.00% (expected 100% +/- 2.5%)."
+    },
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P44-4].components",
+      "message": "Component wt_pct sum is 9.00% (expected 100% +/- 2.5%)."
+    },
+    {
+      "rule_id": "V05_FRACTION_CONSERVATION",
+      "path": "formulations[P44\u2032-4].components",
+      "message": "Component wt_pct sum is 9.00% (expected 100% +/- 2.5%)."
+    }
+  ],
+  "PMC9639449": [
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[C-PU-PTMEG (0.65 K)].components[4].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    },
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[C-PU-PTMEG (1 K)].components[4].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    },
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[C-PU-PTMEG (2 K)].components[4].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    },
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[PU-PTMEG (0.65 K)].components[3].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    },
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[PU-PTMEG (1 K)].components[3].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    },
+    {
+      "rule_id": "V02_SMILES_RADICAL",
+      "path": "formulations[PU-PTMEG (2 K)].components[3].monomer.smiles",
+      "message": "Unpaired radical atoms ['Sn'] detected in SMILES for 'stannous octoate': CCCCC(CC)C(=O)O[Sn]OC(=O)C(CC)CCCC"
+    }
+  ],
+  "PMC9969235": [
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE].components[3].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs1].components[4].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs2].components[4].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs5].components[4].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs2-TFSI50].components[4].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs2-TFSI50].components[5].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide (EMIM TFSI)': CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs2-Trif50].components[4].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '2-(9-oxoxanthen-2-yl)propionic acid 1,5,7-triazabicyclo[4.4.0]dec-5-ene salt (PBG)': C1CNC2=[NH+]CCCN2C1.CC(C(=O)[O-])c1ccc2oc3ccccc3c(=O)c2c1 (common OCR/manual corruption)."
+    },
+    {
+      "rule_id": "V02_SMILES_DISCONNECTED_FRAGMENT",
+      "path": "formulations[PTE-BuOBrs2-Trif50].components[5].monomer.smiles",
+      "message": "Disconnected SMILES fragment detected for '1-ethyl-3-methylimidazolium trifluoromethanesulfonate (EMIM Triflate)': CCn1cc[n+](C)c1.O=S(=O)([O-])C(F)(F)F (common OCR/manual corruption)."
+    }
+  ]
+}

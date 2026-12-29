@@ -1,0 +1,1189 @@
+{
+  "paper_id": "PMC12245132",
+  "doi": "10.1002/advs.202503152",
+  "title": "Hydrolyzable Bio-Based Bisphenols Enabled by the Tishchenko Reaction for Polyurethane Vitrimers with Closed-Loop Recyclability",
+  "year": 2025,
+  "journal": "Advanced Science",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "VPU-10",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization of Bio-Based Renewable Polyurethane Films",
+            "quote_or_note": "Standard ethyl ester LDI structure; exact feed ratio in SI"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VBP",
+            "raw_name_in_paper": "vanillin-based bisphenol (VBP)",
+            "smiles": "COc1cc(COC(=O)c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 304.3
+          },
+          "amount": 45.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=10 mol% OH from glycerol -> 90 mol% OH from difunctional VBP (45.0 mol VBP per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 3.33,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=10 mol% OH from trifunctional glycerol (3.33 mol glycerol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.1,
+              "std_dev": 1.5,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 1"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 431.0,
+              "std_dev": 15.2,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 1"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 203.0,
+              "std_dev": 24.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 1",
+                "quote_or_note": "Tensile modulus [MPa]"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 29.1,
+              "std_dev": 2.1,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 1"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 28.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 1",
+                "quote_or_note": "Measured by DSC"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Storage modulus = 3.0 GPa (Table 1). VPU series Td5% ~ 220-230 C."
+    },
+    {
+      "sample_id": "VPU-20",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VBP",
+            "raw_name_in_paper": "vanillin-based bisphenol (VBP)",
+            "smiles": "COc1cc(COC(=O)c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 304.3
+          },
+          "amount": 40.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol -> 80 mol% OH from VBP (40.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 6.67,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol (6.67 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 19.6,
+              "std_dev": 1.2,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 2"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 302.0,
+              "std_dev": 12.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 2",
+                "quote_or_note": "Table 1: 302 +/- 12.8% (Table 2 lists 301 +/- 12.8%)"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 228.0,
+              "std_dev": 18.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 2"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 29.0,
+              "std_dev": 1.8,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 2"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 34.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 2"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 1,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 1, Re1-VPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 18.7,
+              "std_dev": 2.2,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 2"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 292.0,
+              "std_dev": 13.2,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 2"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 233.0,
+              "std_dev": 21.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 2"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 95.4,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal Processing Recyclable Properties",
+                "quote_or_note": "tensile strength retained 95.4% after one cycle"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 96.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal Processing Recyclable Properties",
+                "quote_or_note": "elongation at break retained 96.8% after one cycle"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c2",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 2,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 2, Re2-VPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 18.3,
+              "std_dev": 1.9,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 3"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 286.0,
+              "std_dev": 11.4,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 3"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 237.0,
+              "std_dev": 24.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 3"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 93.3,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal Processing Recyclable Properties",
+                "quote_or_note": "after two cycles, tensile strength remained at 93.3%"
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 95.3,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal Processing Recyclable Properties",
+                "quote_or_note": "after two cycles, elongation remained at 95.3%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Storage modulus = 3.3 GPa (Table 1). Reconfigurable shape memory average recovery ratio 96.5% (original) and 95.8% (reconfigured)."
+    },
+    {
+      "sample_id": "VPU-30",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VBP",
+            "raw_name_in_paper": "vanillin-based bisphenol (VBP)",
+            "smiles": "COc1cc(COC(=O)c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 304.3
+          },
+          "amount": 35.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=30 mol% OH from glycerol -> 70 mol% OH from VBP (35.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 10.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=30 mol% OH from glycerol (10.0 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 24.7,
+              "std_dev": 1.8,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 3"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 249.0,
+              "std_dev": 13.3,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 3"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 293.0,
+              "std_dev": 28.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 3"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 30.5,
+              "std_dev": 2.3,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 3"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 40.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 3"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Storage modulus = 3.5 GPa (Table 1)."
+    },
+    {
+      "sample_id": "VPU-50",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:VBP",
+            "raw_name_in_paper": "vanillin-based bisphenol (VBP)",
+            "smiles": "COc1cc(COC(=O)c2ccc(O)c(OC)c2)ccc1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 304.3
+          },
+          "amount": 25.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=50 mol% OH from glycerol -> 50 mol% OH from VBP (25.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 16.67,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=50 mol% OH from glycerol (16.67 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 28.6,
+              "std_dev": 2.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 4"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 69.2,
+              "std_dev": 3.9,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 4"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 644.0,
+              "std_dev": 48.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 4"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 16.1,
+              "std_dev": 1.2,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 4"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 50.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 4",
+                "quote_or_note": "Table 1 lists 50 C (prose text mentions 54 C)"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Storage modulus = 3.7 GPa (Table 1)."
+    },
+    {
+      "sample_id": "HPU-20",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:p-HBP",
+            "raw_name_in_paper": "p-hydroxybenzaldehyde-based bisphenol (p-HBP)",
+            "smiles": "O=C(OCc1ccc(O)cc1)c1ccc(O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 244.25
+          },
+          "amount": 40.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol -> 80 mol% OH from p-HBP (40.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 6.67,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol (6.67 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 16.7,
+              "std_dev": 1.6,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 5"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 385.0,
+              "std_dev": 16.4,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 5",
+                "quote_or_note": "Table 1: 385 +/- 16.4% (Table 2 lists 384 +/- 16.4%)"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 108.0,
+              "std_dev": 15.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 5"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 29.2,
+              "std_dev": 2.4,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 5"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 34.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 5"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 1,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 1, Re1-HPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 16.2,
+              "std_dev": 2.4,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 5"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 371.0,
+              "std_dev": 14.7,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 5"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 114.0,
+              "std_dev": 17.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 5"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c2",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 2,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 2, Re2-HPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 15.4,
+              "std_dev": 2.1,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 6"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 356.0,
+              "std_dev": 15.3,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 6"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 117.0,
+              "std_dev": 13.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 6"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Storage modulus = 2.0 GPa (Table 1). Lowest phenol-carbamate dissociation temperature (~70 C in linear model L-HPU)."
+    },
+    {
+      "sample_id": "SPU-20",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "custom:SBP",
+            "raw_name_in_paper": "syringaldehyde-based bisphenol (SBP)",
+            "smiles": "COc1cc(COC(=O)c2cc(OC)c(O)c(OC)c2)cc(OC)c1O",
+            "functionality": 2.0,
+            "is_custom_synthesized": true,
+            "molecular_weight_g_mol": 364.35
+          },
+          "amount": 40.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol -> 80 mol% OH from SBP (40.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 6.67,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol (6.67 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 33.2,
+              "std_dev": 2.3,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 6"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 10.0,
+              "std_dev": 1.6,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 6"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 774.0,
+              "std_dev": 83.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 6"
+              }
+            },
+            {
+              "kind": "toughness_MJ_m3",
+              "value": 1.6,
+              "std_dev": 0.2,
+              "unit": "MJ/m^3",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 6"
+              }
+            },
+            {
+              "kind": "Tg_DSC_C",
+              "value": 35.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 1, Row 6"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 1,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 1, Re1-SPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 31.3,
+              "std_dev": 2.8,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 8"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 9.5,
+              "std_dev": 2.1,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 8"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 782.0,
+              "std_dev": 72.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 8"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_8min_c2",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.1333,
+          "cycle_index": 2,
+          "stimulus_detail": "hot pressing at 150 C under 3 MPa for 8 min (cycle 2, Re2-SPU-20)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 29.5,
+              "std_dev": 1.6,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 9"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 9.1,
+              "std_dev": 1.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 9"
+              }
+            },
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 779.0,
+              "std_dev": 79.0,
+              "unit": "MPa",
+              "provenance": {
+                "document": "main",
+                "modality": "main_table",
+                "location": "Table 2, Row 9"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Endothermic melting peak at ~143 C (partial crystallization). Too brittle for DMA. Highest bio-based dissociation temperature (~120 C in L-SPU)."
+    },
+    {
+      "sample_id": "APU-20",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "phenol_carbamate",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "LDI",
+            "raw_name_in_paper": "lysine-derived diisocyanate (LDI)",
+            "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 226.23
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "BPA",
+            "raw_name_in_paper": "bisphenol A (BPA)",
+            "smiles": "CC(C)(c1ccc(O)cc1)c1ccc(O)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 228.29
+          },
+          "amount": 40.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol -> 80 mol% OH from BPA (40.0 mol per 100 mol OH)"
+          }
+        },
+        {
+          "role": "crosslinker",
+          "monomer": {
+            "canonical_id": "glycerol",
+            "raw_name_in_paper": "glycerol",
+            "smiles": "OCC(O)CO",
+            "functionality": 3.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 92.09
+          },
+          "amount": 6.67,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Results - Preparation and Characterization",
+            "quote_or_note": "p=20 mol% OH from glycerol (6.67 mol per 100 mol OH)"
+          }
+        }
+      ],
+      "is_waterborne": false,
+      "is_crosslinked": true,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DSC_C",
+              "value": 60.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Results - Thermal and Mechanical Properties",
+                "quote_or_note": "The Tg of APU-20 was measured to be 60 C"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Petroleum-based BPA comparison vitrimer (phenol-carbamate dissociation ~120-130 C in L-APU). Too brittle for tensile or DMA testing."
+    }
+  ],
+  "annotator_notes": "All 7 crosslinked PU vitrimer films (VPU-10/20/30/50, HPU-20, SPU-20, APU-20) extracted from Tables 1-2 and main text. Exact gel fractions (SI Table S2) and exact NCO:OH index (SI Experimental) not fabricated."
+}

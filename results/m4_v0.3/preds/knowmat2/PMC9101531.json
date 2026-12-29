@@ -1,0 +1,327 @@
+{
+  "compositions": [
+    {
+      "composition": "BDM-1.4",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "0.61 ± 0.01",
+          "value_numeric": 0.61,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "BDM-1.7",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "20.55 ± 1.3",
+          "value_numeric": 20.55,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "1667 ± 56",
+          "value_numeric": 1667.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "83.5 ± 2.0",
+          "value_numeric": 83.5,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "puncture energy",
+          "property_symbol": "",
+          "value": "196.0",
+          "value_numeric": 196.0,
+          "value_type": "exact",
+          "unit": "mJ",
+          "measurement_condition": "puncture test at 50 mm/min"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "30.4",
+          "value_numeric": 30.4,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC at 10 C/min under N2, hard segment"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "S.E.",
+          "value": "100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "S.E.",
+          "value": "100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (toughness)",
+          "property_symbol": "S.E.",
+          "value": "100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τf",
+          "value": "34",
+          "value_numeric": 34.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "rheology frequency sweep at 90 C, reciprocal of G'=G''"
+        },
+        {
+          "property_name": "melting temperature",
+          "property_symbol": "Tm",
+          "value": "139.6",
+          "value_numeric": 139.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "rheology temperature sweep from 25 to 150 C"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "1.37",
+          "value_numeric": 1.37,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 80 C for 8 h, equilibrated 24 h at RT"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "4.59",
+          "value_numeric": 4.59,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 150 C for 0.5 h, equilibrated 24 h at RT"
+        }
+      ]
+    },
+    {
+      "composition": "BDM-2.3",
+      "properties": [
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "5.70",
+          "value_numeric": 5.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 80 C for 8 h, equilibrated 24 h at RT"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "12.91",
+          "value_numeric": 12.91,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 150 C for 0.5 h, equilibrated 24 h at RT"
+        }
+      ]
+    },
+    {
+      "composition": "BDH-1.1",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "0.19 ± 0.03",
+          "value_numeric": 0.19,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "BDH-1.7",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "37.07 ± 1.7",
+          "value_numeric": 37.07,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "1128 ± 53",
+          "value_numeric": 1128.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "118.8 ± 5.1",
+          "value_numeric": 118.8,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "puncture energy",
+          "property_symbol": "",
+          "value": "627.0",
+          "value_numeric": 627.0,
+          "value_type": "exact",
+          "unit": "mJ",
+          "measurement_condition": "puncture test at 50 mm/min"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "29.8",
+          "value_numeric": 29.8,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC at 10 C/min under N2, hard segment"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "S.E.",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "S.E.",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (toughness)",
+          "property_symbol": "S.E.",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 60 C for 24 h"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τf",
+          "value": "18",
+          "value_numeric": 18.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "rheology frequency sweep at 90 C, reciprocal of G'=G''"
+        },
+        {
+          "property_name": "melting temperature",
+          "property_symbol": "Tm",
+          "value": "126.2",
+          "value_numeric": 126.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "rheology temperature sweep from 25 to 150 C"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "2.29",
+          "value_numeric": 2.29,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 80 C for 8 h, equilibrated 24 h at RT"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "4.82",
+          "value_numeric": 4.82,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 150 C for 0.5 h, equilibrated 24 h at RT"
+        }
+      ]
+    },
+    {
+      "composition": "BDH-2.0",
+      "properties": [
+        {
+          "property_name": "maximal puncture force",
+          "property_symbol": "",
+          "value": "39.2",
+          "value_numeric": 39.2,
+          "value_type": "exact",
+          "unit": "N",
+          "measurement_condition": "puncture test at 50 mm/min"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "4.55",
+          "value_numeric": 4.55,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 80 C for 8 h, equilibrated 24 h at RT"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "τ",
+          "value": "11.32",
+          "value_numeric": 11.32,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "steel plate lap, heated at 150 C for 0.5 h, equilibrated 24 h at RT"
+        }
+      ]
+    },
+    {
+      "composition": "EG-1.7",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "0.13 ± 0.02",
+          "value_numeric": 0.13,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 100 mm/min, room temperature"
+        }
+      ]
+    }
+  ]
+}

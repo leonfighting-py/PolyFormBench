@@ -1,0 +1,68 @@
+[
+  {
+    "material": "HM-PU1",
+    "synthesis": {
+      "target_compound": "HM-PU1",
+      "starting_materials": [
+        {"name": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g/mol)", "amount": 2.0, "unit": "mmol"},
+        {"name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)", "amount": 6.7, "unit": "mmol"},
+        {"name": "isophorone diamine (IPDA)", "amount": 4.7, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.02, "unit": "g"}
+      ],
+      "steps": [
+        "Heat PTMEG (2 g, 2 mmol) at 60 °C with stirring at 600 rpm for 1 h in a three-necked flask to remove residual moisture.",
+        "Dissolve DBTDL (0.02 g) and HMDI (1.09 g, 6.7 mmol) in DMF (30 mL), add to the flask, heat to 70 °C under N2 atmosphere, and react for 10 h.",
+        "Cool to 35 °C, add IPDA (0.8 g, 4.7 mmol) dropwise over 3 min, and stir for 48 h.",
+        "Adjust solution concentration to 20 wt%, place under vacuum, and heat at 80 °C for 24 h to obtain the HM-PU1 elastomer film."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 39.7, "unit": "MPa", "condition": "pristine"},
+      {"name": "toughness", "value": 111.65, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -56.4, "unit": "C", "condition": "pristine"},
+      {"name": "decomposition temperature", "value": 273.0, "unit": "C", "condition": "pristine"},
+      {"name": "visible light transmittance", "value": 99.0, "unit": "%", "condition": "pristine"},
+      {"name": "shape memory recovery efficiency", "value": 100.0, "unit": "%", "condition": "deformed at 70 °C, fixed at room temperature, recovered at 70 °C"}
+    ]
+  },
+  {
+    "material": "HM-PU2",
+    "synthesis": {
+      "target_compound": "HM-PU2",
+      "starting_materials": [
+        {"name": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g/mol)", "amount": null, "unit": null},
+        {"name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)", "amount": null, "unit": null},
+        {"name": "isophorone diamine (IPDA)", "amount": null, "unit": null},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize via the same two-step polycondensation method as HM-PU1 in DMF with a lower hard-to-soft segment molar ratio (exact molar ratio reported in Supporting Information Table S1)."
+      ]
+    },
+    "performance": [
+      {"name": "visible light transmittance", "value": 99.0, "unit": "%", "condition": "pristine"},
+      {"name": "decomposition temperature", "value": 273.0, "unit": "C", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "HM-PU3",
+    "synthesis": {
+      "target_compound": "HM-PU3",
+      "starting_materials": [
+        {"name": "poly(tetramethylene ether)glycol (PTMEG, Mn = 1000 g/mol)", "amount": null, "unit": null},
+        {"name": "4,4'-methylenebis(cyclohexyl isocyanate) (HMDI)", "amount": null, "unit": null},
+        {"name": "isophorone diamine (IPDA)", "amount": null, "unit": null},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize via the same two-step polycondensation method as HM-PU1 in DMF with the lowest hard-to-soft segment molar ratio (exact molar ratio reported in Supporting Information Table S1)."
+      ]
+    },
+    "performance": [
+      {"name": "visible light transmittance", "value": 99.0, "unit": "%", "condition": "pristine"},
+      {"name": "decomposition temperature", "value": 273.0, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 80.0, "unit": "%", "condition": "healed at 50 °C for 10 h"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 90.0, "unit": "%", "condition": "healed at 50 °C for 10 h"}
+    ]
+  }
+]

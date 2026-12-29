@@ -1,0 +1,619 @@
+{
+  "metadata": {
+    "doi": "10.3390/polym12040989",
+    "title": "Achievement of Both Mechanical Properties and Intrinsic Self-Healing under Body Temperature in Polyurethane Elastomers: A Synthesis Strategy from Waterborne Polymers",
+    "year": 2020
+  },
+  "samples": [
+    {
+      "sample_id": "P-0",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Young's modulus",
+          "value": "0.57",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "0.16",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1205",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "P22-2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "22DTDA",
+          "smiles": "Nc1ccccc1SSc1ccccc1N",
+          "amount": 2.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "elongation at break",
+          "value": "1439",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "P22-4",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": 13.5,
+          "unit": "mmol"
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": 4.9,
+          "unit": "mmol"
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "22DTDA",
+          "smiles": "Nc1ccccc1SSc1ccccc1N",
+          "amount": 2.38,
+          "unit": "mmol"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": 5.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": 0.62,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Young's modulus",
+          "value": "6.5",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "18.4",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1260",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, blend phase)",
+          "value": "11",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "6.3",
+          "unit": "MPa",
+          "condition": "healed at 37 C for 1 h in air"
+        },
+        {
+          "name": "elongation at break",
+          "value": "684",
+          "unit": "%",
+          "condition": "healed at 37 C for 1 h in air"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "10.24",
+          "unit": "MPa",
+          "condition": "healed at 50 C for 1 h in air"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1024",
+          "unit": "%",
+          "condition": "healed at 50 C for 1 h in air"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "13.8",
+          "unit": "MPa",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1150",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (Young's modulus)",
+          "value": "81.0",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "75.2",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "91.4",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "15.4",
+          "unit": "MPa",
+          "condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1215",
+          "unit": "%",
+          "condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (Young's modulus)",
+          "value": "90.5",
+          "unit": "%",
+          "condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "83.8",
+          "unit": "%",
+          "condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "96.9",
+          "unit": "%",
+          "condition": "healed at 50 C for 24 h in air"
+        },
+        {
+          "name": "reprocessing recovery efficiency (stress)",
+          "value": "100",
+          "unit": "%",
+          "condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "P22-6",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "22DTDA",
+          "smiles": "Nc1ccccc1SSc1ccccc1N",
+          "amount": 6.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "ultimate tensile strength",
+          "value": "20.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "32",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "16",
+          "unit": "MPa",
+          "condition": "ultrasound-assisted healing in water at 37 C for 30 min, dried 4 h in air"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1056",
+          "unit": "%",
+          "condition": "ultrasound-assisted healing in water at 37 C for 30 min, dried 4 h in air"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "80",
+          "unit": "%",
+          "condition": "ultrasound-assisted healing in water at 37 C for 30 min, dried 4 h in air"
+        }
+      ]
+    },
+    {
+      "sample_id": "P22-8",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "22DTDA",
+          "smiles": "Nc1ccccc1SSc1ccccc1N",
+          "amount": 8.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "P22-10",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "22DTDA",
+          "smiles": "Nc1ccccc1SSc1ccccc1N",
+          "amount": 10.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "Young's modulus",
+          "value": "24.93",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "ultimate tensile strength",
+          "value": "30.0",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1011",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, soft phase)",
+          "value": "-42",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, blend phase)",
+          "value": "42.2",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DMA, hard phase)",
+          "value": "140",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "P44-4",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "44DTDA",
+          "smiles": "Nc1ccc(SSc2ccc(N)cc2)cc1",
+          "amount": 4.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "elongation at break",
+          "value": "150",
+          "unit": "%",
+          "condition": "healed at 37 C for 24 h in air"
+        },
+        {
+          "name": "reprocessing recovery efficiency (stress)",
+          "value": "60",
+          "unit": "%",
+          "condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        },
+        {
+          "name": "reprocessing recovery efficiency (strain)",
+          "value": "60",
+          "unit": "%",
+          "condition": "hot-pressed at 100 C, 0.3 MPa for 10 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "P44′-4",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "IPDI",
+          "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "PTMEG-2000",
+          "smiles": null,
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "DMBA",
+          "smiles": "CCC(CO)(CO)C(=O)O",
+          "amount": 5.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "44ODA",
+          "smiles": "Nc1ccc(Oc2ccc(N)cc2)cc1",
+          "amount": 4.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "TEA",
+          "smiles": "CCN(CC)CC",
+          "amount": null,
+          "unit": null
+        },
+        {
+          "name": "TETA",
+          "smiles": "NCCNCCNCCN",
+          "amount": null,
+          "unit": null
+        }
+      ],
+      "properties": [
+        {
+          "name": "reprocessing recovery efficiency (stress)",
+          "value": "31.5",
+          "unit": "%",
+          "condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        },
+        {
+          "name": "reprocessing recovery efficiency (strain)",
+          "value": "38.6",
+          "unit": "%",
+          "condition": "hot-pressed at 150 C, 0.3 MPa for 10 min"
+        }
+      ]
+    }
+  ]
+}

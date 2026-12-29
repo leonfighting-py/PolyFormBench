@@ -1,0 +1,386 @@
+[
+  {
+    "material": "WPU1",
+    "synthesis": {
+      "target_compound": "WPU1",
+      "starting_materials": [
+        {
+          "name": "HDI",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG",
+          "amount": 0.55,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DMPA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "HEDS",
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "TEA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "steps": [
+        "Dehumidify PTMG (Mn = 1000) and DMPA under vacuum at 100 °C for 2 h.",
+        "Add PTMG and DMPA with DMAc solvent and DBTDL catalyst to a 500 mL four-necked flask, slowly add diisocyanate, and stir at 80 °C until -NCO content reaches the theoretical value.",
+        "Cool to 60 °C, add HEDS under nitrogen protection, and react until -NCO content reaches the theoretical value again.",
+        "Neutralize -COOH groups with TEA, cool to 6-10 °C, and disperse in deionized water under high-speed stirring for 1 h to obtain a ~30 wt% emulsion.",
+        "Cast emulsion into a PTFE mold (10 cm x 10 cm x 1.5 cm), dry at room temperature for 48 h, and vacuum dry at 60 °C for 24 h to obtain the WPU1 film."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 13.75,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 820.01,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td5%",
+        "value": 256.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td10%",
+        "value": 273.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td50%",
+        "value": 361.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "tensile strength",
+        "value": 3.85,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 71.67,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 28.0,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 3.99,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 151.12,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 29.02,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 3.26,
+        "unit": "MPa",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 23.9,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 23.7,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      }
+    ]
+  },
+  {
+    "material": "WPU2",
+    "synthesis": {
+      "target_compound": "WPU2",
+      "starting_materials": [
+        {
+          "name": "HDI",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG",
+          "amount": 0.83,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DMPA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "HEDS",
+          "amount": 0.83,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "TEA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "steps": [
+        "Dehumidify PTMG (Mn = 1000) and DMPA under vacuum at 100 °C for 2 h.",
+        "Add PTMG and DMPA with DMAc solvent and DBTDL catalyst to a 500 mL four-necked flask, slowly add diisocyanate, and stir at 80 °C until -NCO content reaches the theoretical value.",
+        "Cool to 60 °C, add HEDS under nitrogen protection, and react until -NCO content reaches the theoretical value again.",
+        "Neutralize -COOH groups with TEA, cool to 6-10 °C, and disperse in deionized water under high-speed stirring for 1 h to obtain a ~30 wt% emulsion.",
+        "Cast emulsion into a PTFE mold (10 cm x 10 cm x 1.5 cm), dry at room temperature for 48 h, and vacuum dry at 60 °C for 24 h to obtain the WPU2 film."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 2.85,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1427.78,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td5%",
+        "value": 264.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td10%",
+        "value": 278.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td50%",
+        "value": 377.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "tensile strength",
+        "value": 2.43,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1213.34,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 85.26,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 2.74,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1365.01,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 96.14,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 2.4,
+        "unit": "MPa",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1235.01,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 84.21,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 3.39,
+        "unit": "MPa",
+        "condition": "reprocessed by hot pressing at 130 °C for 20 min"
+      }
+    ]
+  },
+  {
+    "material": "WPU3",
+    "synthesis": {
+      "target_compound": "WPU3",
+      "starting_materials": [
+        {
+          "name": "HDI",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG",
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "DMPA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "HEDS",
+          "amount": 0.55,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "TEA",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "steps": [
+        "Dehumidify PTMG (Mn = 1000) and DMPA under vacuum at 100 °C for 2 h.",
+        "Add PTMG and DMPA with DMAc solvent and DBTDL catalyst to a 500 mL four-necked flask, slowly add diisocyanate, and stir at 80 °C until -NCO content reaches the theoretical value.",
+        "Cool to 60 °C, add HEDS under nitrogen protection, and react until -NCO content reaches the theoretical value again.",
+        "Neutralize -COOH groups with TEA, cool to 6-10 °C, and disperse in deionized water under high-speed stirring for 1 h to obtain a ~30 wt% emulsion.",
+        "Cast emulsion into a PTFE mold (10 cm x 10 cm x 1.5 cm), dry at room temperature for 48 h, and vacuum dry at 60 °C for 24 h to obtain the WPU3 film."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 1.84,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 2053.08,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td5%",
+        "value": 270.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td10%",
+        "value": 290.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "Td50%",
+        "value": 382.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "tensile strength",
+        "value": 1.64,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1719.64,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 89.13,
+        "unit": "%",
+        "condition": "healed at 70 °C for 2 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 1.79,
+        "unit": "MPa",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1880.01,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 97.28,
+        "unit": "%",
+        "condition": "healed at 70 °C for 4 h"
+      },
+      {
+        "name": "tensile strength",
+        "value": 1.58,
+        "unit": "MPa",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "elongation at break",
+        "value": 1671.88,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 85.86,
+        "unit": "%",
+        "condition": "healed at 25 °C for 24 h"
+      }
+    ]
+  }
+]

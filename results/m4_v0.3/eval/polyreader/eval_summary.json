@@ -1,0 +1,1024 @@
+{
+  "pipeline_label": "PolyReader (ExtractionResult)",
+  "adapter": "polyreader",
+  "n_gold_papers": 25,
+  "n_missing_prediction_files": 0,
+  "missing_prediction_ids": [],
+  "overall": {
+    "formulation_f1": 0.8851,
+    "component_f1": 0.6693,
+    "lineage_f1": 0.7301,
+    "measurement_f1": 0.6867,
+    "ood_scope_accuracy": 0.8658,
+    "scientific_validity_rate": 0.9463,
+    "composite_score": 0.7597
+  },
+  "by_tier": {
+    "L1_text_table": {
+      "formulation_f1": 0.9673,
+      "component_f1": 0.5793,
+      "lineage_f1": 0.6617,
+      "measurement_f1": 0.5573,
+      "ood_scope_accuracy": 0.8929,
+      "scientific_validity_rate": 0.881,
+      "composite_score": 0.6938
+    },
+    "L2_cross_si": {
+      "formulation_f1": 0.9463,
+      "component_f1": 0.7985,
+      "lineage_f1": 0.853,
+      "measurement_f1": 0.8281,
+      "ood_scope_accuracy": 0.982,
+      "scientific_validity_rate": 0.9833,
+      "composite_score": 0.8667
+    },
+    "L3_multimodal_scheme_chart": {
+      "formulation_f1": 1.0,
+      "component_f1": 0.5476,
+      "lineage_f1": 0.6928,
+      "measurement_f1": 0.6643,
+      "ood_scope_accuracy": 0.8055,
+      "scientific_validity_rate": 0.9166,
+      "composite_score": 0.729
+    },
+    "L4_ood_trap": {
+      "formulation_f1": 0.5,
+      "component_f1": 0.5,
+      "lineage_f1": 0.5,
+      "measurement_f1": 0.5,
+      "ood_scope_accuracy": 0.5,
+      "scientific_validity_rate": 0.9643,
+      "composite_score": 0.5696
+    }
+  },
+  "verifier_error_taxonomy": {
+    "V02_SMILES_DISCONNECTED_FRAGMENT": 3,
+    "V07_REPROCESSED_EXCEEDS_PRISTINE": 1,
+    "V10_SCOPE_FILLER_CONFLICT": 1,
+    "V04_DYNAMIC_BOND_SMARTS_MISMATCH": 1,
+    "V02_SMILES_RADICAL": 1
+  },
+  "per_paper": [
+    {
+      "paper_id": "PMC8434390",
+      "formulation_f1": 1.0,
+      "component_f1": 0.7,
+      "lineage_f1": 0.4706,
+      "measurement_f1": 0.2703,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.6367,
+      "n_pred_formulations": 3,
+      "n_gt_formulations": 3,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "WPU1",
+          "WPU1",
+          0.895
+        ],
+        [
+          "WPU2",
+          "WPU2",
+          0.895
+        ],
+        [
+          "WPU3",
+          "WPU3",
+          0.895
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9042070",
+      "formulation_f1": 0.8889,
+      "component_f1": 0.6343,
+      "lineage_f1": 0.6667,
+      "measurement_f1": 0.5,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.7002,
+      "n_pred_formulations": 5,
+      "n_gt_formulations": 4,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "FTPB-DA1.5",
+          "FTPB-DA1.5",
+          0.912
+        ],
+        [
+          "FTPB-DA2",
+          "FTPB-DA2",
+          0.834
+        ],
+        [
+          "FTPB-DA2.5",
+          "FTPB-DA2.5",
+          0.912
+        ],
+        [
+          "FTPB-DA3",
+          "FTPB-DA3",
+          0.912
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC11851271",
+      "formulation_f1": 0.8,
+      "component_f1": 0.7045,
+      "lineage_f1": 0.75,
+      "measurement_f1": 0.7333,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.7795,
+      "n_pred_formulations": 4,
+      "n_gt_formulations": 6,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "D10A0WPU",
+          "D10A0WPU",
+          1.0
+        ],
+        [
+          "D8A2WPU",
+          "D8A2WPU",
+          0.912
+        ],
+        [
+          "D6A4WPU",
+          "D6A4WPU",
+          1.0
+        ],
+        [
+          "D8A2WPU-CNT-20%",
+          "D8A2WPU-CNT-20%",
+          0.65
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC12475146",
+      "formulation_f1": 1.0,
+      "component_f1": 0.5372,
+      "lineage_f1": 0.9565,
+      "measurement_f1": 0.8667,
+      "ood_scope_accuracy": 0.9091,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.8423,
+      "n_pred_formulations": 11,
+      "n_gt_formulations": 11,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "Sample 1",
+          "Test_1",
+          0.434
+        ],
+        [
+          "Sample 2",
+          "Test_2",
+          0.434
+        ],
+        [
+          "Sample 3",
+          "Test_3",
+          0.434
+        ],
+        [
+          "Sample 4",
+          "Test_4",
+          0.434
+        ],
+        [
+          "Sample 5",
+          "Test_5",
+          0.434
+        ],
+        [
+          "Sample 6",
+          "Test_6",
+          0.434
+        ],
+        [
+          "Sample 7",
+          "Test_7",
+          0.434
+        ],
+        [
+          "Sample 8",
+          "Test_8",
+          0.434
+        ],
+        [
+          "Sample 9",
+          "Test_9",
+          0.434
+        ],
+        [
+          "WPU-VAN-OH",
+          "WPU-VAN-OH",
+          0.834
+        ],
+        [
+          "WPU",
+          "WPU",
+          0.895
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC13763815",
+      "formulation_f1": 1.0,
+      "component_f1": 1.0,
+      "lineage_f1": 1.0,
+      "measurement_f1": 1.0,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 1.0,
+      "n_pred_formulations": 0,
+      "n_gt_formulations": 0,
+      "n_verifier_errors": 0,
+      "matched_pairs": []
+    },
+    {
+      "paper_id": "PMC9733714",
+      "formulation_f1": 1.0,
+      "component_f1": 0.7,
+      "lineage_f1": 0.9091,
+      "measurement_f1": 0.8824,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.8774,
+      "n_pred_formulations": 7,
+      "n_gt_formulations": 7,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "IP-DAP50-BA0-WPU",
+          "IP-DAP50-BA0-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP45-BA5-WPU",
+          "IP-DAP45-BA5-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP40-BA10-WPU",
+          "IP-DAP40-BA10-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP35-BA15-WPU",
+          "IP-DAP35-BA15-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP30-BA20-WPU",
+          "IP-DAP30-BA20-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP25-BA25-WPU",
+          "IP-DAP25-BA25-WPU",
+          0.895
+        ],
+        [
+          "IP-DAP0-BA50-WPU",
+          "IP-DAP0-BA50-WPU",
+          0.895
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC12526580",
+      "formulation_f1": 1.0,
+      "component_f1": 0.9333,
+      "lineage_f1": 1.0,
+      "measurement_f1": 0.9091,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.9606,
+      "n_pred_formulations": 5,
+      "n_gt_formulations": 5,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "PU-S0",
+          "PU-S0",
+          1.0
+        ],
+        [
+          "PU-S2",
+          "PU-S2",
+          1.0
+        ],
+        [
+          "PU-S5",
+          "PU-S5",
+          0.812
+        ],
+        [
+          "PU-S8",
+          "PU-S8",
+          1.0
+        ],
+        [
+          "PU-S10",
+          "PU-S10",
+          1.0
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC12245132",
+      "formulation_f1": 1.0,
+      "component_f1": 1.0,
+      "lineage_f1": 0.8696,
+      "measurement_f1": 0.7843,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.92,
+      "n_pred_formulations": 7,
+      "n_gt_formulations": 7,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "VPU-10",
+          "VPU-10",
+          1.0
+        ],
+        [
+          "VPU-20",
+          "VPU-20",
+          0.962
+        ],
+        [
+          "VPU-30",
+          "VPU-30",
+          1.0
+        ],
+        [
+          "VPU-50",
+          "VPU-50",
+          1.0
+        ],
+        [
+          "HPU-20",
+          "HPU-20",
+          1.0
+        ],
+        [
+          "SPU-20",
+          "SPU-20",
+          1.0
+        ],
+        [
+          "APU-20",
+          "APU-20",
+          1.0
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC12786329",
+      "formulation_f1": 1.0,
+      "component_f1": 0.4,
+      "lineage_f1": 0.9474,
+      "measurement_f1": 0.9,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.8145,
+      "n_pred_formulations": 5,
+      "n_gt_formulations": 5,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "Formulation 1 (mPPG-2000/EGMEA/IBOA 1:106:106)",
+          "EGMEA_IBOA_50_50",
+          0.39
+        ],
+        [
+          "mPPG-2000/EGMEA/IBOA 1:106:86",
+          "EGMEA_IBOA_55_45",
+          0.39
+        ],
+        [
+          "Formulation 2",
+          "Formulation_2",
+          0.348
+        ],
+        [
+          "Formulation 6",
+          "Formulation_6",
+          0.39
+        ],
+        [
+          "Formulation 7",
+          "Formulation_7",
+          0.39
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC10323645",
+      "formulation_f1": 1.0,
+      "component_f1": 1.0,
+      "lineage_f1": 1.0,
+      "measurement_f1": 1.0,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 1.0,
+      "n_pred_formulations": 4,
+      "n_gt_formulations": 4,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "CO-PIM-0",
+          "CO-PIM-0",
+          1.0
+        ],
+        [
+          "CO-PIM-25",
+          "CO-PIM-25",
+          1.0
+        ],
+        [
+          "CO-PIM-50",
+          "CO-PIM-50",
+          1.0
+        ],
+        [
+          "CO-PIM-75",
+          "CO-PIM-75",
+          1.0
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC8979244",
+      "formulation_f1": 1.0,
+      "component_f1": 0.7,
+      "lineage_f1": 0.56,
+      "measurement_f1": 0.6818,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.7575,
+      "n_pred_formulations": 6,
+      "n_gt_formulations": 6,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "PU-HM5-HP5",
+          "PU-HM5-HP5",
+          0.853
+        ],
+        [
+          "PU-HM4-HP6",
+          "PU-HM4-HP6",
+          0.876
+        ],
+        [
+          "PU-HM3-HP7",
+          "PU-HM3-HP7",
+          0.645
+        ],
+        [
+          "PU-HM2-HP8",
+          "PU-HM2-HP8",
+          0.645
+        ],
+        [
+          "PU-HM1-HP9",
+          "PU-HM1-HP9",
+          0.645
+        ],
+        [
+          "PU-HM0-HP10",
+          "PU-HM0-HP10",
+          0.845
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9639449",
+      "formulation_f1": 0.6667,
+      "component_f1": 0.7273,
+      "lineage_f1": 0.4615,
+      "measurement_f1": 0.6667,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.6908,
+      "n_pred_formulations": 6,
+      "n_gt_formulations": 3,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "C-PU-PTMEG (0.65 K)",
+          "C-PU-PTMEG (0.65 K)",
+          0.964
+        ],
+        [
+          "C-PU-PTMEG (1 K)",
+          "C-PU-PTMEG (1 K)",
+          1.0
+        ],
+        [
+          "C-PU-PTMEG (2 K)",
+          "C-PU-PTMEG (2 K)",
+          1.0
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC11280686",
+      "formulation_f1": 1.0,
+      "component_f1": 0.8621,
+      "lineage_f1": 0.6667,
+      "measurement_f1": 0.6429,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 0.8,
+      "composite_score": 0.7796,
+      "n_pred_formulations": 5,
+      "n_gt_formulations": 5,
+      "n_verifier_errors": 1,
+      "matched_pairs": [
+        [
+          "EPU-DA",
+          "EPU-DA",
+          0.977
+        ],
+        [
+          "EPU-DA-01CNF",
+          "EPU-DA-01CNF",
+          0.942
+        ],
+        [
+          "EPU-DA-03CNF",
+          "EPU-DA-03CNF",
+          0.942
+        ],
+        [
+          "EPU-DA-05CNF",
+          "EPU-DA-05CNF",
+          0.914
+        ],
+        [
+          "EPU-DA-07CNF",
+          "EPU-DA-07CNF",
+          0.942
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC7910491",
+      "formulation_f1": 0.0,
+      "component_f1": 0.0,
+      "lineage_f1": 0.0,
+      "measurement_f1": 0.0,
+      "ood_scope_accuracy": 0.0,
+      "scientific_validity_rate": 0.8571,
+      "composite_score": 0.1286,
+      "n_pred_formulations": 7,
+      "n_gt_formulations": 0,
+      "n_verifier_errors": 1,
+      "matched_pairs": []
+    },
+    {
+      "paper_id": "PMC13299447",
+      "formulation_f1": 0.0,
+      "component_f1": 0.0,
+      "lineage_f1": 0.0,
+      "measurement_f1": 0.0,
+      "ood_scope_accuracy": 0.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.15,
+      "n_pred_formulations": 4,
+      "n_gt_formulations": 0,
+      "n_verifier_errors": 0,
+      "matched_pairs": []
+    },
+    {
+      "paper_id": "PMC7240400",
+      "formulation_f1": 0.9412,
+      "component_f1": 0.658,
+      "lineage_f1": 0.5957,
+      "measurement_f1": 0.3179,
+      "ood_scope_accuracy": 0.875,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.6543,
+      "n_pred_formulations": 8,
+      "n_gt_formulations": 9,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "P-0",
+          "P-0",
+          0.745
+        ],
+        [
+          "P22-2",
+          "P22-2",
+          0.683
+        ],
+        [
+          "P22-4",
+          "P22-4",
+          0.861
+        ],
+        [
+          "P22-6",
+          "P22-6",
+          0.75
+        ],
+        [
+          "P22-8",
+          "P22-8",
+          0.645
+        ],
+        [
+          "P22-10",
+          "P22-10",
+          0.733
+        ],
+        [
+          "P44-4",
+          "P44-4",
+          0.645
+        ],
+        [
+          "P44\u2032-4",
+          "P44'-4",
+          0.322
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9101531",
+      "formulation_f1": 1.0,
+      "component_f1": 0.9625,
+      "lineage_f1": 0.875,
+      "measurement_f1": 0.8947,
+      "ood_scope_accuracy": 0.875,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.9393,
+      "n_pred_formulations": 8,
+      "n_gt_formulations": 8,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "BDM-1.4",
+          "BDM-1.4",
+          1.0
+        ],
+        [
+          "BDM-1.7",
+          "BDM-1.7",
+          0.983
+        ],
+        [
+          "BDM-2.0",
+          "BDM-2.0",
+          0.895
+        ],
+        [
+          "BDM-2.3",
+          "BDM-2.3",
+          0.75
+        ],
+        [
+          "BDH-1.1",
+          "BDH-1.1",
+          1.0
+        ],
+        [
+          "BDH-1.7",
+          "BDH-1.7",
+          0.983
+        ],
+        [
+          "BDH-2.0",
+          "BDH-2.0",
+          0.75
+        ],
+        [
+          "EG-1.7",
+          "EG-1.7",
+          1.0
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC12894954",
+      "formulation_f1": 1.0,
+      "component_f1": 0.3952,
+      "lineage_f1": 0.4444,
+      "measurement_f1": 0.48,
+      "ood_scope_accuracy": 0.7778,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.6077,
+      "n_pred_formulations": 9,
+      "n_gt_formulations": 9,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "PHD",
+          "PHD",
+          0.867
+        ],
+        [
+          "PHP",
+          "PHP",
+          0.895
+        ],
+        [
+          "PHT",
+          "PHT",
+          0.895
+        ],
+        [
+          "PHD-HA",
+          "PHD-HA",
+          0.767
+        ],
+        [
+          "PHD-HDA",
+          "PHD-HDA",
+          0.767
+        ],
+        [
+          "PHD-HA/GF",
+          "PHD-HA/GF",
+          0.65
+        ],
+        [
+          "PHD-HA/CNT5%",
+          "PHD-HA/CNT5%",
+          0.65
+        ],
+        [
+          "PHD-HA/CNT10%",
+          "PHD-HA/CNT10%",
+          0.65
+        ],
+        [
+          "PHD-HA/CNT15%",
+          "PHD-HA/CNT15%",
+          0.65
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC7604760",
+      "formulation_f1": 0.8889,
+      "component_f1": 0.8556,
+      "lineage_f1": 1.0,
+      "measurement_f1": 0.8235,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.9031,
+      "n_pred_formulations": 4,
+      "n_gt_formulations": 5,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "Pre-PUE",
+          "PUE-2",
+          0.6
+        ],
+        [
+          "PUE-1",
+          "PUE-1",
+          1.0
+        ],
+        [
+          "PUE-4",
+          "PUE-4",
+          0.932
+        ],
+        [
+          "PUE-5",
+          "PUE-5",
+          0.948
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC11054932",
+      "formulation_f1": 1.0,
+      "component_f1": 1.0,
+      "lineage_f1": 1.0,
+      "measurement_f1": 1.0,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 1.0,
+      "n_pred_formulations": 0,
+      "n_gt_formulations": 0,
+      "n_verifier_errors": 0,
+      "matched_pairs": []
+    },
+    {
+      "paper_id": "PMC6648753",
+      "formulation_f1": 0.9412,
+      "component_f1": 0.687,
+      "lineage_f1": 0.9818,
+      "measurement_f1": 0.9231,
+      "ood_scope_accuracy": 0.875,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.8901,
+      "n_pred_formulations": 9,
+      "n_gt_formulations": 8,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "WPU-5",
+          "WPU-5",
+          0.878
+        ],
+        [
+          "WPU-6",
+          "WPU-6",
+          0.878
+        ],
+        [
+          "WPU-7",
+          "WPU-7",
+          0.878
+        ],
+        [
+          "WPU-8",
+          "WPU-8",
+          0.864
+        ],
+        [
+          "WPU-9",
+          "WPU-9",
+          0.878
+        ],
+        [
+          "WPU-10",
+          "WPU-10",
+          0.878
+        ],
+        [
+          "WPU-L",
+          "WPU-L",
+          0.895
+        ],
+        [
+          "WPU-C",
+          "WPU-C",
+          0.895
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC11701728",
+      "formulation_f1": 1.0,
+      "component_f1": 0.7,
+      "lineage_f1": 0.9412,
+      "measurement_f1": 0.8485,
+      "ood_scope_accuracy": 0.8333,
+      "scientific_validity_rate": 0.8333,
+      "composite_score": 0.8504,
+      "n_pred_formulations": 6,
+      "n_gt_formulations": 6,
+      "n_verifier_errors": 1,
+      "matched_pairs": [
+        [
+          "PICPU",
+          "PICPU",
+          0.883
+        ],
+        [
+          "PICB0.25PU",
+          "PICB0.25PU",
+          0.912
+        ],
+        [
+          "PICB0.5PU",
+          "PICB0.5PU",
+          0.912
+        ],
+        [
+          "PICB1.0PU",
+          "PICB1.0PU",
+          0.898
+        ],
+        [
+          "PCL-IPDI",
+          "PCL-IPDI",
+          0.825
+        ],
+        [
+          "PCL-IPDI-BDA",
+          "PCL-IPDI-BDA",
+          0.883
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9347211",
+      "formulation_f1": 1.0,
+      "component_f1": 0.9,
+      "lineage_f1": 0.8,
+      "measurement_f1": 0.8333,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 1.0,
+      "composite_score": 0.8933,
+      "n_pred_formulations": 3,
+      "n_gt_formulations": 3,
+      "n_verifier_errors": 0,
+      "matched_pairs": [
+        [
+          "HM-PU1",
+          "HM-PU1",
+          0.859
+        ],
+        [
+          "HM-PU2",
+          "HM-PU2",
+          1.0
+        ],
+        [
+          "HM-PU3",
+          "HM-PU3",
+          0.95
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9414639",
+      "formulation_f1": 1.0,
+      "component_f1": 0.2,
+      "lineage_f1": 0.5,
+      "measurement_f1": 0.3333,
+      "ood_scope_accuracy": 1.0,
+      "scientific_validity_rate": 0.5,
+      "composite_score": 0.4583,
+      "n_pred_formulations": 2,
+      "n_gt_formulations": 2,
+      "n_verifier_errors": 2,
+      "matched_pairs": [
+        [
+          "PET-DA-PU",
+          "PET-DA-PU",
+          0.813
+        ],
+        [
+          "PET-DA-PU/Al/Na2SO4",
+          "PET-DA-PU/Al/Na2SO4",
+          0.525
+        ]
+      ]
+    },
+    {
+      "paper_id": "PMC9969235",
+      "formulation_f1": 1.0,
+      "component_f1": 0.476,
+      "lineage_f1": 0.8571,
+      "measurement_f1": 0.875,
+      "ood_scope_accuracy": 0.5,
+      "scientific_validity_rate": 0.6667,
+      "composite_score": 0.7592,
+      "n_pred_formulations": 6,
+      "n_gt_formulations": 6,
+      "n_verifier_errors": 2,
+      "matched_pairs": [
+        [
+          "PTE",
+          "PTE",
+          0.786
+        ],
+        [
+          "PTE-BuOBrs1",
+          "PTE-BuOBrs1",
+          0.806
+        ],
+        [
+          "PTE-BuOBrs2",
+          "PTE-BuOBrs2",
+          0.811
+        ],
+        [
+          "PTE-BuOBrs5",
+          "PTE-BuOBrs5",
+          0.811
+        ],
+        [
+          "PTE-BuOBrs2-TFSI50",
+          "PTE-BuOBrs2-TFSI50",
+          0.755
+        ],
+        [
+          "PTE-BuOBrs2-Trif50",
+          "PTE-BuOBrs2-Trif50",
+          0.755
+        ]
+      ]
+    }
+  ]
+}

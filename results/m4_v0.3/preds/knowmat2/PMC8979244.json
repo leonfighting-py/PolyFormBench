@@ -1,0 +1,327 @@
+{
+  "compositions": [
+    {
+      "composition": "PU-HM-HP",
+      "properties": [
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "61 to 91",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "kDa",
+          "measurement_condition": "GPC"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "~1.98",
+          "value_numeric": 1.98,
+          "value_type": "approximate",
+          "unit": "",
+          "measurement_condition": "GPC"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "~-45",
+          "value_numeric": -45.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC, second heating scan, 10 C/min, N2"
+        },
+        {
+          "property_name": "initial decomposition temperature",
+          "property_symbol": "Td",
+          "value": "~300",
+          "value_numeric": 300.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA, 20 C/min, N2"
+        },
+        {
+          "property_name": "transmittance",
+          "property_symbol": null,
+          "value": "~90",
+          "value_numeric": 90.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "average transmittance in visible range 400 to 800 nm, 180 um film"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": ">1450",
+          "value_numeric": 1450.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "pristine, all PU-HM-HP samples, tensile rate 100 mm/min, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM0-HP10",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "0.283 ± 0.016",
+          "value_numeric": 0.283,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "1.383 ± 0.134",
+          "value_numeric": 1.383,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1536.246 ± 114.104",
+          "value_numeric": 1536.246,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "hysteresis recovery ratio",
+          "property_symbol": null,
+          "value": "~88",
+          "value_numeric": 88.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "cyclic tensile test at 500% strain after 1 h relaxation at room temperature"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "~100",
+          "value_numeric": 100.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C) for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": ">92",
+          "value_numeric": 92.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM1-HP9",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "~1.3",
+          "value_numeric": 1.3,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature (25 C) for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": ">92",
+          "value_numeric": 92.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM2-HP8",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "~1.3",
+          "value_numeric": 1.3,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature (25 C) for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": ">92",
+          "value_numeric": 92.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM3-HP7",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "~1.3",
+          "value_numeric": 1.3,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature (25 C) for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": ">92",
+          "value_numeric": 92.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM4-HP6",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "1.896 ± 0.082",
+          "value_numeric": 1.896,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "20.531 ± 0.528",
+          "value_numeric": 20.531,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "2043.749 ± 136.098",
+          "value_numeric": 2043.749,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": null,
+          "value": "146.097 ± 8.241",
+          "value_numeric": 146.097,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "fracture energy",
+          "property_symbol": null,
+          "value": "13.798 ± 0.184",
+          "value_numeric": 13.798,
+          "value_type": "exact",
+          "unit": "kJ/m^2",
+          "measurement_condition": "single-edge notched specimen (1 mm slit), tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "~1.3",
+          "value_numeric": 1.3,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed at room temperature (25 C) for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": ">82",
+          "value_numeric": 82.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 3 h"
+        }
+      ]
+    },
+    {
+      "composition": "PU-HM5-HP5",
+      "properties": [
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "2.670 ± 0.143",
+          "value_numeric": 2.67,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "27.237 ± 1.051",
+          "value_numeric": 27.237,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1831.124 ± 95.457",
+          "value_numeric": 1831.124,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": null,
+          "value": "211.935 ± 12.957",
+          "value_numeric": 211.935,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "fracture energy",
+          "property_symbol": null,
+          "value": "16.698 ± 0.641",
+          "value_numeric": 16.698,
+          "value_type": "exact",
+          "unit": "kJ/m^2",
+          "measurement_condition": "single-edge notched specimen (1 mm slit), tensile rate 100 mm/min, room temperature"
+        },
+        {
+          "property_name": "hysteresis recovery ratio",
+          "property_symbol": null,
+          "value": "~42",
+          "value_numeric": 42.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "cyclic tensile test at 500% strain after 1 h relaxation at room temperature"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "~36",
+          "value_numeric": 36.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 3 h"
+        }
+      ]
+    }
+  ]
+}

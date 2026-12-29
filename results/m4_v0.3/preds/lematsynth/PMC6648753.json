@@ -1,0 +1,253 @@
+[
+  {
+    "material": "WPU-5",
+    "synthesis": {
+      "target_compound": "WPU-5",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.100, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.100, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add BDO and HEDS (5:5 molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -20.90, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 58.09, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 47.14, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 42.30, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 30.90, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 11.96, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 27.96, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 7.69, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 193.80, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"}
+    ]
+  },
+  {
+    "material": "WPU-6",
+    "synthesis": {
+      "target_compound": "WPU-6",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.080, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.120, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add BDO and HEDS (4:6 molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -20.87, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 56.44, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 72.84, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 74.61, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 67.31, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 71.18, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 64.79, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 71.21, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 152.80, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"}
+    ]
+  },
+  {
+    "material": "WPU-7",
+    "synthesis": {
+      "target_compound": "WPU-7",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.060, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.140, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add BDO and HEDS (3:7 molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -18.77, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 54.98, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 93.41, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 90.60, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 89.82, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 82.25, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 88.75, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 83.32, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 134.78, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"}
+    ]
+  },
+  {
+    "material": "WPU-8",
+    "synthesis": {
+      "target_compound": "WPU-8",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.040, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.160, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add BDO and HEDS (2:8 molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DSC)", "value": -33.0, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -18.18, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 53.77, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 100.00, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 100.00, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 100.00, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 103.94, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 94.56, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 97.14, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency", "value": 100.0, "unit": "%", "condition": "healed at 75 °C for 15 min"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 122.67, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"}
+    ]
+  },
+  {
+    "material": "WPU-9",
+    "synthesis": {
+      "target_compound": "WPU-9",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.020, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.180, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add BDO and HEDS (1:9 molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -22.02, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 53.46, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 89.61, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 96.98, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 97.92, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 101.04, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 57.61, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 57.93, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 144.54, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"}
+    ]
+  },
+  {
+    "material": "WPU-10",
+    "synthesis": {
+      "target_compound": "WPU-10",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.200, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Dehydrate PPG at 120 °C for 6 h and dry DMPA at 100 °C for 12 h.",
+        "Add PPG, DMPA, and IPDI sequentially into a 250 mL three-necked flask under N2 and react at 85 °C for 3 h.",
+        "Cool to 60 °C, add HEDS (0:10 BDO:HEDS molar ratio), and react for 6 h to obtain prepolymer (add 20 g MEK if viscosity is high).",
+        "Neutralize carboxylic acids with TEA below 40 °C for 30 min.",
+        "Emulsify with deionized water and EDA at 2000 rpm for 30 min, then remove MEK by rotary evaporation at 40 °C for 40 min.",
+        "Cast 20 g emulsion into Teflon molds, dry at room temperature for 7 days, and mature in a vacuum oven at 45 °C for 12 h."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg1, soft segment, DMTA)", "value": -22.14, "unit": "C", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg2, hard segment, DMTA)", "value": 59.33, "unit": "C", "condition": "pristine"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 98.95, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 94.45, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 91.76, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 92.56, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 88.27, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 87.44, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "cohesive healing activation energy (Ea)", "value": 156.47, "unit": "kJ/mol", "condition": "microcrack cohesive healing (343-353 K)"},
+      {"name": "disulfide exchange reaction activation energy (Ea)", "value": 20.42, "unit": "kJ/mol", "condition": "1:1 mixture of WPU-10 and WPU-L, GPC at 65-80 °C for 60 h (zero-order kinetics)"}
+    ]
+  },
+  {
+    "material": "WPU-L",
+    "synthesis": {
+      "target_compound": "WPU-L",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 2000)", "amount": 0.600, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "2-hydroxyethyl disulfide (HEDS)", "amount": 0.200, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Synthesize via the same prepolymer mixing process as WPU-10 using PPG with Mn = 2000."
+      ]
+    },
+    "performance": [
+      {"name": "disulfide exchange reaction activation energy (Ea)", "value": 20.42, "unit": "kJ/mol", "condition": "1:1 mixture of WPU-10 and WPU-L, GPC at 65-80 °C for 60 h (zero-order kinetics)"}
+    ]
+  },
+  {
+    "material": "WPU-C",
+    "synthesis": {
+      "target_compound": "WPU-C",
+      "starting_materials": [
+        {"name": "Poly(propylene glycol) (PPG, Mn = 1000)", "amount": 0.300, "unit": "mol_ratio"},
+        {"name": "Isophorone diisocyanate (IPDI)", "amount": 0.900, "unit": "mol_ratio"},
+        {"name": "2-Bis(hydroxymethyl)propionic acid (DMPA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "1,4-butylene glycol (BDO)", "amount": 0.200, "unit": "mol_ratio"},
+        {"name": "triethylamine (TEA)", "amount": 0.224, "unit": "mol_ratio"},
+        {"name": "ethylenediamine (EDA)", "amount": 0.166, "unit": "mol_ratio"}
+      ],
+      "steps": [
+        "Synthesize control waterborne polyurethane without HEDS using BDO as chain extender via the same prepolymer mixing process."
+      ]
+    },
+    "performance": [
+      {"name": "self-healing efficiency (tensile strength)", "value": 84.36, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 71.14, "unit": "%", "condition": "scratched 300 um, healed at 70 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 66.65, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 64.67, "unit": "%", "condition": "scratched 300 um, healed at 75 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (tensile strength)", "value": 69.90, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"},
+      {"name": "self-healing efficiency (elongation at break)", "value": 63.66, "unit": "%", "condition": "scratched 300 um, healed at 80 °C for 20 min, rested 24 h at room temperature"}
+    ]
+  }
+]

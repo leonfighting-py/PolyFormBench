@@ -1,0 +1,246 @@
+{
+  "compositions": [
+    {
+      "composition": "D10A0WPU",
+      "properties": [
+        {
+          "property_name": "latex particle size",
+          "property_symbol": "",
+          "value": "6.24",
+          "value_numeric": 6.24,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted 10x, laser particle size analyzer"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "245",
+          "value_numeric": 245.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "about -50",
+          "value_numeric": -50.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC, N2, 10 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "11.65",
+          "value_numeric": 11.65,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 50 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "1119",
+          "value_numeric": 1119.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 50 mm/min"
+        }
+      ]
+    },
+    {
+      "composition": "D8A2WPU",
+      "properties": [
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "239",
+          "value_numeric": 239.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "about -50",
+          "value_numeric": -50.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC, N2, 10 C/min"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "sigma",
+          "value": "33.04",
+          "value_numeric": 33.04,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, 50 mm/min"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "epsilon",
+          "value": "954.79",
+          "value_numeric": 954.79,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, 50 mm/min"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "90.66",
+          "value_numeric": 90.66,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, 50 mm/min"
+        },
+        {
+          "property_name": "residual strain",
+          "property_symbol": "",
+          "value": "88.02",
+          "value_numeric": 88.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "cyclic tensile test, 100-600% strain"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "90.1",
+          "value_numeric": 90.1,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "86.6",
+          "value_numeric": 86.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "D6A4WPU",
+      "properties": [
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "233",
+          "value_numeric": 233.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "TGA, N2, 10 C/min"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "about -50",
+          "value_numeric": -50.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC, N2, 10 C/min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "eta",
+          "value": "76.5",
+          "value_numeric": 76.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h"
+        },
+        {
+          "property_name": "self-healing efficiency (strain)",
+          "property_symbol": "eta",
+          "value": "95.5",
+          "value_numeric": 95.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 80 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "D0A10WPU",
+      "properties": [
+        {
+          "property_name": "latex particle size",
+          "property_symbol": "",
+          "value": "11.34",
+          "value_numeric": 11.34,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "emulsion diluted 10x, laser particle size analyzer"
+        }
+      ]
+    },
+    {
+      "composition": "DxAyWPU",
+      "properties": [
+        {
+          "property_name": "zeta potential",
+          "property_symbol": "",
+          "value": "-38.6 to -40.3",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "mV",
+          "measurement_condition": "emulsion diluted 10x, different DMG/AGM molar ratios"
+        }
+      ]
+    },
+    {
+      "composition": "D8A2WPU-CNT-15%",
+      "properties": [
+        {
+          "property_name": "square resistance",
+          "property_symbol": "R",
+          "value": "2462.2",
+          "value_numeric": 2462.2,
+          "value_type": "exact",
+          "unit": "Ohm",
+          "measurement_condition": "four-probe resistivity tester, 15% CNT"
+        }
+      ]
+    },
+    {
+      "composition": "D8A2WPU-CNT-20%",
+      "properties": [
+        {
+          "property_name": "square resistance",
+          "property_symbol": "R",
+          "value": "379.4",
+          "value_numeric": 379.4,
+          "value_type": "exact",
+          "unit": "Ohm",
+          "measurement_condition": "four-probe resistivity tester, 20% CNT"
+        },
+        {
+          "property_name": "relative resistance change",
+          "property_symbol": "Delta R/R0",
+          "value": "15",
+          "value_numeric": 15.0,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "healed at 100 C for 3 h"
+        },
+        {
+          "property_name": "relative resistance change",
+          "property_symbol": "Delta R/R0",
+          "value": "1.5",
+          "value_numeric": 1.5,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "healed at 100 C for 24 h"
+        }
+      ]
+    }
+  ]
+}

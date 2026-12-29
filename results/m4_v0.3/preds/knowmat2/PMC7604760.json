@@ -1,0 +1,177 @@
+{
+  "compositions": [
+    {
+      "composition": "PUE",
+      "properties": [
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "~214",
+          "value_numeric": 214.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA, 5% mass loss"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "~1200",
+          "value_numeric": 1200.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 0.083 s^-1"
+        },
+        {
+          "property_name": "reprocessing efficiency (stress)",
+          "property_symbol": "",
+          "value": "82.9-95.6",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 130 C, 5-10 MPa"
+        },
+        {
+          "property_name": "reprocessing efficiency (storage modulus)",
+          "property_symbol": "",
+          "value": "59-131",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "hot-pressed at 130 C, 5-10 MPa, DMA"
+        },
+        {
+          "property_name": "monomer recovery efficiency",
+          "property_symbol": "",
+          "value": "75",
+          "value_numeric": 75.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "di(trimethylolpropane) recovered after hydrolysis in 1 M HCl at 100 C for 24 h"
+        }
+      ]
+    },
+    {
+      "composition": "PUE-1",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "0.79",
+          "value_numeric": 0.79,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 0.083 s^-1, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "1696",
+          "value_numeric": 1696.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile test at 0.083 s^-1, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PUE-4",
+      "properties": [
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "τ",
+          "value": "547",
+          "value_numeric": 547.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "stress relaxation at 90 C, 50% strain"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "τ",
+          "value": "132",
+          "value_numeric": 132.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "stress relaxation at 120 C, 50% strain"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "55.09",
+          "value_numeric": 55.09,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius fitting of stress relaxation (50-120 C)"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.04",
+          "value_numeric": 1.04,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at strain rate 0.004 s^-1"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "4.64",
+          "value_numeric": 4.64,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at strain rate 0.3 s^-1"
+        },
+        {
+          "property_name": "instantaneous residual strain",
+          "property_symbol": "",
+          "value": "70",
+          "value_numeric": 70.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "immediately after stretching to 1700% strain and releasing"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "",
+          "value": "34.9",
+          "value_numeric": 34.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 85 C for 12 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "",
+          "value": "62.8",
+          "value_numeric": 62.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 6 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "",
+          "value": "88.4",
+          "value_numeric": 88.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at 100 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "PUE (0.519 g Bcc)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "2.09",
+          "value_numeric": 2.09,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile test at 0.083 s^-1, room temperature, cross-linker Bcc = 0.519 g (1.720 mmol)"
+        }
+      ]
+    }
+  ]
+}

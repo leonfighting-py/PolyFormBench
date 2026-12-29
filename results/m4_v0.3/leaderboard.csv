@@ -1,0 +1,6 @@
+pipeline_label,adapter,n_gold_papers,formulation_f1,component_f1,lineage_f1,measurement_f1,ood_scope_accuracy,scientific_validity_rate,composite_score,total_verifier_errors
+PolyFormBench Native (+ V01-V14 Verifier Loop),native,25,0.9671,0.7725,0.8628,0.9037,0.9883,1.0,0.8867,0
+PolyFormBench Native (Single-Pass),native,25,0.9671,0.7698,0.8628,0.9037,0.9883,0.815,0.8583,35
+PolyReader (ExtractionResult),polyreader,25,0.8851,0.6693,0.7301,0.6867,0.8658,0.9463,0.7597,7
+LeMat-Synth (Material-Synthesis),lematsynth,25,0.8729,0.3432,0.7208,0.5694,0.8864,0.9013,0.6385,17
+KnowMat2 (CompositionList),knowmat2,25,0.7142,0.0,0.6324,0.6118,0.8043,0.9881,0.5348,4

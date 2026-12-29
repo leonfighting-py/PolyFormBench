@@ -1,0 +1,398 @@
+{
+  "compositions": [
+    {
+      "composition": "PUG-I",
+      "properties": [
+        {
+          "property_name": "solid content",
+          "property_symbol": null,
+          "value": "44.8",
+          "value_numeric": 44.8,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "as-prepared hydrogel"
+        },
+        {
+          "property_name": "average pore size",
+          "property_symbol": null,
+          "value": "149 ± 8.2",
+          "value_numeric": 149.0,
+          "value_type": "exact",
+          "unit": "μm",
+          "measurement_condition": "freeze-dried (DPUG-I), SEM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-2.0",
+          "value_numeric": -2.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "freeze-dried (DPUG-I), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "melting enthalpy",
+          "property_symbol": "ΔHm",
+          "value": "2.69",
+          "value_numeric": 2.69,
+          "value_type": "exact",
+          "unit": "J/g",
+          "measurement_condition": "freeze-dried (DPUG-I), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "compressive strength",
+          "property_symbol": "σc-m",
+          "value": "633",
+          "value_numeric": 633.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, uniaxial compression at 90% strain, 0.2 mm/s, room temperature"
+        },
+        {
+          "property_name": "puncture strength",
+          "property_symbol": null,
+          "value": "121",
+          "value_numeric": 121.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, 70 mm displacement, 50 mm/min, unpenetrated"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "94.5",
+          "value_numeric": 94.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 6 h"
+        },
+        {
+          "property_name": "equilibrium swelling ratio fold-change (pH 2.0 / pH 7.4)",
+          "property_symbol": null,
+          "value": "~1.7",
+          "value_numeric": 1.7,
+          "value_type": "approximate",
+          "unit": "",
+          "measurement_condition": "room temperature buffer solutions"
+        },
+        {
+          "property_name": "equilibrium swelling ratio fold-change (pH 2.0 / pH 12.0)",
+          "property_symbol": null,
+          "value": "~5.8",
+          "value_numeric": 5.8,
+          "value_type": "approximate",
+          "unit": "",
+          "measurement_condition": "room temperature buffer solutions"
+        }
+      ]
+    },
+    {
+      "composition": "PUG-II",
+      "properties": [
+        {
+          "property_name": "solid content",
+          "property_symbol": null,
+          "value": "45.2",
+          "value_numeric": 45.2,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "as-prepared hydrogel"
+        },
+        {
+          "property_name": "average pore size",
+          "property_symbol": null,
+          "value": "192 ± 11.3",
+          "value_numeric": 192.0,
+          "value_type": "exact",
+          "unit": "μm",
+          "measurement_condition": "freeze-dried (DPUG-II), SEM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-3.8",
+          "value_numeric": -3.8,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "freeze-dried (DPUG-II), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "σt-m",
+          "value": "448",
+          "value_numeric": 448.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, uniaxial tension at 20 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "εt-m",
+          "value": "489",
+          "value_numeric": 489.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, uniaxial tension at 20 mm/min, room temperature"
+        },
+        {
+          "property_name": "stress retention ratio",
+          "property_symbol": "σt-5/σt-1",
+          "value": "92.7",
+          "value_numeric": 92.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "cyclic tension, 5 consecutive cycles at 200% strain"
+        },
+        {
+          "property_name": "residual strain",
+          "property_symbol": "εt",
+          "value": "15.9",
+          "value_numeric": 15.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "cyclic tension, after 5 consecutive cycles at 200% strain"
+        },
+        {
+          "property_name": "compressive strength",
+          "property_symbol": "σc-m",
+          "value": "371",
+          "value_numeric": 371.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, uniaxial compression at 90% strain, 0.2 mm/s, room temperature"
+        },
+        {
+          "property_name": "puncture strength",
+          "property_symbol": null,
+          "value": "89",
+          "value_numeric": 89.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, 70 mm displacement, 50 mm/min, unpenetrated"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "72.5",
+          "value_numeric": 72.5,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 2 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "90.2",
+          "value_numeric": 90.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 6 h, 1st healing cycle"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "92.8",
+          "value_numeric": 92.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 12 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "82.2",
+          "value_numeric": 82.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 6 h, 3rd healing cycle"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "68.9",
+          "value_numeric": 68.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 6 h, 5th healing cycle"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": "η",
+          "value": "61.2",
+          "value_numeric": 61.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed at room temperature (25 C, 50% RH) for 6 h, 8th healing cycle"
+        }
+      ]
+    },
+    {
+      "composition": "PUG-III",
+      "properties": [
+        {
+          "property_name": "solid content",
+          "property_symbol": null,
+          "value": "45.5",
+          "value_numeric": 45.5,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "as-prepared hydrogel"
+        },
+        {
+          "property_name": "average pore size",
+          "property_symbol": null,
+          "value": "241 ± 14.0",
+          "value_numeric": 241.0,
+          "value_type": "exact",
+          "unit": "μm",
+          "measurement_condition": "freeze-dried (DPUG-III), SEM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-7.5",
+          "value_numeric": -7.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "freeze-dried (DPUG-III), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "puncture strength",
+          "property_symbol": null,
+          "value": "55",
+          "value_numeric": 55.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, 70 mm displacement, 50 mm/min, unpenetrated"
+        }
+      ]
+    },
+    {
+      "composition": "PUG-IV",
+      "properties": [
+        {
+          "property_name": "solid content",
+          "property_symbol": null,
+          "value": "44.8",
+          "value_numeric": 44.8,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "as-prepared hydrogel"
+        },
+        {
+          "property_name": "average pore size",
+          "property_symbol": null,
+          "value": "277 ± 16.1",
+          "value_numeric": 277.0,
+          "value_type": "exact",
+          "unit": "μm",
+          "measurement_condition": "freeze-dried (DPUG-IV), SEM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-9.2",
+          "value_numeric": -9.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "freeze-dried (DPUG-IV), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "melting enthalpy",
+          "property_symbol": "ΔHm",
+          "value": "4.01",
+          "value_numeric": 4.01,
+          "value_type": "exact",
+          "unit": "J/g",
+          "measurement_condition": "freeze-dried (DPUG-IV), DSC, 10 C/min, N2"
+        },
+        {
+          "property_name": "compressive strength",
+          "property_symbol": "σc-m",
+          "value": "86",
+          "value_numeric": 86.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, uniaxial compression at 90% strain, 0.2 mm/s, room temperature"
+        },
+        {
+          "property_name": "puncture strength",
+          "property_symbol": null,
+          "value": "32",
+          "value_numeric": 32.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "pristine, 70 mm displacement, 50 mm/min, penetrated"
+        },
+        {
+          "property_name": "equilibrium swelling ratio fold-change (pH 2.0 / pH 7.4)",
+          "property_symbol": null,
+          "value": "~1.4",
+          "value_numeric": 1.4,
+          "value_type": "approximate",
+          "unit": "",
+          "measurement_condition": "room temperature buffer solutions"
+        },
+        {
+          "property_name": "equilibrium swelling ratio fold-change (pH 2.0 / pH 12.0)",
+          "property_symbol": null,
+          "value": "~3.7",
+          "value_numeric": 3.7,
+          "value_type": "approximate",
+          "unit": "",
+          "measurement_condition": "room temperature buffer solutions"
+        }
+      ]
+    },
+    {
+      "composition": "DPUGs",
+      "properties": [
+        {
+          "property_name": "Tm (DSC)",
+          "property_symbol": "Tm",
+          "value": "~45",
+          "value_numeric": 45.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DSC, 10 C/min, N2, crystalline PEG soft segments"
+        },
+        {
+          "property_name": "maximum decomposition temperature (stage 1)",
+          "property_symbol": "T1",
+          "value": "~250",
+          "value_numeric": 250.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DTGA, 20 C/min, N2, disulfide bond cleavage and initial hard segment degradation"
+        },
+        {
+          "property_name": "maximum decomposition temperature (stage 2)",
+          "property_symbol": "T2",
+          "value": "~320",
+          "value_numeric": 320.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DTGA, 20 C/min, N2, urethane linkages and hard-segment decomposition"
+        },
+        {
+          "property_name": "maximum decomposition temperature (stage 3)",
+          "property_symbol": "T3",
+          "value": "~410",
+          "value_numeric": 410.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "DTGA, 20 C/min, N2, PEG ether soft segment pyrolysis"
+        },
+        {
+          "property_name": "residual mass at 600 C",
+          "property_symbol": null,
+          "value": "<3",
+          "value_numeric": 3.0,
+          "value_type": "upper_bound",
+          "unit": "wt%",
+          "measurement_condition": "TGA at 600 C, 20 C/min, N2"
+        }
+      ]
+    }
+  ]
+}

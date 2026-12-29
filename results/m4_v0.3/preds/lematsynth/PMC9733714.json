@@ -1,0 +1,215 @@
+[
+  {
+    "material": "IP-DAP50-BA0-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP50-BA0-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 25.0, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP dissolved in acetone and stir at 60 °C for 2 h.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 18.89, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 898.16, "unit": "%", "condition": "pristine"},
+      {"name": "toughness", "value": 54.82, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -54.47, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td10%)", "value": 297.36, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td50%)", "value": 405.19, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 5.63, "unit": "MPa", "condition": "healed at 60 °C for 36 h"},
+      {"name": "tensile strength", "value": 7.32, "unit": "MPa", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (tensile strength)", "value": 38.61, "unit": "%", "condition": "healed at 80 °C for 40 h without water"}
+    ]
+  },
+  {
+    "material": "IP-DAP45-BA5-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP45-BA5-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 22.5, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 1.67, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP dissolved in acetone and stir at 60 °C for 2 h, then introduce BA and react for 2 h.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "IP-DAP40-BA10-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP40-BA10-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 19.98, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 3.33, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG (48.00 g, 24.00 mmol) and IPDI (16.67 g, 75.00 mmol) at 70 °C under N2, cool to 60 °C, inject DBTDL (0.14 g, 0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA (3.48 g, 26.00 mmol) and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP (2.18 g, 19.98 mmol) dissolved in acetone (10.00 g) and stir at 60 °C for 2 h, then introduce BA (0.21 g, 3.33 mmol) and react for 2 h.",
+        "Cool to 30 °C, neutralize with TEA (2.62 g, 26.00 mmol) for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 23.88, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 857.98, "unit": "%", "condition": "pristine"},
+      {"name": "toughness", "value": 73.91, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -55.15, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td10%)", "value": 300.62, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td50%)", "value": 407.12, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 9.41, "unit": "MPa", "condition": "healed at 60 °C for 36 h"},
+      {"name": "healing efficiency (elongation at break)", "value": 72.30, "unit": "%", "condition": "healed at 60 °C for 36 h"},
+      {"name": "tensile strength", "value": 21.26, "unit": "MPa", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "elongation at break", "value": 679.52, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (tensile strength)", "value": 89.07, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (elongation at break)", "value": 79.02, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "tensile strength", "value": 21.67, "unit": "MPa", "condition": "healed at 80 °C for 36 h with water"},
+      {"name": "elongation at break", "value": 787.29, "unit": "%", "condition": "healed at 80 °C for 36 h with water"},
+      {"name": "healing efficiency (tensile strength)", "value": 90.74, "unit": "%", "condition": "healed at 80 °C for 36 h with water"},
+      {"name": "healing efficiency (elongation at break)", "value": 91.29, "unit": "%", "condition": "healed at 80 °C for 36 h with water"}
+    ]
+  },
+  {
+    "material": "IP-DAP35-BA15-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP35-BA15-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 17.5, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 5.0, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP dissolved in acetone and stir at 60 °C for 2 h, then introduce BA and react for 2 h.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": [
+      {"name": "water absorption", "value": 7.9, "unit": "%", "condition": "pristine, immersed in DI water at room temperature for 24 h"}
+    ]
+  },
+  {
+    "material": "IP-DAP30-BA20-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP30-BA20-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 15.0, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 6.67, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP dissolved in acetone and stir at 60 °C for 2 h, then introduce BA and react for 2 h.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 30.78, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 930.12, "unit": "%", "condition": "pristine"},
+      {"name": "toughness", "value": 92.74, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "glass transition temperature (Tg)", "value": -53.46, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td10%)", "value": 303.18, "unit": "C", "condition": "pristine"},
+      {"name": "thermal decomposition temperature (Td50%)", "value": 410.34, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 9.46, "unit": "MPa", "condition": "healed at 60 °C for 36 h"},
+      {"name": "tensile strength", "value": 17.34, "unit": "MPa", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "elongation at break", "value": 627.76, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (tensile strength)", "value": 56.33, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (elongation at break)", "value": 69.85, "unit": "%", "condition": "healed at 80 °C for 40 h without water"}
+    ]
+  },
+  {
+    "material": "IP-DAP25-BA25-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP25-BA25-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "2,6-diaminopyridine (DAP)", "amount": 12.5, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 8.33, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Inject DAP dissolved in acetone and stir at 60 °C for 2 h, then introduce BA and react for 2 h.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": [
+      {"name": "water absorption", "value": 20.85, "unit": "%", "condition": "pristine, immersed in DI water at room temperature for 24 h"},
+      {"name": "tensile strength", "value": 8.73, "unit": "MPa", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "elongation at break", "value": 422.70, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (tensile strength)", "value": 36.74, "unit": "%", "condition": "healed at 80 °C for 40 h without water"},
+      {"name": "healing efficiency (elongation at break)", "value": 55.12, "unit": "%", "condition": "healed at 80 °C for 40 h without water"}
+    ]
+  },
+  {
+    "material": "IP-DAP0-BA50-WPU",
+    "synthesis": {
+      "target_compound": "IP-DAP0-BA50-WPU",
+      "starting_materials": [
+        {"name": "isophorone diisocyanate (IPDI)", "amount": 75.0, "unit": "mmol"},
+        {"name": "polytetrahydrofuran (PTMG, Mn = 2000 g/mol)", "amount": 24.0, "unit": "mmol"},
+        {"name": "dimethylolpropionic acid (DMPA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "boric acid (BA)", "amount": 16.67, "unit": "mmol"},
+        {"name": "triethylamine (TEA)", "amount": 26.0, "unit": "mmol"},
+        {"name": "dibutyltin dilaurate (DBTDL)", "amount": 0.2, "unit": "wt_pct"}
+      ],
+      "steps": [
+        "Dry PTMG under vacuum at 110 °C for 2 h and dehydrate DMPA at 130 °C for 60 min.",
+        "Mix PTMG and IPDI at 70 °C under N2, cool to 60 °C, inject DBTDL catalyst (0.2 wt%), heat to 80 °C and mix for 1 h.",
+        "Add DMPA and stir at 80 °C for 6 h to obtain isocyanate-terminated prepolymer.",
+        "Introduce BA and react for 2 h to consume remaining isocyanates.",
+        "Cool to 30 °C, neutralize with TEA for 0.5 h, emulsify with deionized water at 1500 rpm for 1 h, and remove acetone by rotary evaporation.",
+        "Cast emulsion in a PTFE mold and dry at 25 °C for 48 h followed by 40 °C for 72 h to obtain films."
+      ]
+    },
+    "performance": []
+  }
+]

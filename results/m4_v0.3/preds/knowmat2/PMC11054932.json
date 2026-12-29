@@ -1,0 +1,1517 @@
+{
+  "compositions": [
+    {
+      "composition": "Glycerine polyurethane",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "19",
+          "value_numeric": 19.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "review citation [38]"
+        }
+      ]
+    },
+    {
+      "composition": "Triethylene tetraamine polyurea",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "31",
+          "value_numeric": 31.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "review citation [38]"
+        }
+      ]
+    },
+    {
+      "composition": "ESO acrylate and diboronic ester dithiol vitrimer",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "10.5",
+          "value_numeric": 10.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "review citation [36]"
+        }
+      ]
+    },
+    {
+      "composition": "ESO and glycyrrhizic acid vitrimer",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "39-64",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "depending on molar ratio of ESO and acid, review citation [39]"
+        }
+      ]
+    },
+    {
+      "composition": "ESO and rosin-based fumaropimaric acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "65",
+          "value_numeric": 65.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [14]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "16",
+          "value_numeric": 16.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [14]"
+        }
+      ]
+    },
+    {
+      "composition": "ESO and camphoric acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "40-48",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [29]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "0.56",
+          "value_numeric": 0.56,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [29]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.0024",
+          "value_numeric": 0.0024,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transesterification [29]"
+        }
+      ]
+    },
+    {
+      "composition": "Eugenol-derived epoxy and succinic acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "42-47",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [59]"
+        }
+      ]
+    },
+    {
+      "composition": "Malonic ester and poly(hydroxyethyl)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "11.3-33.0",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [24]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.317-1.112",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transesterification [24]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "80-290",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "catalyst and catalyst-free conditions, transesterification [24]"
+        }
+      ]
+    },
+    {
+      "composition": "Vegetable-oil-based dimer acid and glycidylamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "-10-25",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [57]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "12-22",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [57]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.014-0.037",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transesterification [57]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "12.1",
+          "value_numeric": 12.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "dimer acid and TGDDM epoxy, catalyst-free [57]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "179",
+          "value_numeric": 179.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "dimer acid and TGDDM epoxy, catalyst-free [57]"
+        }
+      ]
+    },
+    {
+      "composition": "Hempseed-oil-based epoxy and diglycidyl bisphenol A",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "40",
+          "value_numeric": 40.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [27]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "54-75",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [27]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.02-1.29",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transesterification [27]"
+        }
+      ]
+    },
+    {
+      "composition": "Adipic acid and methane diamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "72-86",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, transesterification [26]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "57-75",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transesterification [26]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.9-2.3",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transesterification [26]"
+        }
+      ]
+    },
+    {
+      "composition": "Isosorbide-derived epoxy and 4,4′-methylenedianiline",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "37.3",
+          "value_numeric": 37.3,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "11.37",
+          "value_numeric": 11.37,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "2.36",
+          "value_numeric": 2.36,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        }
+      ]
+    },
+    {
+      "composition": "Isosorbide-derived epoxy and 4,4′-disulfanediyldianiline",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "41.4",
+          "value_numeric": 41.4,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "10.98",
+          "value_numeric": 10.98,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.99",
+          "value_numeric": 1.99,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, disulfide exchange [65]"
+        }
+      ]
+    },
+    {
+      "composition": "EVO—mono-unsaturated fatty acids and 2,2′-dithiodibenzoic acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "17-40",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, disulfide exchange [63]"
+        }
+      ]
+    },
+    {
+      "composition": "EVO—di-unsaturated fatty acids and 2,2′-dithiodibenzoic acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "45-62",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, disulfide exchange [63]"
+        }
+      ]
+    },
+    {
+      "composition": "EVO—tri-unsaturated fatty acids and 2,2′-dithiodibenzoic acid",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "64-91",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, disulfide exchange [63]"
+        }
+      ]
+    },
+    {
+      "composition": "ESO and vanillin",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "27.6",
+          "value_numeric": 27.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [25]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "7.7",
+          "value_numeric": 7.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [25]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.04",
+          "value_numeric": 0.04,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [25]"
+        }
+      ]
+    },
+    {
+      "composition": "Glycerol triglycidyl ether and vanillin",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "70",
+          "value_numeric": 70.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [82]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "62",
+          "value_numeric": 62.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [82]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.62",
+          "value_numeric": 1.62,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [82]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and 4,4′-diaminodiphenylmethane",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "102",
+          "value_numeric": 102.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "80.3",
+          "value_numeric": 80.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "2.89",
+          "value_numeric": 2.89,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and isophorondiamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "99",
+          "value_numeric": 99.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "53.9",
+          "value_numeric": 53.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.56",
+          "value_numeric": 1.56,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and diethyltriamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "66",
+          "value_numeric": 66.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "33.5",
+          "value_numeric": 33.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.39",
+          "value_numeric": 1.39,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [83]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and 1,6-hexylenediamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "83",
+          "value_numeric": 83.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "73.2",
+          "value_numeric": 73.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.96",
+          "value_numeric": 1.96,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and m-xylenediamine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "96",
+          "value_numeric": 96.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "78.3",
+          "value_numeric": 78.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "2.39",
+          "value_numeric": 2.39,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, polyimine exchange [84]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "70.5",
+          "value_numeric": 70.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "after 15 days water immersion, review citation [28]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "2.32",
+          "value_numeric": 2.32,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "after 15 days water immersion, review citation [28]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "6.67",
+          "value_numeric": 6.67,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "after 15 days water immersion, review citation [28]"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "",
+          "value": "16",
+          "value_numeric": 16.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "at Tg + 40 C, review citation [28]"
+        }
+      ]
+    },
+    {
+      "composition": "Castor oil and DL-limonene",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "39",
+          "value_numeric": 39.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 1, vinylogous urethane [42]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "5.5 ± 0.3",
+          "value_numeric": 5.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1 and text, vinylogous urethane [42]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "27.2 ± 1.9",
+          "value_numeric": 27.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "vinylogous urethane [42] (0.027 GPa in Table 1)"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "126 ± 5.5",
+          "value_numeric": 126.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "vinylogous urethane [42]"
+        }
+      ]
+    },
+    {
+      "composition": "β-ketoesters and vegetable-oil-based amine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "15-90",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, vinylogous urethane [10]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "5.12",
+          "value_numeric": 5.12,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, vinylogous urethane [10]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.096",
+          "value_numeric": 0.096,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, vinylogous urethane [10]"
+        }
+      ]
+    },
+    {
+      "composition": "Methyloleate epoxy and tris(2-aminoethyl)amine",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "7-21",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 1, transamidation [81]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "1.5",
+          "value_numeric": 1.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 1, transamidation [81]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "0.017",
+          "value_numeric": 0.017,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 1, transamidation [81]"
+        }
+      ]
+    },
+    {
+      "composition": "Starch acetoacetate (SAA)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "109-140",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "depending on degree of substitution [44]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "15.5",
+          "value_numeric": 15.5,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "maximum value, SAA film [44]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "30",
+          "value_numeric": 30.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "maximum value, SAA film [44]"
+        }
+      ]
+    },
+    {
+      "composition": "Epoxidized fractionated lignin and sebacic acid (LEVs)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "40.4-66.8",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "depending on phenolic hydroxyl content [54]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "39.82",
+          "value_numeric": 39.82,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "highest value among fractionated LEVs [54]"
+        },
+        {
+          "property_name": "self-healing efficiency",
+          "property_symbol": "",
+          "value": "96.57",
+          "value_numeric": 96.57,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "self-repairing efficiency [54]"
+        },
+        {
+          "property_name": "reprocessing efficiency",
+          "property_symbol": "",
+          "value": "31.02",
+          "value_numeric": 31.02,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "higher molecular weight fractionated lignin [54]"
+        }
+      ]
+    },
+    {
+      "composition": "Softwood kraft lignin (SKL) and poly(ethylene glycol) divinyl ether (PDV) (28 wt.% lignin)",
+      "properties": [
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "dynamic acetal covalent network"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "3.3",
+          "value_numeric": 3.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "28 wt.% lignin"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "35",
+          "value_numeric": 35.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "28 wt.% lignin"
+        }
+      ]
+    },
+    {
+      "composition": "Softwood kraft lignin (SKL) and poly(ethylene glycol) divinyl ether (PDV) (50 wt.% lignin)",
+      "properties": [
+        {
+          "property_name": "gel content",
+          "property_symbol": "",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "dynamic acetal covalent network"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "50.9",
+          "value_numeric": 50.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "50 wt.% lignin"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "1.0",
+          "value_numeric": 1.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "50 wt.% lignin"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "",
+          "value": "6.0",
+          "value_numeric": 6.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "aluminium substrate"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": "",
+          "value": "2.6",
+          "value_numeric": 2.6,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "wood substrate"
+        }
+      ]
+    },
+    {
+      "composition": "Epoxy natural rubber (ENR) and dodecanedioic acid vitrimer",
+      "properties": [
+        {
+          "property_name": "reprocessing mechanical retention",
+          "property_symbol": "",
+          "value": "88",
+          "value_numeric": 88.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "after 3 grinding/hot-pressing cycles at 200 C, 15 MPa, 20 min [58]"
+        },
+        {
+          "property_name": "shape fixing ratio",
+          "property_symbol": "",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "review citation [58]"
+        },
+        {
+          "property_name": "shape recovery efficiency",
+          "property_symbol": "",
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "review citation [58]"
+        }
+      ]
+    },
+    {
+      "composition": "Hexasubstituted cyclotriphosphazene-vanillin and 1,2-bis(2-aminoethoxy)ethane polyimine vitrimer",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "57.32",
+          "value_numeric": 57.32,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "review citation [66]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "9.73",
+          "value_numeric": 9.73,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "review citation [66]"
+        }
+      ]
+    },
+    {
+      "composition": "Hexasubstituted cyclotriphosphazene-vanillin and ethylenediamine polyimine vitrimer",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "119.37",
+          "value_numeric": 119.37,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "review citation [66]"
+        }
+      ]
+    },
+    {
+      "composition": "Cu2+-incorporated polyimine vitrimer (0.5 mol% Cu2+)",
+      "properties": [
+        {
+          "property_name": "initial creep temperature",
+          "property_symbol": "",
+          "value": "60",
+          "value_numeric": 60.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "0.5 mol% Cu2+ [32]"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "52.3",
+          "value_numeric": 52.3,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "stress relaxation, 0.5 mol% Cu2+ [32]"
+        }
+      ]
+    },
+    {
+      "composition": "Cu2+-incorporated polyimine vitrimer (5 mol% Cu2+)",
+      "properties": [
+        {
+          "property_name": "initial creep temperature",
+          "property_symbol": "",
+          "value": "100",
+          "value_numeric": 100.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "5 mol% Cu2+ [32]"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "67.7",
+          "value_numeric": 67.7,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "stress relaxation, 5 mol% Cu2+ [32]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin and m-xylenediamine dimer polyimine vitrimer",
+      "properties": [
+        {
+          "property_name": "mass loss at 300 C",
+          "property_symbol": "",
+          "value": "6.3",
+          "value_numeric": 6.3,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "TGA at 300 C [68]"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "",
+          "value": "260",
+          "value_numeric": 260.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "at 70 C [68]"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "",
+          "value": "22",
+          "value_numeric": 22.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "at 100 C [68]"
+        }
+      ]
+    },
+    {
+      "composition": "1,4-butanediol and bis(6-membered cyclic carbonate) polycarbonate vitrimer",
+      "properties": [
+        {
+          "property_name": "reprocessing mechanical recovery",
+          "property_symbol": "",
+          "value": "71-133",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "recovery of tensile strength and storage modulus [16]"
+        },
+        {
+          "property_name": "precursor recovery",
+          "property_symbol": "",
+          "value": "80",
+          "value_numeric": 80.0,
+          "value_type": "exact",
+          "unit": "wt.%",
+          "measurement_condition": "acidic hydrolysis and decarboxylation [16]"
+        }
+      ]
+    },
+    {
+      "composition": "Poly(vinylogous urethane) vitrimer",
+      "properties": [
+        {
+          "property_name": "storage modulus",
+          "property_symbol": "",
+          "value": "2.4",
+          "value_numeric": 2.4,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "review citation [79]"
+        },
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": ">80",
+          "value_numeric": 80.0,
+          "value_type": "lower_bound",
+          "unit": "C",
+          "measurement_condition": "review citation [79]"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "",
+          "value": "85",
+          "value_numeric": 85.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "at 170 C [79]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "5.5-7.5",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "after up to 4 recycling cycles [79]"
+        }
+      ]
+    },
+    {
+      "composition": "Epoxidized soybean oil & vanillin & 4-aminophenol (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "27.6",
+          "value_numeric": 27.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [25]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "145.4 ± 17.13",
+          "value_numeric": 145.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [25]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "1.18 ± 0.14",
+          "value_numeric": 1.18,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [25]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin & 4-aminophenol & glycerol triglycidyl ether (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "70",
+          "value_numeric": 70.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [82]"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "257",
+          "value_numeric": 257.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [82]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "449 ± 12",
+          "value_numeric": 449.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [82]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "12.9 ± 0.9",
+          "value_numeric": 12.9,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [82]"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": "",
+          "value": "4.6",
+          "value_numeric": 4.6,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "bio-based vitrimer CFRC [82]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin & methylcyclohexane-diamine (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": ">131",
+          "value_numeric": 131.0,
+          "value_type": "lower_bound",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [3]"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "267-284",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [3]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": ">=82",
+          "value_numeric": 82.0,
+          "value_type": "lower_bound",
+          "unit": "MPa",
+          "measurement_condition": "epoxy vitrimer matrix [3]"
+        },
+        {
+          "property_name": "flexural strength",
+          "property_symbol": "",
+          "value": "1028",
+          "value_numeric": 1028.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "CFRC from uncured prepregs [3]"
+        },
+        {
+          "property_name": "flexural modulus",
+          "property_symbol": "",
+          "value": "56",
+          "value_numeric": 56.0,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "CFRC from uncured prepregs [3]"
+        },
+        {
+          "property_name": "flexural strength",
+          "property_symbol": "",
+          "value": "490",
+          "value_numeric": 490.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "CFRC from fully cured prepregs (>490 MPa in Table 2) [3]"
+        },
+        {
+          "property_name": "flexural modulus",
+          "property_symbol": "",
+          "value": "34",
+          "value_numeric": 34.0,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "CFRC from fully cured prepregs (>34 GPa in Table 2) [3]"
+        },
+        {
+          "property_name": "strength recovery",
+          "property_symbol": "",
+          "value": "92",
+          "value_numeric": 92.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "repaired CFRC from cured prepregs [3]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin-based polyimine two-layer CFRC",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "505.4",
+          "value_numeric": 505.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "two-layer CFRC [83]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "5.52",
+          "value_numeric": 5.52,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "two-layer CFRC [83]"
+        }
+      ]
+    },
+    {
+      "composition": "Vanillin & phosphonitrilic chloride trimer & 4,4-diaminodiphenyl methane (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "129",
+          "value_numeric": 129.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "215",
+          "value_numeric": 215.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "461 ± 21",
+          "value_numeric": 461.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "47.3 ± 2",
+          "value_numeric": 47.3,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "flexural strength",
+          "property_symbol": "",
+          "value": "455 ± 14",
+          "value_numeric": 455.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "flexural modulus",
+          "property_symbol": "",
+          "value": "54.2 ± 4",
+          "value_numeric": 54.2,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [85]"
+        },
+        {
+          "property_name": "reprocessing flexural strength retention",
+          "property_symbol": "",
+          "value": "~70",
+          "value_numeric": 70.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "after 1st reprocessing cycle [85]"
+        },
+        {
+          "property_name": "reprocessing flexural strength retention",
+          "property_symbol": "",
+          "value": "~58",
+          "value_numeric": 58.0,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "after 2nd reprocessing cycle [85]"
+        }
+      ]
+    },
+    {
+      "composition": "Hyperbranched polyesters (HBP) & rosin-derived fumaropimaric acid & glycerol triglycidyl ether (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "75.6-90.5",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [88]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "585 ± 35",
+          "value_numeric": 585.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, with 15 wt.% HBP in vitrimer system [88]"
+        }
+      ]
+    },
+    {
+      "composition": "5-hydroxymethylfurfural (HMF) & 1,3-diaminoguanidine monohydrochloride (GAN) & furan-based curing agent (DIFFA) (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "234.1",
+          "value_numeric": 234.1,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [86]"
+        },
+        {
+          "property_name": "limiting oxygen index",
+          "property_symbol": "LOI",
+          "value": "40",
+          "value_numeric": 40.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "UL-94 V-0 flame retardancy [86]"
+        }
+      ]
+    },
+    {
+      "composition": "Itaconic acid & maleic anhydride & glycerine (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "49-56",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [87]"
+        },
+        {
+          "property_name": "Td5%",
+          "property_symbol": "Td5%",
+          "value": "285",
+          "value_numeric": 285.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [87]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "417 ± 26",
+          "value_numeric": 417.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [87]"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": "",
+          "value": "31.3 ± 1.8",
+          "value_numeric": 31.3,
+          "value_type": "exact",
+          "unit": "GPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [87]"
+        },
+        {
+          "property_name": "recovered CF monofilament tensile strength retention",
+          "property_symbol": "",
+          "value": "98",
+          "value_numeric": 98.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "1st recovery in NaOH [87]"
+        },
+        {
+          "property_name": "recovered CF monofilament tensile strength retention",
+          "property_symbol": "",
+          "value": "97",
+          "value_numeric": 97.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "2nd recovery in NaOH [87]"
+        },
+        {
+          "property_name": "recovered CF monofilament tensile strength retention",
+          "property_symbol": "",
+          "value": "94",
+          "value_numeric": 94.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "3rd recovery in NaOH [87]"
+        }
+      ]
+    },
+    {
+      "composition": "Adipic acid & epoxidized menthane diamine (CFRC)",
+      "properties": [
+        {
+          "property_name": "Tg",
+          "property_symbol": "Tg",
+          "value": "72.1-86.4",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [26]"
+        },
+        {
+          "property_name": "Td10%",
+          "property_symbol": "Td10%",
+          "value": "282",
+          "value_numeric": 282.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [26]"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "465",
+          "value_numeric": 465.0,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "Table 2, bio-based vitrimer CFRC [26]"
+        }
+      ]
+    }
+  ]
+}

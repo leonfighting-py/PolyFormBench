@@ -1,0 +1,782 @@
+{
+  "metadata": {
+    "doi": "10.1021/acsomega.8b02923",
+    "title": "Self-Healing Mechanism of Microcracks on Waterborne Polyurethane with Tunable Disulfide Bond Contents",
+    "year": 2019
+  },
+  "samples": [
+    {
+      "sample_id": "WPU-5",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-20.90",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "58.09",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "47.14",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "42.30",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "30.90",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "11.96",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "27.96",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "7.69",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "193.80",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-6",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.08,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.12,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-20.87",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "56.44",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "72.84",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "74.61",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "67.31",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "71.18",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "64.79",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "71.21",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "152.80",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-7",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.06,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.14,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-18.77",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "54.98",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "93.41",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "90.60",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "89.82",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "82.25",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "88.75",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "83.32",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "134.78",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-8",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.04,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.16,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DSC, soft segment)",
+          "value": "-33.0",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-18.18",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "53.77",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "100.00",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "100.00",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "100.00",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "103.94",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "94.56",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "97.14",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "122.67",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-9",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.02,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.18,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-22.02",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "53.46",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "89.61",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "96.98",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "97.92",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "101.04",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "57.61",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "57.93",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "144.54",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-10",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.2,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg1 (DMA, soft segment)",
+          "value": "-22.14",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg2 (DMA, hard segment)",
+          "value": "59.33",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "98.95",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "94.45",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "91.76",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "92.56",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "88.27",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "87.44",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "activation energy (cohesive healing)",
+          "value": "156.47",
+          "unit": "kJ/mol",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-L",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PPG-2000",
+          "smiles": null,
+          "amount": 0.6,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2-hydroxyethyl disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.2,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "sample_id": "WPU-C",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PPG-1000",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-bis(hydroxymethyl)propionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "1,4-butanediol (BDO)",
+          "smiles": "OCCCCO",
+          "amount": 0.2,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.224,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "ethylenediamine (EDA)",
+          "smiles": "NCCN",
+          "amount": 0.166,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "healing efficiency (stress)",
+          "value": "84.36",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "71.14",
+          "unit": "%",
+          "condition": "healed at 70 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "66.65",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "64.67",
+          "unit": "%",
+          "condition": "healed at 75 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "69.90",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        },
+        {
+          "name": "healing efficiency (strain)",
+          "value": "63.66",
+          "unit": "%",
+          "condition": "healed at 80 C for 20 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-10/WPU-L",
+      "sample_type": "blend",
+      "monomers": [
+        {
+          "name": "WPU-10",
+          "smiles": null,
+          "amount": 50.0,
+          "unit": "wt_pct"
+        },
+        {
+          "name": "WPU-L",
+          "smiles": null,
+          "amount": 50.0,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "activation energy (disulfide exchange)",
+          "value": "20.42",
+          "unit": "kJ/mol",
+          "condition": "heated at 65 to 80 C for up to 60 h"
+        }
+      ]
+    }
+  ]
+}

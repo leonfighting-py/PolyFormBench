@@ -179,3 +179,33 @@
   - Tier distribution: 7 `L1_text_table`, 12 `L2_cross_si`, 2 `L3_multimodal_scheme_chart`, 4 `L4_ood_trap` (+ 5 same-paper mixed neat+OOD composite/ionogel papers).
   - All 25 human audit sign-off sheets generated under `data/gold/audit_sheets/`.
 - **Verification:** `pytest -v` passed **11/11 tests in 6.05s**; `YouZhengwei-Lab` confirmed clean.
+
+---
+
+## Entry 012 — M4 Cross-Pipeline Benchmarking Study & Deterministic Verifier Ablation (25 OA Papers × 5 Blind Arms)
+- **Timestamp (UTC):** 2026-12-29T20:20Z
+- **Frozen Primary-Text Corpus & Runner Infrastructure Added:**
+  - `scripts/fetch_pmc_corpus.py`: Downloads NCBI PMC E-utilities JATS XML (`efetch.fcgi?db=pmc&id=<PMCID>`) and renders clean table-preserving GFM Markdown into `data/papers/<PMCID>.md` (25/25 frozen primary-text papers downloaded, 23 KB–130 KB each, references omitted).
+  - `src/polyformbench/prompts.py`: Faithful upstream schema prompts for `knowmat2` (`CompositionList`), `lematsynth` (`{material, synthesis, performance}`), `polyreader` (`ExtractionResult`), and `native` (`PaperExtraction`).
+  - `scripts/run_baseline_llm.py`: Reusable OpenAI-compatible external-API runner supporting all 4 schemas plus `--verify-loop` (for future external GPT/Gemini/Claude/DeepSeek replication).
+  - `scripts/build_leaderboard.py`: Aggregates multiple `run_eval.py` output directories into unified Markdown (`LEADERBOARD.md`) and CSV (`leaderboard.csv`) leaderboards with per-tier breakdowns and verifier error taxonomies.
+- **Strict Blind Evaluation Protocol (5 Arms, Identical Frozen Inputs & Identical LLM Backbone):**
+  - Because no external LLM API keys are set in the VM, all 5 arms were executed using isolated fresh-context blind subagents (`Antigravity Blind Subagent`) holding the LLM backbone strictly constant to isolate pipeline/schema/verification transferability without model confounding.
+  - Every blind extractor and repair subagent was strictly restricted to reading ONLY `data/papers/<PMCID>.md` (plus `src/polyformbench/schema.py` for `native`, and its own deterministic `V01`–`V14` error manifest `results/m4_v0.3/verifier_feedback_manifest.json` for `native_verified`) — NEVER `data/gold/`, `data/registry/`, `tests/`, `AUDIT_LOG.md`, or `src/polyformbench/verifier.py`.
+  - **Operational Lesson Logged:** Launching 20 concurrent blind subagents initially triggered `resource_exhausted: Individual quota reached` (with 80/100 paper JSONs saved cleanly beforehand); throttling waves to `<= 4` concurrent subagents eliminated quota failures completely.
+  - **Zero Adapter Crashes:** All `125` blind prediction files (`25 × 5`) under `results/m4_v0.3/preds/` parsed cleanly through their respective adapters (`KnowMat2Adapter`, `LeMatSynthAdapter`, `PolyReaderAdapter`, `NativePolyFormAdapter`) and frozen `evaluator.py` + `verifier.py`.
+- **Official Frozen M4 Leaderboard (`results/m4_v0.3/LEADERBOARD.md`, macro-averaged across 25 papers):**
+  1. **PolyFormBench Native (+ V01–V14 Verifier Loop):** `Form F1=0.9671`, `Comp F1=0.7725`, `Lineage F1=0.8628`, `Meas F1=0.9037`, `OOD Acc=0.9883`, `SVR=1.0000` (`0` hard errors), **`Composite=0.8867`**
+  2. **PolyFormBench Native (Single-Pass):** `Form F1=0.9671`, `Comp F1=0.7698`, `Lineage F1=0.8628`, `Meas F1=0.9037`, `OOD Acc=0.9883`, `SVR=0.8150` (`35` hard errors), **`Composite=0.8583`**
+  3. **PolyReader (`ExtractionResult`):** `Form F1=0.8851`, `Comp F1=0.6693`, `Lineage F1=0.7301`, `Meas F1=0.6867`, `OOD Acc=0.8658`, `SVR=0.9463` (`7` hard errors), **`Composite=0.7597`**
+  4. **LeMat-Synth (`Material-Synthesis`):** `Form F1=0.8729`, `Comp F1=0.3432`, `Lineage F1=0.7208`, `Meas F1=0.5694`, `OOD Acc=0.8864`, `SVR=0.9013` (`17` hard errors), **`Composite=0.6385`**
+  5. **KnowMat2 (`CompositionList`):** `Form F1=0.7142`, `Comp F1=0.0000`, `Lineage F1=0.6324`, `Meas F1=0.6118`, `OOD Acc=0.8043`, `SVR=0.9881` (`4` hard errors), **`Composite=0.5348`**
+- **Causal Verifier Self-Correction Attribution (`native_single` → `native_verified`):**
+  - 20/25 `native_single` papers passed with 0 hard errors (copied verbatim to `native_verified/`); 5/25 papers triggered 35 hard errors (`V04`×8 on `PMC12786329`, `V06`×7 on `PMC6648753`, `V05`×6 on `PMC7240400`, `V02_RADICAL`×6 on `PMC9639449`, `V02_DISCONNECTED`×8 on `PMC9969235`).
+  - 1 blind repair iteration cleared **35/35 hard errors** with zero regression on any metric and a **true ground-truth accuracy gain on `PMC12786329` (`Comp F1: 0.3846 → 0.4500`, `+0.0654`; `Composite: 0.6120 → 0.7784`)** where `V04` prompted blind recovery of the omitted acetoacetate precursor `AAEM`.
+- **Deep Diagnostic Findings Recorded in `results/m4_v0.3/M4_ANALYSIS.md`:**
+  - *Vacuous Validity Paradox:* `KnowMat2` reaches `SVR=0.9881` only because it omits chemical components (`Comp F1=0.0000`), bypassing `V01`–`V06`.
+  - *Domain-Boundary OOD Traps:* `LeMat-Synth` and `PolyReader` reject review traps (`PMC13763815`, `PMC11054932`), while **all 3 external pipelines fail 2/2 domain-boundary traps** (`PMC7910491` nanocomposite & `PMC13299447` hydrogel, `0.13–0.15`); `PolyFormBench Native` scores `1.000` on all 4 `L4_ood_trap` papers.
+  - *Post-hoc Diagnostic Ablation (Backbone-Only `Comp F1`, official v0.3 Leaderboard unchanged):* Excluding `solvent`/`catalyst` raises `Native (+ Verifier)` `Comp F1` from `0.7725 → 0.8766` (`+0.1041`, `Composite: 0.9127`) while lowering `PolyReader` (`0.6693 → 0.6557`), explaining the slight `L2_cross_si` sub-tier reversal and motivating dual Backbone/Auxiliary F1 + role-scoped salt `V02` rules in v0.4.
+- **Verification:** `pytest -v` passed **11/11 tests in 6.34s**; `YouZhengwei-Lab` confirmed untouched.
+

@@ -1,0 +1,381 @@
+{
+  "metadata": {
+    "doi": "10.3390/polym13172936",
+    "title": "Preparation and Properties of Self-Healing Waterborne Polyurethane Based on Dynamic Disulfide Bond",
+    "year": 2021
+  },
+  "samples": [
+    {
+      "sample_id": "WPU1",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "hexamethylene diisocyanate (HDI)",
+          "smiles": "O=C=NCCCCCCN=C=O",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG-1000",
+          "smiles": null,
+          "amount": 0.55,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "bis(2-hydroxyethyl) disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Td5%",
+          "value": "256",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10%",
+          "value": "273",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50%",
+          "value": "361",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "13.75",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "820.01",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "3.85",
+          "unit": "MPa",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "71.67",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "28.00",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "3.99",
+          "unit": "MPa",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "151.12",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "29.02",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "3.26",
+          "unit": "MPa",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "23.9",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "23.70",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "hexamethylene diisocyanate (HDI)",
+          "smiles": "O=C=NCCCCCCN=C=O",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG-1000",
+          "smiles": null,
+          "amount": 0.83,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "bis(2-hydroxyethyl) disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.83,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Td5%",
+          "value": "264",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10%",
+          "value": "278",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50%",
+          "value": "377",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "2.85",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1427.78",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "2.43",
+          "unit": "MPa",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1213.34",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "85.26",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "2.74",
+          "unit": "MPa",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1365.01",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "96.14",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "2.40",
+          "unit": "MPa",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1235.01",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "84.21",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "3.39",
+          "unit": "MPa",
+          "condition": "reprocessed by hot-pressing at 130 C for 20 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU3",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "hexamethylene diisocyanate (HDI)",
+          "smiles": "O=C=NCCCCCCN=C=O",
+          "amount": 3.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "PTMG-1000",
+          "smiles": null,
+          "amount": 1.1,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "2,2-dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "bis(2-hydroxyethyl) disulfide (HEDS)",
+          "smiles": "OCCSSCCO",
+          "amount": 0.55,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "triethylamine (TEA)",
+          "smiles": "CCN(CC)CC",
+          "amount": 0.85,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Td5%",
+          "value": "270",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td10%",
+          "value": "290",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Td50%",
+          "value": "382",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.84",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "2053.08",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.64",
+          "unit": "MPa",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1719.64",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "89.13",
+          "unit": "%",
+          "condition": "70 C, 2 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.79",
+          "unit": "MPa",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1880.01",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "97.28",
+          "unit": "%",
+          "condition": "70 C, 4 h"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.58",
+          "unit": "MPa",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1671.88",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "85.86",
+          "unit": "%",
+          "condition": "25 C, 24 h"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "material": "PHD",
+    "synthesis": {
+      "target_compound": "PHD",
+      "starting_materials": [
+        {"name": "PTMEG2000", "amount": 4.0, "unit": "g"},
+        {"name": "HMDI", "amount": 1.2, "unit": "g"},
+        {"name": "DEA", "amount": 0.14, "unit": "g"},
+        {"name": "DBTDL", "amount": 0.02, "unit": "g"}
+      ],
+      "steps": [
+        "Heat 4 g PTMEG2000 at 120 °C under stirring for 2 h to remove residual moisture.",
+        "Cool to 80 °C under N2, sequentially add 4 mL DMF, 0.02 g DBTDL, and 1.2 g HMDI, and stir at 80 °C for 1 h.",
+        "Reduce temperature to 70 °C, add 0.14 g DEA pre-dissolved in 10 mL DMF, and react at 70 °C for 1 h.",
+        "Pour solution into silicone mold, vacuum-degas at room temperature, cure at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 31.4, "unit": "MPa", "condition": "pristine"},
+      {"name": "tensile toughness", "value": 273.5, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "optical transmittance (650 nm)", "value": 90.2, "unit": "%", "condition": "pristine"},
+      {"name": "first-cycle rebound efficiency", "value": 85.0, "unit": "%", "condition": "cyclic loading-unloading at 500% strain"},
+      {"name": "fracture energy", "value": 103.1, "unit": "kJ/m^2", "condition": "pristine"},
+      {"name": "puncture energy", "value": 381.6, "unit": "mJ", "condition": "pristine"},
+      {"name": "maximum decomposition temperature", "value": 414.8, "unit": "C", "condition": "pristine"},
+      {"name": "Tg", "value": -56.4, "unit": "C", "condition": "pristine"},
+      {"name": "flow temperature (Tf)", "value": 162.7, "unit": "C", "condition": "pristine"},
+      {"name": "activation energy (Ea)", "value": 157.8, "unit": "kJ/mol", "condition": "stress relaxation (110-140 °C)"},
+      {"name": "relaxation time", "value": 398.0, "unit": "s", "condition": "110 °C"},
+      {"name": "relaxation time", "value": 10.2, "unit": "s", "condition": "140 °C"}
+    ]
+  },
+  {
+    "material": "PHP",
+    "synthesis": {
+      "target_compound": "PHP",
+      "starting_materials": [
+        {"name": "PTMEG2000", "amount": 4.0, "unit": "g"},
+        {"name": "HMDI", "amount": 1.2, "unit": "g"},
+        {"name": "PDO", "amount": 0.208, "unit": "g"},
+        {"name": "DBTDL", "amount": 0.02, "unit": "g"}
+      ],
+      "steps": [
+        "Heat 4 g PTMEG2000 at 120 °C under stirring for 2 h to remove moisture.",
+        "Cool to 80 °C under N2, sequentially add 4 mL DMF, 0.02 g DBTDL, and 1.2 g HMDI, and stir at 80 °C for 1 h.",
+        "Lower temperature to 70 °C, add 0.208 g PDO dissolved in 10 mL DMF, and react at 70 °C for 1 h.",
+        "Cast into silicone mold, vacuum-degas at room temperature, cure at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PHT",
+    "synthesis": {
+      "target_compound": "PHT",
+      "starting_materials": [
+        {"name": "PTMEG2000", "amount": 4.0, "unit": "g"},
+        {"name": "HMDI", "amount": 1.2, "unit": "g"},
+        {"name": "TEA", "amount": 0.199, "unit": "g"},
+        {"name": "DBTDL", "amount": 0.02, "unit": "g"}
+      ],
+      "steps": [
+        "Heat 4 g PTMEG2000 at 120 °C under stirring for 2 h to remove moisture.",
+        "Cool to 80 °C under N2, sequentially add 4 mL DMF, 0.02 g DBTDL, and 1.2 g HMDI, and stir at 80 °C for 1 h.",
+        "Lower temperature to 70 °C, add 0.199 g TEA dissolved in 10 mL DMF, and react at 70 °C for 1 h.",
+        "Cast into silicone mold, vacuum-degas at room temperature, cure at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PHD-HA",
+    "synthesis": {
+      "target_compound": "PHD-HA",
+      "starting_materials": [
+        {"name": "PHD", "amount": 0.5, "unit": "g"},
+        {"name": "HA", "amount": 0.02, "unit": "g"}
+      ],
+      "steps": [
+        "Immerse 0.5 g PHD in DCM solution containing 20 mg HA and dry at room temperature to remove solvent.",
+        "Hot-press at 120 °C under 10 MPa for 2 h (or extrude with feed inlet at 60 °C and barrel at 150 °C; alternatively dissolve 0.3 g PHD in 10 mL 0.1 M HA in DMF with heating and evaporate solvent) to obtain decrosslinked PHD-HA."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 24.7, "unit": "MPa", "condition": "solvent decrosslinked in 0.1 M HA/DMF"},
+      {"name": "tensile toughness", "value": 209.8, "unit": "MJ/m^3", "condition": "solvent decrosslinked in 0.1 M HA/DMF"},
+      {"name": "tensile strength", "value": 23.7, "unit": "MPa", "condition": "hot-pressed decrosslinked at 120 °C, 10 MPa for 2 h"},
+      {"name": "tensile toughness", "value": 201.1, "unit": "MJ/m^3", "condition": "hot-pressed decrosslinked at 120 °C, 10 MPa for 2 h"},
+      {"name": "Tg", "value": -50.2, "unit": "C", "condition": "hot-pressed decrosslinked at 120 °C, 10 MPa for 2 h"},
+      {"name": "flow temperature (Tf)", "value": 103.7, "unit": "C", "condition": "hot-pressed decrosslinked at 120 °C, 10 MPa for 2 h"}
+    ]
+  },
+  {
+    "material": "PHD-HDA",
+    "synthesis": {
+      "target_compound": "PHD-HDA",
+      "starting_materials": [
+        {"name": "PHD", "amount": 0.5, "unit": "g"},
+        {"name": "HDA", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Blend PHD with HDA and hot-press at 120 °C under 10 MPa for 2 h following the PHD-HA hot-pressing decrosslinking procedure."
+      ]
+    },
+    "performance": [
+      {"name": "Tg", "value": -47.1, "unit": "C", "condition": "hot-pressed decrosslinked"}
+    ]
+  },
+  {
+    "material": "PHD-HA/GF",
+    "synthesis": {
+      "target_compound": "PHD-HA/GF",
+      "starting_materials": [
+        {"name": "PHD-HA", "amount": 1.0, "unit": "g"},
+        {"name": "GF", "amount": 2.3, "unit": "g"}
+      ],
+      "steps": [
+        "Dissolve 1 g PHD-HA in 15 mL DMF at 80 °C for 2 h.",
+        "Brush solution uniformly onto 2.3 g acetone/ethanol-pretreated GF fabric (30 wt% elastomer content).",
+        "Vacuum-degas at room temperature, heat at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "fracture stress", "value": 355.1, "unit": "MPa", "condition": "pristine"},
+      {"name": "tensile toughness", "value": 63.8, "unit": "MJ/m^3", "condition": "pristine"},
+      {"name": "impact strength", "value": 2.6, "unit": "MJ/m^2", "condition": "pristine"}
+    ]
+  },
+  {
+    "material": "PHD-HA/CNT5%",
+    "synthesis": {
+      "target_compound": "PHD-HA/CNT5%",
+      "starting_materials": [
+        {"name": "PHD-HA", "amount": 1.0, "unit": "g"},
+        {"name": "CNTs", "amount": 0.05, "unit": "g"}
+      ],
+      "steps": [
+        "Dissolve 1 g PHD-HA in 15 mL DMF at 80 °C for 2 h and add 0.05 g CNTs (5 wt%).",
+        "Sonicate for 6 h and stir at room temperature for 12 h.",
+        "Pour into silicone mold, vacuum-degas at room temperature, heat at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PHD-HA/CNT10%",
+    "synthesis": {
+      "target_compound": "PHD-HA/CNT10%",
+      "starting_materials": [
+        {"name": "PHD-HA", "amount": 1.0, "unit": "g"},
+        {"name": "CNTs", "amount": 0.1, "unit": "g"}
+      ],
+      "steps": [
+        "Dissolve 1 g PHD-HA in 15 mL DMF at 80 °C for 2 h and add 0.1 g CNTs (10 wt%).",
+        "Sonicate for 6 h and stir at room temperature for 12 h.",
+        "Pour into silicone mold, vacuum-degas at room temperature, heat at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": []
+  },
+  {
+    "material": "PHD-HA/CNT15%",
+    "synthesis": {
+      "target_compound": "PHD-HA/CNT15%",
+      "starting_materials": [
+        {"name": "PHD-HA", "amount": 1.0, "unit": "g"},
+        {"name": "CNTs", "amount": 0.15, "unit": "g"}
+      ],
+      "steps": [
+        "Dissolve 1 g PHD-HA in 15 mL DMF at 80 °C for 2 h and add 0.15 g CNTs (15 wt%).",
+        "Sonicate for 6 h and stir at room temperature for 12 h.",
+        "Pour into silicone mold, vacuum-degas at room temperature, heat at 60 °C for 12 h, and dry at 80 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "EMI shielding effectiveness", "value": 28.1, "unit": "dB", "condition": "pristine (2-18 GHz)"}
+    ]
+  }
+]

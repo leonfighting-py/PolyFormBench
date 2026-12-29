@@ -1,0 +1,317 @@
+{
+  "compositions": [
+    {
+      "composition": "PHD",
+      "properties": [
+        {
+          "property_name": "optical transmittance",
+          "property_symbol": "",
+          "value": "90.2",
+          "value_numeric": 90.2,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "at 650 nm"
+        },
+        {
+          "property_name": "phase separation long period",
+          "property_symbol": "L",
+          "value": "9.8",
+          "value_numeric": 9.8,
+          "value_type": "exact",
+          "unit": "nm",
+          "measurement_condition": "SAXS"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "31.4",
+          "value_numeric": 31.4,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, uniaxial tensile test at 100 mm/min"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "273.5",
+          "value_numeric": 273.5,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "pristine, uniaxial tensile test at 100 mm/min"
+        },
+        {
+          "property_name": "rebound efficiency",
+          "property_symbol": "",
+          "value": "85",
+          "value_numeric": 85.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "first-cycle rebound efficiency at 500% strain, 50 mm/min"
+        },
+        {
+          "property_name": "fracture energy",
+          "property_symbol": "",
+          "value": "103.1",
+          "value_numeric": 103.1,
+          "value_type": "exact",
+          "unit": "kJ/m^2",
+          "measurement_condition": "single-edge notched tensile test at 50 mm/min, Greensmith method"
+        },
+        {
+          "property_name": "puncture energy",
+          "property_symbol": "",
+          "value": "381.6",
+          "value_numeric": 381.6,
+          "value_type": "exact",
+          "unit": "mJ",
+          "measurement_condition": "puncture test at 10 mm/min"
+        },
+        {
+          "property_name": "crosslinking density",
+          "property_symbol": "Ve",
+          "value": "2.1",
+          "value_numeric": 2.1,
+          "value_type": "exact",
+          "unit": "kmol/m^3",
+          "measurement_condition": "DMA, rubber elasticity theory"
+        },
+        {
+          "property_name": "maximum decomposition temperature",
+          "property_symbol": "Tmax",
+          "value": "414.8",
+          "value_numeric": 414.8,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA at 10 C/min"
+        },
+        {
+          "property_name": "solvent mass retention",
+          "property_symbol": "",
+          "value": ">92",
+          "value_numeric": 92.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "after 24 h immersion in various solvents"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "τ*",
+          "value": "398",
+          "value_numeric": 398.0,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "stress relaxation at 110 C"
+        },
+        {
+          "property_name": "stress relaxation time",
+          "property_symbol": "τ*",
+          "value": "10.2",
+          "value_numeric": 10.2,
+          "value_type": "exact",
+          "unit": "s",
+          "measurement_condition": "stress relaxation at 140 C"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "157.8",
+          "value_numeric": 157.8,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius fitting of stress relaxation (110-140 C)"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-56.4",
+          "value_numeric": -56.4,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "pristine, thermal analysis"
+        },
+        {
+          "property_name": "flow temperature",
+          "property_symbol": "Tf",
+          "value": "162.7",
+          "value_numeric": 162.7,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "pristine, rheology"
+        }
+      ]
+    },
+    {
+      "composition": "PHD-HA",
+      "properties": [
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "28.4",
+          "value_numeric": 28.4,
+          "value_type": "exact",
+          "unit": "kg/mol",
+          "measurement_condition": "solvent-reprocessed (0.1 M HA in DMF), GPC in THF"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "2.8",
+          "value_numeric": 2.8,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "solvent-reprocessed (0.1 M HA in DMF), GPC in THF"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "24.7",
+          "value_numeric": 24.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "solvent-reprocessed (0.1 M HA in DMF)"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "209.8",
+          "value_numeric": 209.8,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "solvent-reprocessed (0.1 M HA in DMF)"
+        },
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "34.8",
+          "value_numeric": 34.8,
+          "value_type": "exact",
+          "unit": "kg/mol",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h, GPC in THF"
+        },
+        {
+          "property_name": "polydispersity index",
+          "property_symbol": "PDI",
+          "value": "3.3",
+          "value_numeric": 3.3,
+          "value_type": "exact",
+          "unit": "",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h, GPC in THF"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-50.2",
+          "value_numeric": -50.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "property_name": "flow temperature",
+          "property_symbol": "Tf",
+          "value": "103.7",
+          "value_numeric": 103.7,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "23.7",
+          "value_numeric": 23.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "201.1",
+          "value_numeric": 201.1,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "hot-pressed at 120 C, 10 MPa for 2 h"
+        }
+      ]
+    },
+    {
+      "composition": "PHD-HDA",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-47.1",
+          "value_numeric": -47.1,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "hot-press decrosslinked with 1,6-hexanediamine"
+        },
+        {
+          "property_name": "number-average molecular weight",
+          "property_symbol": "Mn",
+          "value": "68.3",
+          "value_numeric": 68.3,
+          "value_type": "exact",
+          "unit": "kg/mol",
+          "measurement_condition": "hot-press decrosslinked with 1,6-hexanediamine, GPC in THF"
+        }
+      ]
+    },
+    {
+      "composition": "PHD-HA/GF",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": "",
+          "value": "355.1",
+          "value_numeric": 355.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "30 wt% PHD-HA coated on glass fiber fabric"
+        },
+        {
+          "property_name": "toughness",
+          "property_symbol": "",
+          "value": "63.8",
+          "value_numeric": 63.8,
+          "value_type": "exact",
+          "unit": "MJ/m^3",
+          "measurement_condition": "30 wt% PHD-HA coated on glass fiber fabric"
+        },
+        {
+          "property_name": "impact strength",
+          "property_symbol": "",
+          "value": "2.6",
+          "value_numeric": 2.6,
+          "value_type": "exact",
+          "unit": "MJ/m^2",
+          "measurement_condition": "30 wt% PHD-HA coated on glass fiber fabric"
+        }
+      ]
+    },
+    {
+      "composition": "PHD-HA/CNT15%",
+      "properties": [
+        {
+          "property_name": "EMI shielding effectiveness",
+          "property_symbol": "SE",
+          "value": "28.1",
+          "value_numeric": 28.1,
+          "value_type": "exact",
+          "unit": "dB",
+          "measurement_condition": "15 wt% CNTs, average over 2-18 GHz"
+        },
+        {
+          "property_name": "electromagnetic radiation attenuation",
+          "property_symbol": "",
+          "value": "~99.8",
+          "value_numeric": 99.8,
+          "value_type": "approximate",
+          "unit": "%",
+          "measurement_condition": "15 wt% CNTs, 2-18 GHz"
+        }
+      ]
+    }
+  ]
+}

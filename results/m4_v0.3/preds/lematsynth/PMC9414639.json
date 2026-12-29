@@ -1,0 +1,53 @@
+[
+  {
+    "material": "PET-DA-PU",
+    "synthesis": {
+      "target_compound": "PET-DA-PU",
+      "starting_materials": [
+        {"name": "poly(tetrahydrofuran)-co-(ethyleneoxide) (PET, Mn = 4000 g/mol)", "amount": 5.0, "unit": "mmol"},
+        {"name": "toluene-2,4-diisocyanate (TDI)", "amount": 20.0, "unit": "mmol"},
+        {"name": "DA diol (2,2'-(methylenebis(4,1-phenylene))bis(4-(hydroxymethyl)-3a,4,7,7a-tetrahydro-1H-4,7-epoxyisoindole-1,3(2H)-dione))", "amount": 15.0, "unit": "mmol"},
+        {"name": "dibutyltindilaurate (DBTDL)", "amount": null, "unit": null}
+      ],
+      "steps": [
+        "Synthesize DA diol by reacting 1,1'-(methylenedi-1,4-phenylene) bismaleimide (20 g, 55.8 mmol) and furfuryl alcohol (11.3 g, 115.2 mmol) in chloroform (100 mL) under reflux for 30 h, precipitating in isopropanol, recrystallizing 3 times in isopropanol/DMF, and drying under vacuum at 60 °C.",
+        "Dissolve anhydrous PET (20 g, 5.0 mmol) in freshly distilled 1,2-dichloroethane (30 mL) under N2 atmosphere and heat to 60 °C.",
+        "Add TDI (3.48 g, 20 mmol) and DBTDL (20 uL) dissolved in 20 mL 1,2-dichloroethane dropwise and stir for 2 h.",
+        "Add DA diol (8.32 g, 15 mmol) and stir at 80 °C for 3 h.",
+        "Precipitate in excess ethanol under vigorous stirring and dry under vacuum at 40 °C to obtain PET-DA-PU (30.97 g, yield 97.4%)."
+      ]
+    },
+    "performance": [
+      {"name": "glass transition temperature (Tg)", "value": -59.0, "unit": "C", "condition": "pristine"},
+      {"name": "tensile strength", "value": 0.92, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 151.3, "unit": "%", "condition": "pristine"},
+      {"name": "tensile strength", "value": 0.82, "unit": "MPa", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"},
+      {"name": "elongation at break", "value": 137.5, "unit": "%", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"},
+      {"name": "self-healing efficiency", "value": 89.1, "unit": "%", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"},
+      {"name": "retro-DA conversion", "value": 70.0, "unit": "%", "condition": "heated at 100 °C for 20 min"}
+    ]
+  },
+  {
+    "material": "PET-DA-PU/Al/Na2SO4",
+    "synthesis": {
+      "target_compound": "PET-DA-PU/Al/Na2SO4",
+      "starting_materials": [
+        {"name": "PET-DA-PU", "amount": 20.0, "unit": "g"},
+        {"name": "Al powder (20 um)", "amount": 10.0, "unit": "g"},
+        {"name": "Na2SO4", "amount": 10.0, "unit": "g"}
+      ],
+      "steps": [
+        "Dissolve PET-DA-PU (20 g) in ethyl acetate (30 mL).",
+        "Add Al powder (10 g) and Na2SO4 (10 g) (weight ratio 1:0.5:0.5) and stir intensively for 1 h.",
+        "Pour mixture into a Teflon mold, remove solvent under vacuum, and dry in vacuum at 40 °C for 24 h."
+      ]
+    },
+    "performance": [
+      {"name": "tensile strength", "value": 0.82, "unit": "MPa", "condition": "pristine"},
+      {"name": "elongation at break", "value": 138.8, "unit": "%", "condition": "pristine"},
+      {"name": "tensile strength", "value": 0.72, "unit": "MPa", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"},
+      {"name": "elongation at break", "value": 113.0, "unit": "%", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"},
+      {"name": "self-healing efficiency", "value": 87.8, "unit": "%", "condition": "cut and healed at 100 °C for 20 min, then cooled to 60 °C for 48 h"}
+    ]
+  }
+]

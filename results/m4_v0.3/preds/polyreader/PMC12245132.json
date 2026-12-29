@@ -1,0 +1,581 @@
+{
+  "metadata": {
+    "doi": "10.1002/advs.202503152",
+    "title": "Hydrolyzable Bio-Based Bisphenols Enabled by the Tishchenko Reaction for Polyurethane Vitrimers with Closed-Loop Recyclability",
+    "year": 2025
+  },
+  "samples": [
+    {
+      "sample_id": "VPU-10",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "VBP (vanillin-based bisphenol)",
+          "smiles": "COc1cc(C(=O)OCc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.9,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.067,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "13.1",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "431",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "203",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "storage modulus",
+          "value": "3000",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "29.1",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "28",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "degradation rate",
+          "value": "41",
+          "unit": "%/day",
+          "condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "sample_id": "VPU-20",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "VBP (vanillin-based bisphenol)",
+          "smiles": "COc1cc(C(=O)OCc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.8,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.133,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "19.6",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "302",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "228",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "storage modulus",
+          "value": "3300",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "29.0",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "34",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "shape recovery ratio",
+          "value": "96.5",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "shape recovery ratio",
+          "value": "95.8",
+          "unit": "%",
+          "condition": "reconfigured at 140 C for 20 min"
+        },
+        {
+          "name": "tensile strength",
+          "value": "18.7",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "292",
+          "unit": "%",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "233",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "reprocessing efficiency (stress)",
+          "value": "95.4",
+          "unit": "%",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "reprocessing efficiency (strain)",
+          "value": "96.8",
+          "unit": "%",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile strength",
+          "value": "18.3",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "286",
+          "unit": "%",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "237",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "reprocessing efficiency (stress)",
+          "value": "93.3",
+          "unit": "%",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "reprocessing efficiency (strain)",
+          "value": "95.3",
+          "unit": "%",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "degradation rate",
+          "value": "29",
+          "unit": "%/day",
+          "condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "sample_id": "VPU-30",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "VBP (vanillin-based bisphenol)",
+          "smiles": "COc1cc(C(=O)OCc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.7,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.2,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "24.7",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "249",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "293",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "storage modulus",
+          "value": "3500",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "30.5",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "40",
+          "unit": "C",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "VPU-50",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "VBP (vanillin-based bisphenol)",
+          "smiles": "COc1cc(C(=O)OCc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.5,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.333,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "28.6",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "69.2",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "644",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "storage modulus",
+          "value": "3700",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "16.1",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "50",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "degradation rate",
+          "value": "10",
+          "unit": "%/day",
+          "condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    },
+    {
+      "sample_id": "HPU-20",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "p-HBP (p-hydroxybenzaldehyde-based bisphenol)",
+          "smiles": "Oc1ccc(C(=O)OCc2ccc(O)cc2)cc1",
+          "amount": 0.8,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.133,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "16.7",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "385",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "108",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "storage modulus",
+          "value": "2000",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "29.2",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "34",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "16.2",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "371",
+          "unit": "%",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "114",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile strength",
+          "value": "15.4",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "356",
+          "unit": "%",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "117",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "SPU-20",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "SBP (syringaldehyde-based bisphenol)",
+          "smiles": "COc1cc(C(=O)OCc2cc(OC)c(O)c(OC)c2)cc(OC)c1O",
+          "amount": 0.8,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.133,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "33.2",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "10.0",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "774",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "1.6",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tg (DSC)",
+          "value": "35",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "143",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "31.3",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "9.5",
+          "unit": "%",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "782",
+          "unit": "MPa",
+          "condition": "reprocessed 1 cycle by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile strength",
+          "value": "29.5",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "elongation at break",
+          "value": "9.1",
+          "unit": "%",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        },
+        {
+          "name": "tensile modulus",
+          "value": "779",
+          "unit": "MPa",
+          "condition": "reprocessed 2 cycles by hot pressing at 150 C, 3 MPa, 8 min"
+        }
+      ]
+    },
+    {
+      "sample_id": "APU-20",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "BPA (bisphenol A)",
+          "smiles": "CC(C)(c1ccc(O)cc1)c1ccc(O)cc1",
+          "amount": 0.8,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "glycerol",
+          "smiles": "OCC(O)CO",
+          "amount": 0.133,
+          "unit": "mol_ratio"
+        },
+        {
+          "name": "LDI (lysine-derived diisocyanate)",
+          "smiles": "CCOC(=O)C(CCCCN=C=O)N=C=O",
+          "amount": 1.0,
+          "unit": "mol_ratio"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "60",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "degradation rate",
+          "value": "1.7",
+          "unit": "%/day",
+          "condition": "0.1 M NaOH in THF/H2O (1:1 v/v)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1712 @@
+{
+  "paper_id": "PMC7240400",
+  "doi": "10.3390/polym12040989",
+  "title": "Achievement of Both Mechanical Properties and Intrinsic Self-Healing under Body Temperature in Polyurethane Elastomers: A Synthesis Strategy from Waterborne Polymers",
+  "year": 2020,
+  "journal": "Polymers",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "P-0",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 0.57,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "When the 22DTDA content was increased from 0 to 10 mas%, the E0 and sigma0 increased from 0.57 to 24.93 MPa and from 0.16 to 30.0 MPa, respectively."
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 0.16,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "sigma0 increased from 0.16 to 30.0 MPa (0 to 10 mas% 22DTDA)."
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1205.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "The epsilon0 of P-0 was 1205%."
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "All the Tgs of the soft phases remained constant at -42 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "WPUR control without aromatic disulfide/urea (0 mas% 22DTDA). Section 4.4.2 notes H_sigma > 75% at 37 C for P-0. Partial solid-mass loadings reported in text: DMBA=5 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P22-2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "22DTDA",
+            "raw_name_in_paper": "22DTDA",
+            "smiles": "Nc1ccccc1SSc1ccccc1N",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "22DTDA: 2 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1439.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "However, the epsilon0 slightly decreased from 1439% to 1011%. The epsilon0 of P-0 was 1205%, which was almost the same as that of P22-4 (1260%)."
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "All the Tgs of the soft phases remained constant at -42 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "2 mas% 22DTDA WPUR. Exact E0 and sigma0 are in Table 2 (not present in markdown). H_sigma > 75% at 37 C. Partial solid-mass loadings reported in text: DMBA=5 mas%, 22DTDA=2 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P22-4",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 13.5,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "IPDI (3 g, 13.5 mmol)"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 4.9,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "PTMEG (9.79 g, 4.9 mmol)"
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "amount": 5.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA (0.74 g, 5 mmol, 5 mas% of solid mass)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "22DTDA",
+            "raw_name_in_paper": "22DTDA",
+            "smiles": "Nc1ccccc1SSc1ccccc1N",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "amount": 2.38,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "22DTDA (0.59 g, 2.38 mmol), corresponding to 4 mas% of solid mass"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.11,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DBTDA (0.07 g, 0.11 mmol, 0.5 mas% of solid mass)"
+          }
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          },
+          "amount": 5.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "TEA (0.5 g, 5 mmol)"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          },
+          "amount": 0.62,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "TETA (0.09 g, 0.62 mmol, 1/4 mole relative to the residual NCO)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          },
+          "amount": 44.35,
+          "unit": "g"
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 6.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "Young modulus (E0) of 6.5 MPa, an ultimate tensile strength (sigma0) of 18.4 MPa, and an elongation at break (epsilon0) of 1260%."
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 18.4,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "ultimate tensile strength (sigma0) of 18.4 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1260.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "elongation at break (epsilon0) of 1260%"
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "Soft phase Tg at -42 C (blend phase Tg = 11 C, hard phase Tg ~123 C)."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_1h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 1.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut in half and healed in air at 37 C for 1 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 6.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "Even at a healing time of 1 h, the healed P22-4 film showed ... 10.24 and 6.3 MPa at 50 and 37 C, respectively"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 684.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "large deformation (1024% and 684% at 50 and 37 C, respectively)"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut in half and healed in air at 37 C for 24 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "When the healing time was prolonged to 24 h, the sigma values after healing at 50 and 37 C reached 15.4 and 13.8 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1150.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "epsilon values reached 1215% and 1150%, respectively"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 75.2,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "At 37 C, equilibrium values of HE, H_sigma, and H_epsilon approached 81.0%, 75.2%, and 91.4%, respectively."
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 91.4,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "At 37 C, equilibrium H_epsilon approached 91.4%."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_50C_1h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 50.0,
+          "duration_h": 1.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut in half and healed in air at 50 C for 1 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 10.24,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "10.24 and 6.3 MPa at 50 and 37 C, respectively"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1024.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "1024% and 684% at 50 and 37 C, respectively"
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_50C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 50.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut in half and healed in air at 50 C for 24 h",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 15.4,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "sigma values after healing at 50 and 37 C reached 15.4 and 13.8 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1215.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "epsilon values reached 1215% and 1150%, respectively"
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 83.8,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "At 50 C, equilibrium values of HE, H_sigma, and H_epsilon were 90.5%, 83.8%, and 96.9%, respectively."
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 96.9,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "At 50 C, equilibrium H_epsilon was 96.9%."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_50C_24h_c3",
+          "stimulus": "thermal",
+          "temperature_C": 50.0,
+          "duration_h": 24.0,
+          "cycle_index": 3,
+          "stimulus_detail": "Repeated cutting-healing at the same fracture location (3 cycles)",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 5.8,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "sigma and epsilon decreased from 15.4 to 5.8 MPa and from 1215% to 880% with the increasing healing cycle number."
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 880.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "decreased from 1215% to 880% with the increasing healing cycle number."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_100C_10min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 100.0,
+          "duration_h": 0.167,
+          "cycle_index": 1,
+          "stimulus_detail": "Cut into fragments and hot-pressed at 100 C under 0.3 MPa for 10 min",
+          "measurements": [
+            {
+              "kind": "healing_eff_unspecified_pct",
+              "value": 100.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.5",
+                "quote_or_note": "reprocessed P22-4 recovers almost 100% of its original properties at a hot-pressing temperature of 100 C (maintained over 3 cycles)."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Optimized 4 mas% 22DTDA WPUR. HE equilibrium: 81.0% (37 C) and 90.5% (50 C). Blend phase Tg = 11 C; hard phase Tg ~123 C."
+    },
+    {
+      "sample_id": "P22-6",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "22DTDA",
+            "raw_name_in_paper": "22DTDA",
+            "smiles": "Nc1ccccc1SSc1ccccc1N",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "22DTDA: 6 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 20.3,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 5",
+                "quote_or_note": "films with an ultimate tensile strength of 20.3 MPa could achieve a healing efficiency of 80% in strength after being subjected to ultrasound for only 30 min (matches P22-6 healed to 16 MPa)."
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "All the Tgs of the soft phases remained constant at -42 C."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_37C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 32.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "The H_sigma initially dramatically decreased to 32% as the 22DTDA content approached 6 mas%."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "heal_ultrasound_37C_30min_c1",
+          "stimulus": "ultrasound",
+          "temperature_C": 37.0,
+          "duration_h": 0.5,
+          "cycle_index": 1,
+          "stimulus_detail": "3000 Hz, 10% max power, 10 s on / 20 s off for 30 min cumulative in 37 C water bath, then dried 4 h in air",
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 16.0,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.3",
+                "quote_or_note": "The sigma and epsilon of P22-6 after the ultrasound healing reached 16 MPa and 1056%, respectively."
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1056.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.3",
+                "quote_or_note": "epsilon of P22-6 after the ultrasound healing reached 1056%."
+              }
+            },
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 80.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 5",
+                "quote_or_note": "achieve a healing efficiency of 80% in strength after being subjected to ultrasound for only 30 min."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Partial solid-mass loadings reported in text: DMBA=5 mas%, 22DTDA=6 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P22-8",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "22DTDA",
+            "raw_name_in_paper": "22DTDA",
+            "smiles": "Nc1ccccc1SSc1ccccc1N",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "22DTDA: 8 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "All the Tgs of the soft phases remained constant at -42 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "8 mas% 22DTDA WPUR. Exact tensile values in Table 2 (not rendered in markdown). Partial solid-mass loadings reported in text: DMBA=5 mas%, 22DTDA=8 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P22-10",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "22DTDA",
+            "raw_name_in_paper": "22DTDA",
+            "smiles": "Nc1ccccc1SSc1ccccc1N",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "22DTDA: 10 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "youngs_modulus_MPa",
+              "value": 24.93,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "E0 and sigma0 increased from 0.57 to 24.93 MPa and from 0.16 to 30.0 MPa (0 to 10 mas% 22DTDA)."
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 30.0,
+              "unit": "MPa",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "sigma0 increased to 30.0 MPa at 10 mas% 22DTDA."
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 1011.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.2",
+                "quote_or_note": "epsilon0 slightly decreased from 1439% to 1011%."
+              }
+            },
+            {
+              "kind": "Tg_DMA_C",
+              "value": -42.0,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.3",
+                "quote_or_note": "Soft phase Tg = -42 C; blend phase Tg increased to 42.2 C; hard phase Tg increased to 140 C."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Partial solid-mass loadings reported in text: DMBA=5 mas%, 22DTDA=10 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P44-4",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond",
+        "ionic_interaction"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "44DTDA",
+            "raw_name_in_paper": "44DTDA",
+            "smiles": "Nc1ccc(SSc2ccc(N)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 248.38
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "44DTDA: 4 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "heal_37C_24h_c1",
+          "stimulus": "thermal",
+          "temperature_C": 37.0,
+          "duration_h": 24.0,
+          "cycle_index": 1,
+          "measurements": [
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 150.0,
+              "unit": "%",
+              "strain_rate_mm_min": 50.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.4.1",
+                "quote_or_note": "The P44-4 film after healing broke again in the marked region as the tensile displacement approached 50 mm (elongation of 150%)."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_100C_10min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 100.0,
+          "duration_h": 0.167,
+          "cycle_index": 1,
+          "stimulus_detail": "0.3 MPa hot press at 100 C for 10 min",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 60.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.5",
+                "quote_or_note": "The H_sigma and H_epsilon of the P44-4 films after hot-pressing were approximately 60% at a hot-pressing temperature of 100 C."
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 60.0,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.5",
+                "quote_or_note": "H_epsilon approximately 60% at 100 C."
+              }
+            }
+          ]
+        },
+        {
+          "branch_id": "reprocess_150C_10min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.167,
+          "cycle_index": 1,
+          "stimulus_detail": "0.3 MPa hot press at 150 C for 10 min; H_sigma and H_epsilon increased to above 90%",
+          "measurements": []
+        }
+      ],
+      "notes": "Para-substituted aromatic disulfide isomer (4 mas% 44DTDA). Pristine E0/sigma0/epsilon0 are in Table 2 (not rendered in markdown). Partial solid-mass loadings reported in text: DMBA=5 mas%, 44DTDA=4 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    },
+    {
+      "sample_id": "P44′-4",
+      "material_scope": "non_dynamic_control",
+      "dynamic_bonds": [
+        "none"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "IPDI",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PTMG",
+            "raw_name_in_paper": "PTMEG",
+            "repeat_unit_psmiles": "[*]CCCCO[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          }
+        },
+        {
+          "role": "hydrophilic_monomer",
+          "monomer": {
+            "canonical_id": "DMBA",
+            "raw_name_in_paper": "DMBA",
+            "smiles": "CCC(CO)(CO)C(=O)O",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 148.16
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "DMBA: 5 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "44ODA",
+            "raw_name_in_paper": "44ODA",
+            "smiles": "Nc1ccc(Oc2ccc(N)cc2)cc1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 200.24
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.3",
+            "quote_or_note": "44ODA: 4 mas% of solid mass (partial loading; complete Table 1 feed not rendered in markdown)"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "DBTDA",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "amount": 0.5,
+          "unit": "wt_pct"
+        },
+        {
+          "role": "other_monomer",
+          "monomer": {
+            "canonical_id": "TEA",
+            "raw_name_in_paper": "TEA",
+            "smiles": "CCN(CC)CC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 101.19
+          }
+        },
+        {
+          "role": "chain_extender",
+          "monomer": {
+            "canonical_id": "TETA",
+            "raw_name_in_paper": "TETA",
+            "smiles": "NCCNCCNCCN",
+            "functionality": 4.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 146.24
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "THF",
+            "raw_name_in_paper": "THF",
+            "smiles": "C1CCOC1",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 72.11
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "H2O",
+            "raw_name_in_paper": "DI water",
+            "smiles": "O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 18.02
+          }
+        }
+      ],
+      "is_waterborne": true,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 66.0,
+      "branches": [
+        {
+          "branch_id": "reprocess_150C_10min_c1",
+          "stimulus": "hot_press_reprocess",
+          "temperature_C": 150.0,
+          "duration_h": 0.167,
+          "cycle_index": 1,
+          "stimulus_detail": "0.3 MPa hot press at 150 C for 10 min",
+          "measurements": [
+            {
+              "kind": "healing_eff_stress_pct",
+              "value": 31.5,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.5",
+                "quote_or_note": "reprocessed P44'-4, without disulfide, showed low mechanical recovery with a H_sigma of 31.5% and a H_epsilon of 38.6%."
+              }
+            },
+            {
+              "kind": "healing_eff_strain_pct",
+              "value": 38.6,
+              "unit": "%",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 4.5",
+                "quote_or_note": "H_epsilon of 38.6%."
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "Disulfide-free control using 4 mas% 4,4'-oxydianiline (44ODA); Section 4.4.1 states it had no self-healing ability. Partial solid-mass loadings reported in text: DMBA=5 mas%, 44ODA=4 mas%, DBTDA=0.5 mas% (full Table 1 feed not in markdown)."
+    }
+  ],
+  "annotator_notes": "Extracted from main text markdown only (Tables 1, 2 and SI Tables S1-S3 not present in markdown; no unstated table/SI values fabricated)."
+}

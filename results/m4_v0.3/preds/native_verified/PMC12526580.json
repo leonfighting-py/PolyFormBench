@@ -1,0 +1,756 @@
+{
+  "paper_id": "PMC12526580",
+  "doi": "10.3390/polym17192639",
+  "title": "Transparent Polyurethane Elastomers with Excellent Foamability and Self-Healing Property via Molecular Design and Dynamic Covalent Bond Regulation",
+  "year": 2025,
+  "journal": "Polymers",
+  "license": "CC-BY-4.0",
+  "has_si": true,
+  "paper_level_ood": false,
+  "evidence_tier": "L2_cross_si",
+  "formulations": [
+    {
+      "sample_id": "PU-S0",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "oxime_urethane",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "Fixed hard segment mass ratio 40 wt% and R = 1.4; exact mmol only printed for PU-S5"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCDL",
+            "raw_name_in_paper": "Polycarbonate diol (PCDL, Mn = ~2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCCCOC(=O)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.1 & 2.2.1"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DMG",
+            "raw_name_in_paper": "Dimethylglyoxime (DMG)",
+            "smiles": "CC(=NO)C(C)=NO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 116.12
+          },
+          "amount": 10.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 0:10"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "catalyst DBTDL (10 uL)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "DMF (15 mL)"
+          }
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 100.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 11.2,
+              "std_dev": 0.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S0 tensile strength 11.2 +/- 0.5 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 586.6,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S0 elongation at break 586.6%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "HEDS:DMG = 0:10 (no disulfide bonds). Self-healing tested at 60 C for 5 h (quantitative healed values only in SI Table S4)."
+    },
+    {
+      "sample_id": "PU-S2",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "oxime_urethane",
+        "disulfide",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCDL",
+            "raw_name_in_paper": "Polycarbonate diol (PCDL, Mn = ~2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCCCOC(=O)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.1 & 2.2.1"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2,2'-Dithiodiethanol (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 2:8"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DMG",
+            "raw_name_in_paper": "Dimethylglyoxime (DMG)",
+            "smiles": "CC(=NO)C(C)=NO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 116.12
+          },
+          "amount": 8.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 2:8"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 100.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 10.0,
+              "std_dev": 0.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S2 tensile strength 10.0 +/- 0.5 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 495.2,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S2 elongation at break 495.2%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "HEDS:DMG = 2:8. Self-healing quantitative values reported only in SI Table S4."
+    },
+    {
+      "sample_id": "PU-S5",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "oxime_urethane",
+        "disulfide",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "amount": 47.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "IPDI (10.5 g, 47.0 mmol)"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCDL",
+            "raw_name_in_paper": "Polycarbonate diol (PCDL, Mn = ~2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCCCOC(=O)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "amount": 6.5,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "purified PCDL (13.0 g, 6.5 mmol)"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2,2'-Dithiodiethanol (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 12.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "HEDS (1.8 g, 12.0 mmol); HEDS:DMG = 5:5"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DMG",
+            "raw_name_in_paper": "Dimethylglyoxime (DMG)",
+            "smiles": "CC(=NO)C(C)=NO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 116.12
+          },
+          "amount": 12.0,
+          "unit": "mmol",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "DMG (1.4 g, 12.0 mmol); HEDS:DMG = 5:5"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "catalyst DBTDL (10 uL)"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "DMF (15 mL)"
+          }
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 100.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "Tg_unspecified_C",
+              "value": -30.1,
+              "unit": "C",
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Abstract",
+                "quote_or_note": "low temperature flexibility (Tg = -30.1 C)"
+              }
+            },
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 11.3,
+              "std_dev": 0.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S5 tensile strength 11.3 +/- 0.5 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 558.6,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S5 elongation at break 558.6%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "HEDS:DMG = 5:5. Optimal scCO2 foamability (10-fold expansion, density 0.12 g/cm3, 14.3 um cell size). Self-healed at 60 C for 5 h (quantitative healed values only in SI Table S4)."
+    },
+    {
+      "sample_id": "PU-S8",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "oxime_urethane",
+        "disulfide",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCDL",
+            "raw_name_in_paper": "Polycarbonate diol (PCDL, Mn = ~2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCCCOC(=O)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.1 & 2.2.1"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2,2'-Dithiodiethanol (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 8.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 8:2"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "DMG",
+            "raw_name_in_paper": "Dimethylglyoxime (DMG)",
+            "smiles": "CC(=NO)C(C)=NO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 116.12
+          },
+          "amount": 2.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 8:2"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 100.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 13.7,
+              "std_dev": 0.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S8 tensile strength 13.7 +/- 0.5 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 656.2,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S8 elongation at break 656.2%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "HEDS:DMG = 8:2. Self-healing quantitative values reported only in SI Table S4."
+    },
+    {
+      "sample_id": "PU-S10",
+      "material_scope": "neat_dynamic_polymer",
+      "dynamic_bonds": [
+        "disulfide",
+        "hydrogen_bond"
+      ],
+      "components": [
+        {
+          "role": "isocyanate",
+          "monomer": {
+            "canonical_id": "IPDI",
+            "raw_name_in_paper": "Isophorone diisocyanate (IPDI)",
+            "smiles": "CC1(C)CC(N=C=O)CC(C)(CN=C=O)C1",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 222.29
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "oligomer_soft_segment",
+          "oligomer": {
+            "canonical_id": "PCDL",
+            "raw_name_in_paper": "Polycarbonate diol (PCDL, Mn = ~2000 g/mol)",
+            "repeat_unit_psmiles": "[*]CCCCCCOC(=O)O[*]",
+            "end_group": "OH",
+            "mn_g_mol": 2000.0,
+            "functionality": 2.0
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.1 & 2.2.1"
+          }
+        },
+        {
+          "role": "dynamic_linker",
+          "monomer": {
+            "canonical_id": "HEDS",
+            "raw_name_in_paper": "2,2'-Dithiodiethanol (HEDS)",
+            "smiles": "OCCSSCCO",
+            "functionality": 2.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 154.26
+          },
+          "amount": 10.0,
+          "unit": "mol_ratio",
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1",
+            "quote_or_note": "molar ratio of HEDS:DMG = 10:0"
+          }
+        },
+        {
+          "role": "catalyst",
+          "monomer": {
+            "canonical_id": "DBTDL",
+            "raw_name_in_paper": "dibutyltin dilaurate (DBTDL)",
+            "smiles": "CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)OC(=O)CCCCCCCCCCC",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 631.57
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        },
+        {
+          "role": "solvent",
+          "monomer": {
+            "canonical_id": "DMF",
+            "raw_name_in_paper": "N,N-Dimethylformamide (DMF)",
+            "smiles": "CN(C)C=O",
+            "functionality": 0.0,
+            "is_custom_synthesized": false,
+            "molecular_weight_g_mol": 73.09
+          },
+          "provenance": {
+            "document": "main",
+            "modality": "main_text",
+            "location": "Section 2.2.1"
+          }
+        }
+      ],
+      "reported_r_nco_oh": 1.4,
+      "is_waterborne": false,
+      "is_crosslinked": false,
+      "synthesis_temp_C": 100.0,
+      "branches": [
+        {
+          "branch_id": "pristine",
+          "stimulus": "none_pristine",
+          "cycle_index": 0,
+          "measurements": [
+            {
+              "kind": "tensile_strength_MPa",
+              "value": 14.0,
+              "std_dev": 0.5,
+              "unit": "MPa",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S10 tensile strength 14.0 +/- 0.5 MPa"
+              }
+            },
+            {
+              "kind": "elongation_at_break_pct",
+              "value": 611.0,
+              "unit": "%",
+              "strain_rate_mm_min": 100.0,
+              "provenance": {
+                "document": "main",
+                "modality": "main_text",
+                "location": "Section 3.2",
+                "quote_or_note": "PU-S10 elongation at break 611.0%"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": "HEDS:DMG = 10:0 (no oxime-urethane bonds). Self-healing quantitative values reported only in SI Table S4."
+    }
+  ],
+  "annotator_notes": "All 5 PU-S formulations extracted. Hard segment mass fixed at 40 wt% and R = 1.4; exact mmol feeds only printed for PU-S5. Healed tensile properties, DSC (Table S2), and TGA (Table S3) are SI-only and not fabricated."
+}

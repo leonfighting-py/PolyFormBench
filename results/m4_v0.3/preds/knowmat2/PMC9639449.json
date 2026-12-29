@@ -1,0 +1,204 @@
+{
+  "compositions": [
+    {
+      "composition": "C-PU-PTMEG",
+      "properties": [
+        {
+          "property_name": "molecular weight",
+          "property_symbol": null,
+          "value": ">20",
+          "value_numeric": 20.0,
+          "value_type": "lower_bound",
+          "unit": "kDa",
+          "measurement_condition": "GPC, THF, polystyrene standard, 40 C"
+        },
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "1.3 to 5.7",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "MPa",
+          "measurement_condition": "pristine, series range across PTMEG 0.65 to 2 kDa, 200 mm/min, room temperature"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "14.9 to 96.7",
+          "value_numeric": null,
+          "value_type": "range",
+          "unit": "%",
+          "measurement_condition": "healed in PBS at 37 C for 2 h, series range across PTMEG 0.65 to 2 kDa"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": null,
+          "value": "2.7",
+          "value_numeric": 2.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "maximum achievable adhesion (ASTM D1002)"
+        },
+        {
+          "property_name": "initial decomposition temperature",
+          "property_symbol": "Td",
+          "value": "~274",
+          "value_numeric": 274.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA, 10 C/min, N2, hard segment decomposition"
+        },
+        {
+          "property_name": "decomposition temperature",
+          "property_symbol": null,
+          "value": "~388",
+          "value_numeric": 388.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "TGA, 10 C/min, N2, soft segment decomposition"
+        },
+        {
+          "property_name": "coating retention",
+          "property_symbol": null,
+          "value": ">95",
+          "value_numeric": 95.0,
+          "value_type": "lower_bound",
+          "unit": "%",
+          "measurement_condition": "cross-hatch 3M adhesive tape test on metallic substrates"
+        },
+        {
+          "property_name": "hemolysis rate",
+          "property_symbol": null,
+          "value": "<1",
+          "value_numeric": 1.0,
+          "value_type": "upper_bound",
+          "unit": "%",
+          "measurement_condition": "whole blood incubation"
+        }
+      ]
+    },
+    {
+      "composition": "C-PU-PTMEG (0.65 K)",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "18.6",
+          "value_numeric": 18.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC, second heating scan, 5 C/min, N2"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "16.5",
+          "value_numeric": 16.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "14.9",
+          "value_numeric": 14.9,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed in PBS at 37 C for 2 h"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "38.4",
+          "value_numeric": 38.4,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed in PBS at 37 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "C-PU-PTMEG (1 K)",
+      "properties": [
+        {
+          "property_name": "tensile strength",
+          "property_symbol": null,
+          "value": "5.7",
+          "value_numeric": 5.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, tensile rate 200 mm/min, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "1138.7",
+          "value_numeric": 1138.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, tensile rate 200 mm/min, room temperature"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "7.2",
+          "value_numeric": 7.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "92.8",
+          "value_numeric": 92.8,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed in PBS at 37 C for 12 h"
+        }
+      ]
+    },
+    {
+      "composition": "C-PU-PTMEG (2 K)",
+      "properties": [
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-23.8",
+          "value_numeric": -23.8,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC, second heating scan, 5 C/min, N2"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tg",
+          "value": "-28.4",
+          "value_numeric": -28.4,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA, tan delta peak, 1 Hz, 3 C/min"
+        },
+        {
+          "property_name": "lap shear strength",
+          "property_symbol": null,
+          "value": "305",
+          "value_numeric": 305.0,
+          "value_type": "exact",
+          "unit": "kPa",
+          "measurement_condition": "wet environment after 14 days immersion, 316L stainless steel, ASTM D1002"
+        },
+        {
+          "property_name": "self-healing efficiency (stress)",
+          "property_symbol": null,
+          "value": "96.7",
+          "value_numeric": 96.7,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "healed in PBS at 37 C for 2 h"
+        }
+      ]
+    }
+  ]
+}

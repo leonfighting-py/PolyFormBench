@@ -1,0 +1,393 @@
+{
+  "metadata": {
+    "doi": "10.1039/d1ra07083e",
+    "title": "Transparent, self-recoverable, highly tough, puncture and tear resistant polyurethane supramolecular elastomer with fast self-healing capacity via \"hard–soft\" hard domain design",
+    "year": 2022
+  },
+  "samples": [
+    {
+      "sample_id": "PU-HM5-HP5",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+          "smiles": "CC1=C(CCO)C(=O)NC(N)=N1",
+          "amount": 10.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 10.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Young's modulus",
+          "value": "2.670",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "27.237",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1831.124",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "211.935",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "fracture energy",
+          "value": "16.698",
+          "unit": "kJ/m^2",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "hysteresis recovery ratio",
+          "value": "42",
+          "unit": "%",
+          "condition": "after 1 h relaxation at room temperature (500% strain)"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.3",
+          "unit": "MPa",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "36",
+          "unit": "%",
+          "condition": "healed at 80 C for 3 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-HM4-HP6",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+          "smiles": "CC1=C(CCO)C(=O)NC(N)=N1",
+          "amount": 8.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 12.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Young's modulus",
+          "value": "1.896",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "20.531",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "2043.749",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "toughness",
+          "value": "146.097",
+          "unit": "MJ/m^3",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "fracture energy",
+          "value": "13.798",
+          "unit": "kJ/m^2",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.3",
+          "unit": "MPa",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "82",
+          "unit": "%",
+          "condition": "healed at 80 C for 3 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-HM3-HP7",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+          "smiles": "CC1=C(CCO)C(=O)NC(N)=N1",
+          "amount": 6.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 14.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.3",
+          "unit": "MPa",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92",
+          "unit": "%",
+          "condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-HM2-HP8",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+          "smiles": "CC1=C(CCO)C(=O)NC(N)=N1",
+          "amount": 4.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 16.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.3",
+          "unit": "MPa",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92",
+          "unit": "%",
+          "condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-HM1-HP9",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "5-(2-hydroxyethyl)-6-methyl-2-aminouracil (HMIC)",
+          "smiles": "CC1=C(CCO)C(=O)NC(N)=N1",
+          "amount": 2.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 18.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.3",
+          "unit": "MPa",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92",
+          "unit": "%",
+          "condition": "healed at 80 C for 2 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "PU-HM0-HP10",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "PTMEG-1000",
+          "smiles": null,
+          "amount": 20.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "4,4'-dicyclohexylmethane diisocyanate (HMDI)",
+          "smiles": "O=C=NC1CCC(CC2CCC(N=C=O)CC2)CC1",
+          "amount": 40.0,
+          "unit": "mmol"
+        },
+        {
+          "name": "3-(2-((2,3-dihydroxypropyl)thio)ethoxy)propyl 3-(3-(tert-butyl)-4-hydroxy-5-methylphenyl)propanoate (GL)",
+          "smiles": "CC1=CC(CCC(=O)OCCCOCCSCC(O)CO)=CC(C(C)(C)C)=C1O",
+          "amount": 20.0,
+          "unit": "mmol"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "-45",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Young's modulus",
+          "value": "0.283",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "1.383",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1536.246",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "hysteresis recovery ratio",
+          "value": "88",
+          "unit": "%",
+          "condition": "after 1 h relaxation at room temperature (500% strain)"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "100",
+          "unit": "%",
+          "condition": "healed at 25 C for 6 h"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "92",
+          "unit": "%",
+          "condition": "healed at 80 C for 2 h"
+        }
+      ]
+    }
+  ]
+}

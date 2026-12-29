@@ -1,0 +1,475 @@
+{
+  "metadata": {
+    "doi": "10.1038/s41598-025-18911-0",
+    "title": "Biobased self healing waterborne polyurethane with vanillin derived dynamic Imine bonds for enhanced mechanical strength and performance",
+    "year": 2025
+  },
+  "samples": [
+    {
+      "sample_id": "Sample 1",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "5.1",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 2",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "11.8",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 3",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "5.2",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 4",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "9.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 5",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "9.9",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 6",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "10.8",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 7",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "6.1",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 8",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "11.5",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "Sample 9",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "6.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU-VAN-OH",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "vanillin diol (VAN-OH)",
+          "smiles": "COc1cc(C=NCCN=Cc2ccc(O)c(OC)c2)ccc1O",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "12.8",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "60.9",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "9.97",
+          "unit": "MPa",
+          "condition": "80 C, 30 min"
+        },
+        {
+          "name": "healing efficiency (stress)",
+          "value": "78.5",
+          "unit": "%",
+          "condition": "80 C, 30 min"
+        },
+        {
+          "name": "water absorption",
+          "value": "14",
+          "unit": "%",
+          "condition": "1 day water immersion"
+        },
+        {
+          "name": "water absorption",
+          "value": "22.8",
+          "unit": "%",
+          "condition": "7 days water immersion"
+        }
+      ]
+    },
+    {
+      "sample_id": "WPU",
+      "sample_type": "control",
+      "monomers": [
+        {
+          "name": "dimethylolpropionic acid (DMPA)",
+          "smiles": "CC(CO)(CO)C(=O)O",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF-1000",
+          "smiles": null,
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tensile strength",
+          "value": "4.3",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "85.1",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "Tmax1 (DTG)",
+          "value": "333",
+          "unit": "C",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "water absorption",
+          "value": "24",
+          "unit": "%",
+          "condition": "1 day water immersion"
+        },
+        {
+          "name": "water absorption",
+          "value": "32.2",
+          "unit": "%",
+          "condition": "7 days water immersion"
+        }
+      ]
+    }
+  ]
+}

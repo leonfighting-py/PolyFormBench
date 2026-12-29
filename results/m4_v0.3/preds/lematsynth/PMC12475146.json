@@ -1,0 +1,539 @@
+[
+  {
+    "material": "Sample 1",
+    "synthesis": {
+      "target_compound": "Sample 1",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 5.1,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 2",
+    "synthesis": {
+      "target_compound": "Sample 2",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 11.8,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 3",
+    "synthesis": {
+      "target_compound": "Sample 3",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 5.2,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 4",
+    "synthesis": {
+      "target_compound": "Sample 4",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 9.3,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 5",
+    "synthesis": {
+      "target_compound": "Sample 5",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 9.9,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 6",
+    "synthesis": {
+      "target_compound": "Sample 6",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 10.8,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 7",
+    "synthesis": {
+      "target_compound": "Sample 7",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 9.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 15.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 6.1,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 8",
+    "synthesis": {
+      "target_compound": "Sample 8",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 1.2,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 3.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 30.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 11.5,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "Sample 9",
+    "synthesis": {
+      "target_compound": "Sample 9",
+      "starting_materials": [
+        {
+          "name": "DMPA",
+          "amount": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 2.4,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "PTHF",
+          "amount": 7.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF and IPDI with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA and VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and disperse."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 6.3,
+        "unit": "MPa",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "WPU-VAN-OH",
+    "synthesis": {
+      "target_compound": "WPU-VAN-OH",
+      "starting_materials": [
+        {
+          "name": "PTHF",
+          "amount": 15.0,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "DMPA",
+          "amount": 1.0,
+          "unit": "g"
+        },
+        {
+          "name": "VAN-OH",
+          "amount": 1.2,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Synthesize VAN-OH by refluxing vanillin (5 g, 32 mmol) and ethylenediamine (1 g, 16 mmol) in 5 mL ethanol at 55 °C for 8 h, washing with ethanol and water, filtering, and vacuum drying at 70 °C for 24 h.",
+        "React PTHF (15 g, 15.9 mmol) and IPDI (6 g, 27 mmol) with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA (1 g, 7.5 mmol) and VAN-OH (1.2 g, 3.6 mmol) and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and form WPU-VAN-OH dispersion."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 12.8,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 60.9,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "tensile strength",
+        "value": 9.97,
+        "unit": "MPa",
+        "condition": "healed at 80 °C for 30 min"
+      },
+      {
+        "name": "healing efficiency",
+        "value": 78.5,
+        "unit": "%",
+        "condition": "healed at 80 °C for 30 min"
+      },
+      {
+        "name": "water absorption",
+        "value": 14.0,
+        "unit": "%",
+        "condition": "1 day immersion"
+      },
+      {
+        "name": "water absorption",
+        "value": 22.8,
+        "unit": "%",
+        "condition": "7 days immersion"
+      },
+      {
+        "name": "water contact angle",
+        "value": 88.6,
+        "unit": "deg",
+        "condition": "pristine"
+      },
+      {
+        "name": "surface free energy",
+        "value": 24.05,
+        "unit": "mJ/m^2",
+        "condition": "pristine"
+      },
+      {
+        "name": "pull-off adhesion strength",
+        "value": 18.17,
+        "unit": "kgf/cm^2",
+        "condition": "pristine"
+      }
+    ]
+  },
+  {
+    "material": "WPU",
+    "synthesis": {
+      "target_compound": "WPU",
+      "starting_materials": [
+        {
+          "name": "PTHF",
+          "amount": 15.0,
+          "unit": "g"
+        },
+        {
+          "name": "IPDI",
+          "amount": 6.0,
+          "unit": "g"
+        },
+        {
+          "name": "DMPA",
+          "amount": 1.0,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "React PTHF (15 g) and IPDI (6 g) with DBTDL (20 uL) under nitrogen at 70 °C for 4 h.",
+        "Add DMPA (1 g) without VAN-OH and stir at 80 °C for 4 h until NCO concentration reaches theoretical value.",
+        "Cool prepolymer to 40 °C and gradually add distilled water and TEA while stirring at 40 °C for 1 h to neutralize and form WPU dispersion."
+      ]
+    },
+    "performance": [
+      {
+        "name": "tensile strength",
+        "value": 4.3,
+        "unit": "MPa",
+        "condition": "pristine"
+      },
+      {
+        "name": "elongation at break",
+        "value": 85.1,
+        "unit": "%",
+        "condition": "pristine"
+      },
+      {
+        "name": "initial degradation temperature",
+        "value": 333.0,
+        "unit": "C",
+        "condition": "pristine"
+      },
+      {
+        "name": "water absorption",
+        "value": 24.0,
+        "unit": "%",
+        "condition": "1 day immersion"
+      },
+      {
+        "name": "water absorption",
+        "value": 32.2,
+        "unit": "%",
+        "condition": "7 days immersion"
+      },
+      {
+        "name": "water contact angle",
+        "value": 71.2,
+        "unit": "deg",
+        "condition": "pristine"
+      },
+      {
+        "name": "surface free energy",
+        "value": 37.87,
+        "unit": "mJ/m^2",
+        "condition": "pristine"
+      },
+      {
+        "name": "pull-off adhesion strength",
+        "value": 8.23,
+        "unit": "kgf/cm^2",
+        "condition": "pristine"
+      }
+    ]
+  }
+]

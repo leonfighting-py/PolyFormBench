@@ -1,0 +1,655 @@
+{
+  "compositions": [
+    {
+      "composition": "PTE",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "3.9",
+          "value_numeric": 3.9,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "before thermal treatment, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "3.6",
+          "value_numeric": 3.6,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment at 140 C for 1.5 h, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-44.7",
+          "value_numeric": -44.7,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-30.0",
+          "value_numeric": -30.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "1.7 ± 0.1",
+          "value_numeric": 1.7,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "90 ± 11",
+          "value_numeric": 90.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "initial viscosity",
+          "property_symbol": null,
+          "value": "0.1",
+          "value_numeric": 0.1,
+          "value_type": "approximate",
+          "unit": "Pa·s",
+          "measurement_condition": "precursor mixture at 30 C"
+        },
+        {
+          "property_name": "storage modulus plateau",
+          "property_symbol": "G'",
+          "value": "300",
+          "value_numeric": 300.0,
+          "value_type": "approximate",
+          "unit": "kPa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "glassy storage modulus",
+          "property_symbol": "E'",
+          "value": "2",
+          "value_numeric": 2.0,
+          "value_type": "approximate",
+          "unit": "GPa",
+          "measurement_condition": "DMA at low temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PTE-BuOBrs1",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "7",
+          "value_numeric": 7.0,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "before thermal treatment, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "3.8",
+          "value_numeric": 3.8,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment at 140 C for 1.5 h, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-44.5",
+          "value_numeric": -44.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-25.6",
+          "value_numeric": -25.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "1.3 ± 0.1",
+          "value_numeric": 1.3,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "71 ± 19",
+          "value_numeric": 71.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        }
+      ]
+    },
+    {
+      "composition": "PTE-BuOBrs2",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "6.7",
+          "value_numeric": 6.7,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "before thermal treatment, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "7.7",
+          "value_numeric": 7.7,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment at 140 C for 1.5 h, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-44.6",
+          "value_numeric": -44.6,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-24.3",
+          "value_numeric": -24.3,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "1.2 ± 0.1",
+          "value_numeric": 1.2,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "71 ± 1",
+          "value_numeric": 71.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "ionic conductivity",
+          "property_symbol": "σ",
+          "value": "1.8 × 10^-7",
+          "value_numeric": 1.8e-07,
+          "value_type": "exact",
+          "unit": "S/cm",
+          "measurement_condition": "after thermal treatment, at 60 C"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "8.2",
+          "value_numeric": 8.2,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "stress relaxation at 140 C, 3% constant strain"
+        },
+        {
+          "property_name": "complete stress relaxation time",
+          "property_symbol": null,
+          "value": "86",
+          "value_numeric": 86.0,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "stress relaxation at 140 C, 3% constant strain"
+        },
+        {
+          "property_name": "Tv",
+          "property_symbol": "Tv",
+          "value": "23",
+          "value_numeric": 23.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "extrapolated from stress relaxation (viscosity = 10^12 Pa·s)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "73.6",
+          "value_numeric": 73.6,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius linear fit of stress relaxation (transalkylation exchange)"
+        }
+      ]
+    },
+    {
+      "composition": "PTE-BuOBrs5",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "7.7",
+          "value_numeric": 7.7,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "before thermal treatment, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "14.3",
+          "value_numeric": 14.3,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment at 140 C for 1.5 h, Soxhlet extraction in DCM at 60 C, 100 bar"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-45.0",
+          "value_numeric": -45.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-21.0",
+          "value_numeric": -21.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "1.1 ± 0.2",
+          "value_numeric": 1.1,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "53 ± 20",
+          "value_numeric": 53.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "initial viscosity",
+          "property_symbol": null,
+          "value": "0.1",
+          "value_numeric": 0.1,
+          "value_type": "approximate",
+          "unit": "Pa·s",
+          "measurement_condition": "precursor mixture at 30 C"
+        },
+        {
+          "property_name": "storage modulus plateau",
+          "property_symbol": "G'",
+          "value": "300",
+          "value_numeric": 300.0,
+          "value_type": "approximate",
+          "unit": "kPa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "complete stress relaxation time",
+          "property_symbol": null,
+          "value": "15",
+          "value_numeric": 15.0,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "stress relaxation at 140 C, 3% constant strain"
+        },
+        {
+          "property_name": "Tv",
+          "property_symbol": "Tv",
+          "value": "1",
+          "value_numeric": 1.0,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "extrapolated from stress relaxation (viscosity = 10^12 Pa·s)"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "60.6",
+          "value_numeric": 60.6,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius linear fit of stress relaxation (transalkylation exchange)"
+        }
+      ]
+    },
+    {
+      "composition": "PTE-BuOBrs2-TFSI50",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "47.8",
+          "value_numeric": 47.8,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment, Soxhlet extraction in DCM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-51.2",
+          "value_numeric": -51.2,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-29.5",
+          "value_numeric": -29.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "0.9 ± 0",
+          "value_numeric": 0.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "55 ± 1",
+          "value_numeric": 55.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "0.8",
+          "value_numeric": 0.8,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed edge-to-edge at 140 C for 4 h"
+        },
+        {
+          "property_name": "initial viscosity",
+          "property_symbol": null,
+          "value": "0.17",
+          "value_numeric": 0.17,
+          "value_type": "exact",
+          "unit": "Pa·s",
+          "measurement_condition": "precursor mixture at 30 C"
+        },
+        {
+          "property_name": "storage modulus plateau",
+          "property_symbol": "G'",
+          "value": "250",
+          "value_numeric": 250.0,
+          "value_type": "approximate",
+          "unit": "kPa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "loss modulus plateau",
+          "property_symbol": "G''",
+          "value": "680",
+          "value_numeric": 680.0,
+          "value_type": "exact",
+          "unit": "Pa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "ionic conductivity",
+          "property_symbol": "σ",
+          "value": "2.8 × 10^-4",
+          "value_numeric": 0.00028,
+          "value_type": "exact",
+          "unit": "S/cm",
+          "measurement_condition": "EIS at 25 C (reported as 30 C in Table 4)"
+        },
+        {
+          "property_name": "ionic conductivity",
+          "property_symbol": "σ",
+          "value": "1.4 × 10^-3",
+          "value_numeric": 0.0014,
+          "value_type": "exact",
+          "unit": "S/cm",
+          "measurement_condition": "EIS at 80 C"
+        },
+        {
+          "property_name": "VTF pre-exponential factor",
+          "property_symbol": "A",
+          "value": "1.0",
+          "value_numeric": 1.0,
+          "value_type": "exact",
+          "unit": "S·K^(1/2)/cm",
+          "measurement_condition": "VTF fit of ionic conductivity (R^2 = 0.9838)"
+        },
+        {
+          "property_name": "Ea (VTF)",
+          "property_symbol": "Ea",
+          "value": "5.6",
+          "value_numeric": 5.6,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "VTF fit of ionic conductivity (R^2 = 0.9838)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "114.8",
+          "value_numeric": 114.8,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "stress relaxation at 140 C, 3% constant strain"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "119.0",
+          "value_numeric": 119.0,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius fit of stress relaxation (transalkylation exchange)"
+        },
+        {
+          "property_name": "Tv",
+          "property_symbol": "Tv",
+          "value": "79",
+          "value_numeric": 79.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "extrapolated from stress relaxation (viscosity = 10^12 Pa·s)"
+        }
+      ]
+    },
+    {
+      "composition": "PTE-BuOBrs2-Trif50",
+      "properties": [
+        {
+          "property_name": "extractable content",
+          "property_symbol": null,
+          "value": "49.2",
+          "value_numeric": 49.2,
+          "value_type": "exact",
+          "unit": "wt%",
+          "measurement_condition": "after thermal treatment, Soxhlet extraction in DCM"
+        },
+        {
+          "property_name": "Tg (DSC)",
+          "property_symbol": "Tg",
+          "value": "-55.8",
+          "value_numeric": -55.8,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DSC second heating cycle, after thermal treatment"
+        },
+        {
+          "property_name": "Tg (DMA)",
+          "property_symbol": "Tα",
+          "value": "-29.5",
+          "value_numeric": -29.5,
+          "value_type": "exact",
+          "unit": "C",
+          "measurement_condition": "DMA tension mode, 1 Hz, after thermal treatment"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "0.9 ± 0.1",
+          "value_numeric": 0.9,
+          "value_type": "exact",
+          "unit": "MPa",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "elongation at break",
+          "property_symbol": null,
+          "value": "33 ± 13",
+          "value_numeric": 33.0,
+          "value_type": "exact",
+          "unit": "%",
+          "measurement_condition": "pristine, after thermal treatment, room temperature"
+        },
+        {
+          "property_name": "Young's modulus",
+          "property_symbol": null,
+          "value": "0.8",
+          "value_numeric": 0.8,
+          "value_type": "approximate",
+          "unit": "MPa",
+          "measurement_condition": "healed edge-to-edge at 140 C for 4 h"
+        },
+        {
+          "property_name": "initial viscosity",
+          "property_symbol": null,
+          "value": "0.11",
+          "value_numeric": 0.11,
+          "value_type": "exact",
+          "unit": "Pa·s",
+          "measurement_condition": "precursor mixture at 30 C"
+        },
+        {
+          "property_name": "storage modulus plateau",
+          "property_symbol": "G'",
+          "value": "250",
+          "value_numeric": 250.0,
+          "value_type": "approximate",
+          "unit": "kPa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "loss modulus plateau",
+          "property_symbol": "G''",
+          "value": "680",
+          "value_numeric": 680.0,
+          "value_type": "exact",
+          "unit": "Pa",
+          "measurement_condition": "UV photopolymerization at 30 C, within 5 min"
+        },
+        {
+          "property_name": "ionic conductivity",
+          "property_symbol": "σ",
+          "value": "3.2 × 10^-4",
+          "value_numeric": 0.00032,
+          "value_type": "exact",
+          "unit": "S/cm",
+          "measurement_condition": "EIS at 25 C (reported as 30 C in Table 4)"
+        },
+        {
+          "property_name": "ionic conductivity",
+          "property_symbol": "σ",
+          "value": "2.9 × 10^-3",
+          "value_numeric": 0.0029,
+          "value_type": "exact",
+          "unit": "S/cm",
+          "measurement_condition": "EIS at 80 C"
+        },
+        {
+          "property_name": "VTF pre-exponential factor",
+          "property_symbol": "A",
+          "value": "12.4",
+          "value_numeric": 12.4,
+          "value_type": "exact",
+          "unit": "S·K^(1/2)/cm",
+          "measurement_condition": "VTF fit of ionic conductivity (R^2 = 0.9818)"
+        },
+        {
+          "property_name": "Ea (VTF)",
+          "property_symbol": "Ea",
+          "value": "8.5",
+          "value_numeric": 8.5,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "VTF fit of ionic conductivity (R^2 = 0.9818)"
+        },
+        {
+          "property_name": "relaxation time",
+          "property_symbol": "τ",
+          "value": "190.8",
+          "value_numeric": 190.8,
+          "value_type": "exact",
+          "unit": "min",
+          "measurement_condition": "stress relaxation at 140 C, 3% constant strain"
+        },
+        {
+          "property_name": "Ea",
+          "property_symbol": "Ea",
+          "value": "96.0",
+          "value_numeric": 96.0,
+          "value_type": "exact",
+          "unit": "kJ/mol",
+          "measurement_condition": "Arrhenius fit of stress relaxation (transalkylation exchange)"
+        },
+        {
+          "property_name": "Tv",
+          "property_symbol": "Tv",
+          "value": "74",
+          "value_numeric": 74.0,
+          "value_type": "approximate",
+          "unit": "C",
+          "measurement_condition": "extrapolated from stress relaxation (viscosity = 10^12 Pa·s)"
+        }
+      ]
+    }
+  ]
+}

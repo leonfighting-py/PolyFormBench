@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "doi": "10.3390/polym16142029",
+    "title": "Self-Healing and Recyclable Polyurethane/Nanocellulose Elastomer Based on the Diels–Alder Reaction",
+    "year": 2024
+  },
+  "samples": [
+    {
+      "sample_id": "EPU-DA",
+      "sample_type": "base",
+      "monomers": [
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 9.30,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 2.07,
+          "unit": "g"
+        },
+        {
+          "name": "N-hydroxyethyl maleimide (M-E)",
+          "smiles": "OCCN1C(=O)C=CC1=O",
+          "amount": 1.31,
+          "unit": "g"
+        },
+        {
+          "name": "diglycidyl ether of bisphenol A (DGEBA)",
+          "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+          "amount": 2.24,
+          "unit": "g"
+        },
+        {
+          "name": "2-furfurylamine (FA)",
+          "smiles": "NCc1ccco1",
+          "amount": 0.76,
+          "unit": "g"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Tg (DSC)",
+          "value": "50",
+          "unit": "C",
+          "condition": "as-synthesized (hard segment)"
+        },
+        {
+          "name": "Tm (DSC)",
+          "value": "160",
+          "unit": "C",
+          "condition": "as-synthesized (hard segment)"
+        },
+        {
+          "name": "char residue at 800 C",
+          "value": "2.62",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "10.88",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "544",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "10.36",
+          "unit": "MPa",
+          "condition": "reprocessed at 180 C for 5 min under 10 MPa then healed at 65 C for 24 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "554",
+          "unit": "%",
+          "condition": "reprocessed at 180 C for 5 min under 10 MPa then healed at 65 C for 24 h"
+        },
+        {
+          "name": "tensile strength loss",
+          "value": "16.18",
+          "unit": "%",
+          "condition": "hydrothermal aging at 60 C and 90% RH for 100 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-01CNF",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 9.30,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 2.07,
+          "unit": "g"
+        },
+        {
+          "name": "N-hydroxyethyl maleimide (M-E)",
+          "smiles": "OCCN1C(=O)C=CC1=O",
+          "amount": 1.31,
+          "unit": "g"
+        },
+        {
+          "name": "diglycidyl ether of bisphenol A (DGEBA)",
+          "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+          "amount": 2.24,
+          "unit": "g"
+        },
+        {
+          "name": "2-furfurylamine (FA)",
+          "smiles": "NCc1ccco1",
+          "amount": 0.76,
+          "unit": "g"
+        },
+        {
+          "name": "cellulose nanofibers (CNF)",
+          "smiles": null,
+          "amount": 0.1,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "char residue at 800 C",
+          "value": "1.26",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "12.20",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1024",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-03CNF",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 9.30,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 2.07,
+          "unit": "g"
+        },
+        {
+          "name": "N-hydroxyethyl maleimide (M-E)",
+          "smiles": "OCCN1C(=O)C=CC1=O",
+          "amount": 1.31,
+          "unit": "g"
+        },
+        {
+          "name": "diglycidyl ether of bisphenol A (DGEBA)",
+          "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+          "amount": 2.24,
+          "unit": "g"
+        },
+        {
+          "name": "2-furfurylamine (FA)",
+          "smiles": "NCc1ccco1",
+          "amount": 0.76,
+          "unit": "g"
+        },
+        {
+          "name": "cellulose nanofibers (CNF)",
+          "smiles": null,
+          "amount": 0.3,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "char residue at 800 C",
+          "value": "2.65",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "16.31",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1258",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-05CNF",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 9.30,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 2.07,
+          "unit": "g"
+        },
+        {
+          "name": "N-hydroxyethyl maleimide (M-E)",
+          "smiles": "OCCN1C(=O)C=CC1=O",
+          "amount": 1.31,
+          "unit": "g"
+        },
+        {
+          "name": "diglycidyl ether of bisphenol A (DGEBA)",
+          "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+          "amount": 2.24,
+          "unit": "g"
+        },
+        {
+          "name": "2-furfurylamine (FA)",
+          "smiles": "NCc1ccco1",
+          "amount": 0.76,
+          "unit": "g"
+        },
+        {
+          "name": "cellulose nanofibers (CNF)",
+          "smiles": null,
+          "amount": 0.5,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "char residue at 800 C",
+          "value": "2.71",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "17.19",
+          "unit": "MPa",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1215",
+          "unit": "%",
+          "condition": "as-synthesized"
+        },
+        {
+          "name": "tensile strength",
+          "value": "20.14",
+          "unit": "MPa",
+          "condition": "reprocessed at 180 C for 5 min under 10 MPa then healed at 65 C for 24 h"
+        },
+        {
+          "name": "elongation at break",
+          "value": "1230",
+          "unit": "%",
+          "condition": "reprocessed at 180 C for 5 min under 10 MPa then healed at 65 C for 24 h"
+        },
+        {
+          "name": "tensile strength loss",
+          "value": "2.39",
+          "unit": "%",
+          "condition": "hydrothermal aging at 60 C and 90% RH for 100 h"
+        }
+      ]
+    },
+    {
+      "sample_id": "EPU-DA-07CNF",
+      "sample_type": "composite",
+      "monomers": [
+        {
+          "name": "PTMG-2000",
+          "smiles": null,
+          "amount": 9.30,
+          "unit": "g"
+        },
+        {
+          "name": "isophorone diisocyanate (IPDI)",
+          "smiles": "CC1(C)CC(CC(C)(CN=C=O)C1)N=C=O",
+          "amount": 2.07,
+          "unit": "g"
+        },
+        {
+          "name": "N-hydroxyethyl maleimide (M-E)",
+          "smiles": "OCCN1C(=O)C=CC1=O",
+          "amount": 1.31,
+          "unit": "g"
+        },
+        {
+          "name": "diglycidyl ether of bisphenol A (DGEBA)",
+          "smiles": "CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1",
+          "amount": 2.24,
+          "unit": "g"
+        },
+        {
+          "name": "2-furfurylamine (FA)",
+          "smiles": "NCc1ccco1",
+          "amount": 0.76,
+          "unit": "g"
+        },
+        {
+          "name": "cellulose nanofibers (CNF)",
+          "smiles": null,
+          "amount": 0.7,
+          "unit": "wt_pct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "char residue at 800 C",
+          "value": "2.78",
+          "unit": "%",
+          "condition": "as-synthesized"
+        }
+      ]
+    }
+  ]
+}
