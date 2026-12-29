@@ -135,6 +135,75 @@ def _has_filler_keyword(text: str) -> Optional[str]:
     return None
 
 
+#: Roles excluded from the stoichiometric / conservation arithmetic.
+_AUX_ROLES = (ComponentRole.CATALYST, ComponentRole.SOLVENT, ComponentRole.FILLER_OR_NANOMATERIAL)
+
+#: Units that allow an isocyanate index r = n(NCO)/n(OH+NH2) to be computed.
+_MOLAR_UNITS = (FeedUnit.MMOL, FeedUnit.MOL_RATIO, FeedUnit.MOL_PERCENT)
+
+
+def stoichiometry_coverage(form: FormulationRecord) -> Dict[str, object]:
+    """Report whether V05 / V06 can actually run on this formulation, and why not.
+
+    Added for M3/M4 review issue D. V05 (fraction conservation) and V06 (isocyanate index)
+    only fire when every reactive component shares one comparable unit, so a formulation fed
+    in ``mass_g`` — or with missing amounts — is silently skipped. A gold paper can therefore
+    report "0 errors" while most of its formulations were never chemically checked, which
+    reads as "passed the chemistry audit" when it means "not audited".
+
+    Returns a dict with:
+
+    * ``v05_checkable`` / ``v06_checkable`` — bool
+    * ``reason`` — why the checks could not run (empty string when they can)
+    * ``reactive_units`` — the distinct units actually present among reactive components
+    """
+    non_aux = [
+        c for c in form.components
+        if c.role not in _AUX_ROLES and c.amount is not None and c.unit is not None
+    ]
+    units = sorted({c.unit.value for c in non_aux if c.unit is not None})
+
+    if not form.components:
+        return {
+            "v05_checkable": False,
+            "v06_checkable": False,
+            "reason": "no components recorded",
+            "reactive_units": [],
+        }
+    if not non_aux:
+        return {
+            "v05_checkable": False,
+            "v06_checkable": False,
+            "reason": "no reactive component carries both an amount and a unit",
+            "reactive_units": units,
+        }
+
+    pct_units = {FeedUnit.WT_PERCENT, FeedUnit.MOL_PERCENT}
+    v05 = (
+        len([c for c in non_aux if c.unit in pct_units]) >= 2
+        and len([c for c in non_aux if c.unit in pct_units]) == len(non_aux)
+    )
+    molar_items = [c for c in non_aux if c.unit in _MOLAR_UNITS]
+    v06 = bool(molar_items) and len(molar_items) == len(non_aux) and len({c.unit for c in molar_items}) == 1
+
+    if v05 or v06:
+        reason = ""
+    elif len(units) > 1:
+        reason = f"reactive components mix incompatible units ({', '.join(units)})"
+    else:
+        reason = (
+            f"reactive components are fed in {units[0]}, which cannot yield an isocyanate "
+            "index without Mn and purity data"
+        )
+
+    return {
+        "v05_checkable": v05,
+        "v06_checkable": v06,
+        "reason": reason,
+        "reactive_units": units,
+    }
+
+
 def verify_formulation(
     form: FormulationRecord,
     registry: Optional[PolymerRegistry] = None,

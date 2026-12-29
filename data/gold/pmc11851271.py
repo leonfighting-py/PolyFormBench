@@ -229,7 +229,21 @@ def build_gold() -> PaperExtraction:
         ],
     )
 
-    # Same-paper OOD CNT-filled conductive composite samples
+    # Same-paper OOD CNT-filled conductive composite samples.
+    #
+    # Annotation fix (M3/M4 review, issue C): these samples previously carried ONLY the CNT
+    # filler component and no polymer matrix at all, while still claiming two dynamic bonds.
+    # Because a filler is a free-text name with no structure, the structure set was incomplete
+    # and V04 could never verify the claim — it emitted 6 permanent
+    # V04_DYNAMIC_BOND_UNVERIFIABLE warnings (oxime_urethane + hydrogen_bond x 3 samples).
+    # The consequence was that these samples contributed almost no chemistry to the score:
+    # beyond the scope label they were inert, so a pipeline could not be tested on whether it
+    # misreads a filled system as neat.
+    #
+    # The samples are D8A2WPU-CNT-{10,15,20}%, i.e. the D8A2WPU matrix plus CNT, so the matrix
+    # components are now carried over from the D8A2WPU neat formulation (Section 2.2 feed) and
+    # the CNT filler is appended. V04 can now verify both dynamic bonds structurally, and the
+    # scope label remains the discriminating signal.
     cnt_samples = []
     for cnt_pct in (10.0, 15.0, 20.0):
         cnt_samples.append(
@@ -239,16 +253,22 @@ def build_gold() -> PaperExtraction:
                 dynamic_bonds=[DynamicBondType.OXIME_URETHANE, DynamicBondType.HYDROGEN_BOND],
                 is_waterborne=True,
                 components=[
+                    *_neat_components(include_agm=True, include_d8a2_mmol=True),
                     ComponentFeed(
                         role=ComponentRole.FILLER_OR_NANOMATERIAL,
                         filler_name="CNT",
                         amount=cnt_pct,
                         unit=FeedUnit.WT_PERCENT,
                         provenance=s37,
-                    )
+                    ),
                 ],
                 branches=[],
-                notes="Filled conductive composite sensor based on D8A2WPU matrix; OOD relative to neat elastomers.",
+                notes=(
+                    "Filled conductive composite sensor based on the D8A2WPU matrix "
+                    "(Section 2.2 feed) plus CNT at the stated wt%; OOD relative to neat "
+                    "elastomers. Matrix components are carried over from D8A2WPU so that the "
+                    "declared dynamic bonds are structurally verifiable."
+                ),
             )
         )
 

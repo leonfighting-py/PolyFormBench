@@ -15,14 +15,26 @@ from data.gold import (
     load_gold_suite,
     public_gold_paper_ids,
 )
-from polyformbench import MaterialScope, StimulusType, evaluate_paper, verify_paper
+from polyformbench import (
+    ComponentRole,
+    MaterialScope,
+    StimulusType,
+    evaluate_paper,
+    stoichiometry_coverage,
+    verify_paper,
+)
 from polyformbench.adapters import (
     KnowMat2Adapter,
     LeMatSynthAdapter,
     PolyReaderAdapter,
     resolve_abstention_signal,
 )
-from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit_sheet
+from polyformbench.audit_sheet import (
+    AUDIT_STATUS_AGENT,
+    AUDIT_STATUS_HUMAN,
+    render_dual_agent_diff,
+    render_paper_audit_sheet,
+)
 from scripts.run_eval import run_evaluation
 
 
@@ -34,7 +46,84 @@ def test_all_5_pilot_gold_papers_pass_deterministic_verifier() -> None:
         assert report.passed, f"Gold paper {pid} failed hard rules: {report.errors}"
         md, _ = render_paper_audit_sheet(paper)
         assert f"# Audit Sign-Off Sheet — `{pid}`" in md
-        assert "HUMAN_SIGNED_OFF" in md
+        # The default sheet must be honestly labelled as NOT human-signed, and must say so.
+        # (The previous assertion `assert "HUMAN_SIGNED_OFF" in md` only passed because the
+        # hard-coded template mentioned the target value in its instruction text.)
+        assert f"**Audit Status:** `{AUDIT_STATUS_AGENT}`" in md
+        assert "**Signed Off By:** — (not yet signed)" in md
+        assert "not** been signed off by a human reviewer" in md
+
+
+def test_ood_composite_samples_carry_their_matrix_components() -> None:
+    """Issue C: OOD samples must carry the matrix so their chemistry is verifiable.
+
+    Before the fix the three D8A2WPU-CNT samples held only the CNT filler while claiming
+    two dynamic bonds. A filler is a free-text name with no structure, so the structure set
+    was incomplete and V04 emitted 6 permanent V04_DYNAMIC_BOND_UNVERIFIABLE warnings —
+    the samples contributed nothing beyond a scope label.
+    """
+    paper = load_gold_suite()["PMC11851271"]
+    cnt = [f for f in paper.formulations if "CNT" in f.sample_id]
+    assert len(cnt) == 3
+
+    for f in cnt:
+        roles = {c.role for c in f.components}
+        assert ComponentRole.FILLER_OR_NANOMATERIAL in roles
+        # The D8A2WPU matrix must be present, not just the filler.
+        assert ComponentRole.ISOCYANATE in roles
+        assert ComponentRole.DYNAMIC_LINKER in roles
+        assert len(f.components) >= 6
+
+    # V04 can now verify both declared dynamic bonds -> no unverifiable warnings remain.
+    report = verify_paper(paper)
+    v04 = [i for i in report.issues if i.rule_id.startswith("V04")]
+    assert v04 == [], f"OOD samples still emit V04 warnings: {[i.path for i in v04]}"
+
+    # And the samples now actually cost component credit when the matrix is dropped.
+    gt = paper
+    pred = gt.model_copy(deep=True)
+    for f in pred.formulations:
+        if "CNT" in f.sample_id:
+            f.components = [c for c in f.components if c.role == ComponentRole.FILLER_OR_NANOMATERIAL]
+    assert evaluate_paper(pred, gt).component_f1 < 1.0
+
+
+def test_audit_sheet_reports_stoichiometry_coverage() -> None:
+    """Issue D: a `0 errors` status must not be readable as "all chemistry audited"."""
+    paper = load_gold_suite()["PMC12475146"]
+    # All 11 formulations are fed in mass_g, so neither V05 nor V06 can run.
+    assert all(not stoichiometry_coverage(f)["v06_checkable"] for f in paper.formulations)
+
+    md, _ = render_paper_audit_sheet(paper)
+    assert "Stoichiometry Audit Coverage" in md
+    assert "0 of 11" in md
+    assert "Formulations Not Covered by the Stoichiometry Audit" in md
+    assert "does not mean their chemistry was validated" in md
+    # The per-formulation reason must be given, not just a count.
+    assert "`Test_1`" in md
+    assert "cannot yield an isocyanate index" in md
+
+    # A fully checkable paper must not be reported as partially audited.
+    clean_md, _ = render_paper_audit_sheet(load_gold_suite()["PMC8434390"])
+    assert "3 of 3" in clean_md
+    assert "None — every formulation was reachable" in clean_md
+
+
+def test_audit_sheet_records_a_named_sign_off() -> None:
+    """Issue E: the status used to be hard-coded, so no signer or date could be recorded."""
+    paper = load_gold_suite()["PMC8434390"]
+
+    unsigned, _ = render_paper_audit_sheet(paper)
+    assert f"**Audit Status:** `{AUDIT_STATUS_AGENT}`" in unsigned
+    assert "not yet signed" in unsigned
+
+    signed, _ = render_paper_audit_sheet(
+        paper, audit_status=AUDIT_STATUS_HUMAN, signed_off_by="Dr. Reviewer", signed_off_at="2026-12-29"
+    )
+    assert f"**Audit Status:** `{AUDIT_STATUS_HUMAN}`" in signed
+    assert "**Signed Off By:** Dr. Reviewer" in signed
+    assert "**Signed Off At:** 2026-12-29" in signed
+    assert "not** been signed off by a human reviewer" not in signed
 
 
 def test_polyreader_adapter_on_pmc8434390_and_mixed_composite() -> None:

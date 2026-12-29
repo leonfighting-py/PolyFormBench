@@ -32,7 +32,14 @@ from .schema import (
     StimulusType,
     TreatmentBranch,
 )
-from .verifier import Severity, VerificationIssue, VerificationReport, verify_formulation, verify_paper
+from .verifier import (
+    Severity,
+    VerificationIssue,
+    VerificationReport,
+    stoichiometry_coverage,
+    verify_formulation,
+    verify_paper,
+)
 
 __all__ = [
     "AXIS_WEIGHTS",
@@ -63,6 +70,7 @@ __all__ = [
     "canonicalize_smiles",
     "ensure_chemistry_backend",
     "evaluate_paper",
+    "stoichiometry_coverage",
     "verify_dynamic_bond",
     "verify_formulation",
     "verify_paper",
