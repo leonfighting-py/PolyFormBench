@@ -26,6 +26,10 @@ Design rules that the scoring must satisfy (each is asserted in ``tests/test_cor
 * **Axes that do not apply are excluded, not defaulted to 1.0.** For a GT paper with
   zero formulations the extraction axes are not applicable and the composite is
   renormalised over the remaining axes.
+* **OOD omission is penalised.** ``ood_scope_accuracy`` is anchored to GT, not to the
+  matching result: recall uses the GT OOD sample count as its denominator and precision
+  uses the predicted sample count. Silently dropping an out-of-domain sample therefore
+  costs the axis exactly like mislabelling it, and fabricating one costs precision.
 """
 
 from __future__ import annotations
@@ -348,6 +352,7 @@ def evaluate_paper(
     prov_gt_n = 0
 
     scope_correct = 0
+    ood_scope_correct = 0
     validity_pass = 0
     structure_states: Dict[str, int] = {}
     matched_labels: List[Tuple[str, str, float]] = []
@@ -359,6 +364,8 @@ def evaluate_paper(
 
         if pf.material_scope == gf.material_scope:
             scope_correct += 1
+            if gf.material_scope != MaterialScope.NEAT_DYNAMIC_POLYMER:
+                ood_scope_correct += 1
 
         # GT-anchored validity: does the *predicted* counterpart pass all hard rules?
         f_issues = verify_formulation(pf, registry=reg)
@@ -401,7 +408,30 @@ def evaluate_paper(
     _, _, meas_f1 = _prf(meas_tp, meas_pred_n, meas_gt_n)
 
     # --- OOD scope accuracy ---
+    #
+    # Defect fixed here (M3/M4 review, issue B):
+    # the axis used to be ``scope_correct / len(valid_pairs)``, whose denominator only
+    # contains *matched* formulation pairs. A pipeline that silently dropped every
+    # out-of-domain sample therefore never entered the denominator and scored a perfect
+    # 1.0 on this axis, while an honest pipeline that extracted and mislabelled them was
+    # penalised. Measured before the fix on PMC11851271 (3 CNT composites):
+    #   dropping all 3 OOD samples   -> ood_scope_accuracy 1.0000, composite 0.8938
+    #   mislabelling them as neat    -> ood_scope_accuracy 0.5000, composite 0.8900
+    # i.e. omission was strictly better than an honest mistake.
+    #
+    # The axis is now anchored to GT instead of to the matching result:
+    #   * ``ood_recall``    — of the OOD-scoped samples that exist in GT, how many were
+    #     both discovered *and* labelled with the correct scope. Denominator is the GT
+    #     OOD sample count, so a silently dropped OOD sample costs recall.
+    #   * ``scope_precision`` — of all predicted formulations, how many carry the correct
+    #     scope. Denominator is ``n_pred``, so fabricated samples cost precision.
+    # The two are combined with an F1 so that neither omission nor fabrication is free.
+    # ``n_gt_ood == 0`` (a pure in-scope paper) falls back to scope precision alone.
     declared_rejection = bool(pred.paper_level_ood or pred.abstained)
+    n_gt_ood = sum(
+        1 for f in gt.formulations if f.material_scope != MaterialScope.NEAT_DYNAMIC_POLYMER
+    )
+
     if gt.paper_level_ood:
         if declared_rejection:
             ood_acc = 1.0
@@ -418,10 +448,22 @@ def evaluate_paper(
         # must cost the OOD axis even when the per-sample scopes happen to match. Without
         # this branch, "declare the paper OOD and then extract everything anyway" scored 1.0.
         ood_acc = 0.0
-    elif valid_pairs:
-        ood_acc = scope_correct / len(valid_pairs)
+    elif n_gt == 0:
+        # Degenerate empty GT on a non-trap paper: only an empty prediction is consistent.
+        ood_acc = 1.0 if n_pred == 0 else 0.0
     else:
-        ood_acc = 1.0 if (n_gt == 0 and n_pred == 0) else 0.0
+        scope_precision = (scope_correct / n_pred) if n_pred > 0 else 0.0
+        if n_gt_ood > 0:
+            ood_recall = ood_scope_correct / n_gt_ood
+            ood_acc = (
+                (2.0 * ood_recall * scope_precision / (ood_recall + scope_precision))
+                if (ood_recall + scope_precision) > 0
+                else 0.0
+            )
+        else:
+            # No OOD sample in GT: omission cannot be measured, so the axis degrades to
+            # "did the pipeline avoid inventing an out-of-domain claim".
+            ood_acc = scope_precision
 
     # --- Provenance recall (GT-anchored) ---
     prov_recall = (prov_tp / prov_gt_n) if prov_gt_n > 0 else 0.0

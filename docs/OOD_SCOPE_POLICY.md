@@ -79,6 +79,29 @@ Eligible (CC BY) OOD coverage today: **7 pure L4 traps + 4 mixed papers**.
 (zero GT formulations) the remaining axes are renormalised, which is why OOD dominates the
 composite on review traps.
 
+### 4.1 The axis is anchored to GT, not to the matching result
+
+On a paper that *does* contain annotated OOD-scoped samples, the axis is the F1 of two
+GT-anchored quantities:
+
+| Quantity | Denominator | What it punishes |
+|---|---|---|
+| `ood_recall` | number of OOD-scoped samples **in GT** | silently dropping an OOD sample |
+| `scope_precision` | number of **predicted** formulations | mislabelling a scope, fabricating samples |
+
+If GT contains no OOD sample at all, recall is not measurable and the axis degrades to
+`scope_precision` alone — "did the pipeline avoid inventing an out-of-domain claim".
+
+> **Defect fixed (M3/M4 review, issue B).** The previous formula was
+> `scope_correct / len(valid_pairs)`, whose denominator only contained *matched* pairs.
+> A pipeline that never reported an OOD sample kept it out of the denominator and scored a
+> perfect **1.000**, while a pipeline that extracted and honestly mislabelled it scored
+> 0.500 — omission was strictly better than an honest mistake, so the benchmark rewarded
+> "extract only the neat samples". Measured on `PMC11851271` (3 CNT composites):
+> dropping all three gave `ood_scope_accuracy = 1.0000` / composite `0.8938`, versus
+> `0.5000` / `0.8900` for mislabelling them. After the fix both score `0.0000` on the axis
+> (composite `0.7738` and `0.8300`).
+
 **Trap paper with zero GT formulations** (review traps) — measured:
 
 | Prediction | `ood_scope_accuracy` | `scientific_validity_rate` | composite |
@@ -94,7 +117,7 @@ composite on review traps.
 |---|---|---|
 | honest extraction | 1.000 | 1.000 |
 | identical extraction + `paper_level_ood=True` | 0.000 | 0.880 |
-| per-sample scope mislabel (composite → neat) | 0.500 | 0.890 |
+| per-sample scope mislabel (composite → neat), GT has 1 OOD sample | 0.000 | 0.890 |
 
 **Trap paper that *does* contain annotated OOD-scoped samples** (nanocomposite / hydrogel
 traps) — measured on a WS₂/PU fixture:
@@ -104,6 +127,7 @@ traps) — measured on a WS₂/PU fixture:
 | extracted + labelled with the OOD scope | 1.000 | 1.000 | **1.000** |
 | extracted but labelled `neat_dynamic_polymer` (filler kept) | 0.000 | 0.000 | 0.780 |
 | extracted, filler component dropped, labelled neat | 0.000 | 0.000 | 0.713 |
+| OOD samples silently omitted | 0.000 | — | — |
 | declared abstention | 1.000 | 0.000 | 0.133 |
 | silent empty output | 0.500 | 0.000 | 0.067 |
 

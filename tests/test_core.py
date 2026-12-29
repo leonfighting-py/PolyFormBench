@@ -720,7 +720,10 @@ def test_evaluator_branch_collapse_and_ood_mislabel_are_penalised() -> None:
     res = evaluate_paper(degraded, gt)
     assert res.lineage_f1 < 0.75
     assert res.measurement_f1 < 1.0  # measurements on a collapsed branch earn no credit
-    assert res.ood_scope_accuracy == 0.5
+    # The GT has exactly one OOD sample (D8A2WPU-CNT) and it is mislabelled as neat, so
+    # OOD recall is 0 and the F1 is 0. Under the pre-fix matching-anchored denominator
+    # this scored 0.5, which under-penalised a total OOD failure.
+    assert res.ood_scope_accuracy == 0.0
     assert res.n_verifier_errors >= 1
     assert res.composite_score < 1.0
 
@@ -734,9 +737,59 @@ def test_evaluator_ood_axis_has_nonzero_weight() -> None:
     mislabelled = gt.model_copy(deep=True)
     mislabelled.formulations[1].material_scope = MaterialScope.NEAT_DYNAMIC_POLYMER
     m = evaluate_paper(mislabelled, gt)
-    assert m.ood_scope_accuracy == 0.5
+    # Sole OOD sample mislabelled -> OOD recall 0 -> F1 0 (was 0.5 pre-fix).
+    assert m.ood_scope_accuracy == 0.0
     # OOD must move the composite, not just a side column.
-    assert m.composite_score < 1.0 - 0.5 * AXIS_WEIGHTS["ood_scope_accuracy"] + 1e-6
+    assert m.composite_score < 1.0 - AXIS_WEIGHTS["ood_scope_accuracy"] + 1e-6
+
+
+def test_evaluator_ood_omission_is_penalised() -> None:
+    """Silently dropping an OOD sample must cost the OOD axis (M3/M4 review, issue B).
+
+    Before the fix the denominator was ``len(valid_pairs)``, so a pipeline that never
+    reported the out-of-domain sample kept it out of the denominator and scored a perfect
+    1.0 on this axis — omission was strictly better than an honest mislabel.
+    """
+    gt = _make_clean_paper()
+    honest = evaluate_paper(gt, gt)
+    assert honest.ood_scope_accuracy == 1.0
+
+    # Omission: the OOD sample is never reported at all.
+    omitted = gt.model_copy(deep=True)
+    omitted.formulations = [f for f in omitted.formulations if f.sample_id != "D8A2WPU-CNT"]
+    m_omit = evaluate_paper(omitted, gt)
+    assert m_omit.ood_scope_accuracy == 0.0
+
+    # Mislabel: the sample is reported but with the wrong scope.
+    mislabelled = gt.model_copy(deep=True)
+    mislabelled.formulations[1].material_scope = MaterialScope.NEAT_DYNAMIC_POLYMER
+    m_mis = evaluate_paper(mislabelled, gt)
+
+    # Neither omission nor mislabel may earn OOD credit, and omission must not beat
+    # an honest mistake (that inversion was the defect).
+    assert m_omit.ood_scope_accuracy <= m_mis.ood_scope_accuracy
+    assert m_omit.composite_score < honest.composite_score
+
+    # Fabricating an extra OOD-scoped sample costs scope precision.
+    fabricated = gt.model_copy(deep=True)
+    fabricated.formulations.append(fabricated.formulations[1].model_copy(deep=True))
+    fabricated.formulations[-1].sample_id = "GHOST-CNT"
+    m_fab = evaluate_paper(fabricated, gt)
+    assert m_fab.ood_scope_accuracy < 1.0
+
+
+def test_evaluator_ood_axis_on_pure_in_scope_paper() -> None:
+    """A GT without any OOD sample falls back to scope precision and stays 1.0."""
+    gt = _make_clean_paper()
+    gt.formulations = [f for f in gt.formulations if f.sample_id != "D8A2WPU-CNT"]
+    honest = evaluate_paper(gt, gt)
+    assert honest.ood_scope_accuracy == 1.0
+
+    # Inventing an OOD claim on a paper that has none must not be free.
+    invented = gt.model_copy(deep=True)
+    invented.formulations[0].material_scope = MaterialScope.NANOCOMPOSITE_OR_FILLED
+    m = evaluate_paper(invented, gt)
+    assert m.ood_scope_accuracy == 0.0
 
 
 def test_aggregate_skips_non_applicable_axes() -> None:
