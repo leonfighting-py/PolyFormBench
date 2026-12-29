@@ -75,8 +75,56 @@ def test_polyreader_adapter_on_pmc8434390_and_mixed_composite() -> None:
     # Verify two distinct branches were reconstructed (pristine + thermal 70 C 4 h)
     assert len(adapted.formulations[0].branches) == 2
     metrics = evaluate_paper(adapted, gt)
-    assert metrics.formulation_f1 > 0.4
-    assert metrics.measurement_f1 > 0.15
+    # Thresholds tightened to the measured values (0.5000 / 0.2381) instead of the loose
+    # 0.4 / 0.15, which left ~0.10 of slack and let a chemically broken adapter through.
+    assert metrics.formulation_f1 > 0.48
+    assert metrics.measurement_f1 > 0.22
+    # The structure axis must be asserted directly: formulation_f1 is insensitive to a
+    # wrong component structure, so it cannot catch a broken SMILES mapping.
+    assert metrics.structure_states == {"match": 4}
+    assert metrics.structure_states.get("wrong_structure", 0) == 0
+
+
+def test_polyreader_adapter_detects_a_wrong_component_structure() -> None:
+    """Issue I: injecting a chemically wrong SMILES must be caught by the test suite.
+
+    Before the fix the only assertions were `formulation_f1 > 0.4` and
+    `measurement_f1 > 0.15`. Replacing HDI's SMILES with ethanol (CCO) still scored
+    formulation_f1 = 0.5000, so the suite PASSED on a broken structure mapping — the
+    tri-state structure scoring detected it correctly (wrong_structure: 1) but nothing
+    looked at that column.
+    """
+    gt = load_gold_suite()["PMC8434390"]
+    meta = {"paper_id": gt.paper_id, "doi": gt.doi, "title": gt.title, "year": gt.year, "journal": gt.journal}
+
+    def _adapt(hdi_smiles: str):
+        payload = {
+            "samples": [
+                {
+                    "sample_id": "WPU2",
+                    "sample_type": "base",
+                    "monomers": [
+                        {"name": "HDI", "smiles": hdi_smiles},
+                        {"name": "PTMG-1000"},
+                        {"name": "DMPA", "smiles": "CC(CO)(CO)C(=O)O"},
+                        {"name": "HEDS", "smiles": "OCCSSCCO"},
+                    ],
+                    "properties": [
+                        {"name": "tensile strength", "value": "2.85", "unit": "MPa", "condition": "as-synthesized"},
+                    ],
+                }
+            ]
+        }
+        return PolyReaderAdapter().adapt_raw_output(payload, meta)
+
+    correct = evaluate_paper(_adapt("O=C=NCCCCCCN=C=O"), gt)
+    wrong = evaluate_paper(_adapt("CCO"), gt)
+
+    assert correct.structure_states == {"match": 4}
+    assert wrong.structure_states.get("wrong_structure", 0) == 1
+    assert correct.component_f1 > wrong.component_f1
+    # Hiding the structure must still beat reporting a wrong one.
+    assert correct.composite_score > wrong.composite_score
 
 
 def test_knowmat2_adapter_exposes_composition_centric_gap() -> None:
@@ -117,7 +165,9 @@ def test_knowmat2_adapter_exposes_composition_centric_gap() -> None:
     metrics = evaluate_paper(adapted, gt)
     # KnowMat2 extracts property numbers but lacks monomer SMILES/oligomer components -> component_f1 == 0.0
     assert metrics.component_f1 == 0.0
-    assert metrics.measurement_f1 > 0.15
+    assert metrics.structure_states == {}
+    # Tightened from > 0.15 to the measured 0.2222.
+    assert metrics.measurement_f1 > 0.20
 
 
 def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
@@ -150,8 +200,13 @@ def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
     assert len(adapted.formulations) == 1
     assert len(adapted.formulations[0].components) == 4
     metrics = evaluate_paper(adapted, gt)
-    assert metrics.component_f1 > 0.0
-    assert metrics.measurement_f1 > 0.2
+    # `component_f1 > 0.0` had no meaningful lower bound — a single matched component
+    # passed. Tightened to the measured 0.1447, and the structure states are asserted
+    # directly because LeMat-Synth emits no SMILES at all.
+    assert metrics.component_f1 > 0.13
+    assert metrics.structure_states == {"name_only": 3, "match": 1}
+    assert metrics.structure_states.get("wrong_structure", 0) == 0
+    assert metrics.measurement_f1 > 0.30
 
 
 def test_review_trap_penalizes_secondary_ingestion() -> None:
