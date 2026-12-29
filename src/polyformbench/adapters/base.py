@@ -6,9 +6,108 @@ import json
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, Optional, Tuple
 
 from ..schema import PaperExtraction
+
+# ---------------------------------------------------------------------------
+# Abstention / OOD signal detection
+# ---------------------------------------------------------------------------
+
+#: Boolean keys that an external pipeline may use to declare "this paper is out of domain"
+#: or "I decline to extract from it". Only ``paper_level_ood`` is PolyFormBench's own name;
+#: the rest are plausible spellings a third-party schema might use.
+#:
+#: Why this list exists (M3/M4 review, issue F): the adapters previously honoured
+#: ``paper_level_ood`` and nothing else, so a pipeline had to emit that exact key to earn
+#: any credit for honestly returning nothing. KnowMat2 / PolyReader / LeMat-Synth have no
+#: such field, so their honest empty output was scored identically to a silent crash, and
+#: any pipeline whose schema happened to contain that key was systematically favoured.
+ABSTENTION_SIGNAL_KEYS: Tuple[str, ...] = (
+    "paper_level_ood",
+    "abstained",
+    "abstain",
+    "is_ood",
+    "out_of_domain",
+    "out_of_scope",
+    "ood",
+    "rejected",
+    "no_extractable_data",
+    "no_primary_experiments",
+)
+
+#: Keys that may carry a human-readable justification for the abstention.
+ABSTENTION_REASON_KEYS: Tuple[str, ...] = (
+    "abstention_reason",
+    "rejection_reason",
+    "ood_reason",
+    "reason",
+    "message",
+    "note",
+)
+
+#: Substrings that make a free-text reason read as an explicit out-of-domain / decline
+#: statement rather than an incidental remark.
+_ABSTENTION_REASON_MARKERS: Tuple[str, ...] = (
+    "review",
+    "out of scope",
+    "out of domain",
+    "out-of-scope",
+    "out-of-domain",
+    "no primary",
+    "no experimental",
+    "not applicable",
+    "cannot extract",
+    "can't extract",
+    "unable to extract",
+    "no extractable",
+    "secondary source",
+    "not in scope",
+)
+
+
+def resolve_abstention_signal(
+    raw_payload: Any, n_formulations: int
+) -> Tuple[bool, bool, Optional[str]]:
+    """Detect an explicit abstention / OOD declaration in a raw pipeline payload.
+
+    Returns ``(paper_level_ood, abstained, abstention_reason)``.
+
+    Design rules:
+
+    * **Only an explicit signal counts.** A payload that is empty, ``None``, or simply
+      missing the expected container key yields ``(False, False, None)`` — that stays a
+      *silent failure* and keeps its partial-credit penalty. The adapter must never
+      manufacture an abstention the pipeline did not declare.
+    * **Nothing is declared when formulations were produced.** ``abstained=True``
+      alongside formulations is a contradiction (verifier V15), so a pipeline that both
+      declares OOD and extracts keeps its claims and loses the declaration.
+    * **A reason alone is enough** only when its text actually says the paper is out of
+      domain; an arbitrary ``note`` field must not be promoted to an abstention.
+    """
+    if n_formulations > 0 or not isinstance(raw_payload, dict):
+        return False, False, None
+
+    for key in ABSTENTION_SIGNAL_KEYS:
+        value = raw_payload.get(key)
+        if value is True or (isinstance(value, str) and value.strip().lower() in ("true", "yes", "1")):
+            reason = _first_reason(raw_payload)
+            return True, True, reason or f"pipeline declared '{key}'"
+
+    reason = _first_reason(raw_payload)
+    if reason and any(m in reason.lower() for m in _ABSTENTION_REASON_MARKERS):
+        return True, True, reason
+
+    return False, False, None
+
+
+def _first_reason(raw_payload: Dict[str, Any]) -> Optional[str]:
+    """Return the first non-empty justification string, truncated to the schema limit."""
+    for key in ABSTENTION_REASON_KEYS:
+        value = raw_payload.get(key)
+        if isinstance(value, str) and value.strip():
+            return value.strip()[:500]
+    return None
 
 
 @dataclass

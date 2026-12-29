@@ -16,7 +16,7 @@ from ..schema import (
     PaperExtraction,
     TreatmentBranch,
 )
-from .base import BasePipelineAdapter
+from .base import BasePipelineAdapter, resolve_abstention_signal
 from .polyreader import _map_measurement_kind, _parse_condition_to_branch_key, _parse_float
 
 
@@ -84,6 +84,10 @@ class KnowMat2Adapter(BasePipelineAdapter):
                 )
             )
 
+        paper_ood, abstained, abstention_reason = resolve_abstention_signal(
+            raw_payload, len(formulations)
+        )
+
         return PaperExtraction(
             paper_id=str(paper_meta["paper_id"]),
             doi=str(paper_meta.get("doi", "")),
@@ -91,6 +95,8 @@ class KnowMat2Adapter(BasePipelineAdapter):
             year=int(paper_meta.get("year", 0)),
             journal=str(paper_meta.get("journal", "")),
             license=str(paper_meta.get("license", "CC-BY")),
-            paper_level_ood=(len(formulations) == 0 and bool(isinstance(raw_payload, dict) and raw_payload.get("paper_level_ood"))),
+            paper_level_ood=paper_ood,
+            abstained=abstained,
+            abstention_reason=abstention_reason,
             formulations=formulations,
         )

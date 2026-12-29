@@ -11,7 +11,12 @@ sys.path.insert(0, str(ROOT))
 
 from data.gold import load_gold_suite
 from polyformbench import MaterialScope, evaluate_paper, verify_paper
-from polyformbench.adapters import KnowMat2Adapter, LeMatSynthAdapter, PolyReaderAdapter
+from polyformbench.adapters import (
+    KnowMat2Adapter,
+    LeMatSynthAdapter,
+    PolyReaderAdapter,
+    resolve_abstention_signal,
+)
 from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit_sheet
 from scripts.run_eval import run_evaluation
 
@@ -173,6 +178,64 @@ def test_review_trap_penalizes_secondary_ingestion() -> None:
     )
     res_good = evaluate_paper(adapted_good, gt_review)
     assert res_good.ood_scope_accuracy == 1.0
+
+
+def test_adapters_honour_declared_abstention_signals() -> None:
+    """Issue F: an explicit abstention must be recognised whatever key the pipeline uses.
+
+    Before the fix the adapters only read ``paper_level_ood`` — a key PolyFormBench invented
+    and no third-party schema contains — so an honest empty output was scored exactly like
+    a silent crash, and any pipeline whose schema happened to carry that key was favoured.
+    """
+    gt_review = load_gold_suite()["PMC13763815"]
+    meta = {"paper_id": gt_review.paper_id, "doi": gt_review.doi, "title": gt_review.title, "year": 2026, "journal": "Materials"}
+
+    # Every adapter must map a declared signal onto abstained + a reason.
+    for adapter, empty_key in (
+        (KnowMat2Adapter(), "compositions"),
+        (PolyReaderAdapter(), "samples"),
+        (LeMatSynthAdapter(), "materials"),
+    ):
+        declared = adapter.adapt_raw_output({empty_key: [], "out_of_scope": True}, meta)
+        assert declared.abstained is True, f"{adapter.pipeline_name} ignored the signal"
+        assert declared.paper_level_ood is True
+        assert declared.abstention_reason
+        assert evaluate_paper(declared, gt_review).ood_scope_accuracy == 1.0
+
+        # A silent empty output must stay a silent failure (partial credit only).
+        silent = adapter.adapt_raw_output({empty_key: []}, meta)
+        assert silent.abstained is False, f"{adapter.pipeline_name} manufactured an abstention"
+        assert silent.paper_level_ood is False
+        assert silent.abstention_reason is None
+        assert evaluate_paper(silent, gt_review).ood_scope_accuracy == 0.5
+
+        # Declaring abstention while still extracting is a contradiction (V15) and must
+        # not earn the declaration.
+        both = adapter.adapt_raw_output(
+            {empty_key: [{"composition": "X", "sample_id": "X", "material": "X", "properties": []}], "abstained": True},
+            meta,
+        )
+        assert both.abstained is False
+        assert both.paper_level_ood is False
+        assert len(both.formulations) == 1
+
+
+def test_abstention_signal_does_not_promote_arbitrary_notes() -> None:
+    """An incidental ``note`` must never be promoted into an OOD declaration."""
+    assert resolve_abstention_signal({"note": "extraction took 3 seconds"}, 0) == (False, False, None)
+    assert resolve_abstention_signal({"note": "3 samples found"}, 0) == (False, False, None)
+
+    # A reason that actually says the paper is out of domain does count.
+    ood, abst, reason = resolve_abstention_signal(
+        {"reason": "review article, no primary experiments"}, 0
+    )
+    assert (ood, abst) == (True, True)
+    assert "review article" in reason
+
+    # Non-dict payloads and non-empty extractions never declare anything.
+    assert resolve_abstention_signal(None, 0) == (False, False, None)
+    assert resolve_abstention_signal([], 0) == (False, False, None)
+    assert resolve_abstention_signal({"abstained": True}, 3) == (False, False, None)
 
 
 def test_end_to_end_eval_runner(tmp_path: Path) -> None:
