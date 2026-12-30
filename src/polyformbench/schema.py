@@ -9,7 +9,12 @@ from __future__ import annotations
 from enum import Enum
 from typing import List, Optional
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel as PydanticModel, ConfigDict, Field, model_validator
+
+
+class BaseModel(PydanticModel):
+    model_config = ConfigDict(allow_inf_nan=False)
+
 
 
 class MaterialScope(str, Enum):
@@ -289,7 +294,7 @@ class FormulationRecord(BaseModel):
 
     def get_pristine_branch(self) -> Optional[TreatmentBranch]:
         for b in self.branches:
-            if b.stimulus == StimulusType.NONE_PRISTINE or b.cycle_index == 0:
+            if b.stimulus == StimulusType.NONE_PRISTINE and b.cycle_index == 0:
                 return b
         return None
 

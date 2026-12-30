@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "polyformbench"
-version = "0.1.0"
+version = "0.4.0"
 description = "A high-trustworthiness, auditable benchmark for evaluating AI & agentic literature extraction pipelines on multi-component dynamic polymer formulations."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -23,6 +23,7 @@ chem = [
     "rdkit>=2023.9",
 ]
 dev = [
+    "rdkit>=2023.9",
     "pytest>=8.0",
 ]
 
@@ -31,4 +32,4 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["src", "."]

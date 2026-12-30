@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""External LLM API runner for PolyFormBench M4 cross-pipeline benchmarking.
+"""Historical prompt-based API runner. Does not execute upstream pipelines.
 
 Supports any OpenAI-compatible endpoint (OpenAI, DeepSeek, OpenRouter, vLLM)
 and optional deterministic verifier self-correction loops (`--verify-loop`).

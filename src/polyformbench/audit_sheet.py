@@ -26,6 +26,7 @@ def render_paper_audit_sheet(
     n_branches = sum(len(f.branches) for f in paper.formulations)
     n_meas = sum(len(b.measurements) for f in paper.formulations for b in f.branches)
 
+    pass_text = f"{report.hard_pass_rate:.1%}" if paper.formulations else "N/A"
     lines = [
         f"# Audit Sign-Off Sheet — `{paper.paper_id}`",
         "",
@@ -34,7 +35,7 @@ def render_paper_audit_sheet(
         f"- **DOI:** `{paper.doi}` | **Journal:** {paper.journal} ({paper.year}) | **License:** `{paper.license}`",
         f"- **Evidence Tier:** `{paper.evidence_tier}` | **Has SI:** `{paper.has_si}` | **Paper-Level OOD Trap:** `{paper.paper_level_ood}`",
         f"- **Annotation Density:** **{len(paper.formulations)}** formulations · **{n_branches}** treatment branches · **{n_meas}** protocol-disambiguated measurements",
-        f"- **Deterministic Verifier Status:** {'PASS (0 hard errors)' if report.passed else f'FAIL ({len(report.errors)} hard errors)'} · {len(report.warnings)} warning(s) · Hard Pass Rate = `{report.hard_pass_rate:.1%}`",
+        f"- **Deterministic Verifier Status:** {'PASS (0 hard errors)' if report.passed else f'FAIL ({len(report.errors)} hard errors)'} · {len(report.warnings)} warning(s) · Hard Pass Rate = `{pass_text}`",
         "",
     ]
 
@@ -138,3 +139,12 @@ def render_dual_agent_diff(
         "",
     ]
     return "\n".join(lines)
+
+
+def has_human_signoff(sheet: str) -> bool:
+    """Only recognize a checked status and completed review checklist."""
+    import re
+    checklist = sheet.partition("## 4. Human Domain-Expert Sign-Off Checklist")[2]
+    items = re.findall(r"^- \[([ xX])\] (.*)$", checklist, re.M)
+    return (len(items) == 5 and all(mark.lower() == 'x' for mark, _ in items)
+            and items[-1][1].strip() == "**Audit Status:** `HUMAN_SIGNED_OFF`")

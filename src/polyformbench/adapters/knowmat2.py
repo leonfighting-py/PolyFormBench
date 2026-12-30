@@ -8,7 +8,8 @@ from __future__ import annotations
 
 from typing import Any, Dict, List, Optional
 
-from ..registry import OOD_FILLER_KEYWORDS, PolymerRegistry
+from ..registry import PolymerRegistry
+from ..verifier import _has_filler_keyword
 from ..schema import (
     FormulationRecord,
     MaterialScope,
@@ -29,7 +30,11 @@ class KnowMat2Adapter(BasePipelineAdapter):
         self.registry = registry or PolymerRegistry()
 
     def adapt_raw_output(self, raw_payload: Any, paper_meta: Dict[str, Any]) -> PaperExtraction:
-        comps = []
+        if not isinstance(raw_payload, list) and not (
+            isinstance(raw_payload, dict)
+            and isinstance(raw_payload.get("compositions", raw_payload.get("materials")), list)
+        ):
+            raise ValueError("Expected KnowMat compositions")
         if isinstance(raw_payload, dict):
             comps = raw_payload.get("compositions") or raw_payload.get("materials") or []
         elif isinstance(raw_payload, list):
@@ -40,12 +45,16 @@ class KnowMat2Adapter(BasePipelineAdapter):
             sid = str(entry.get("composition") or entry.get("material_name") or "UNKNOWN").strip()
             low_sid = sid.lower()
             scope = MaterialScope.NEAT_DYNAMIC_POLYMER
-            if any(k in low_sid for k in OOD_FILLER_KEYWORDS):
-                scope = MaterialScope.HYDROGEL_OR_ORGANOGEL if "hydrogel" in low_sid else MaterialScope.NANOCOMPOSITE_OR_FILLED
+            if _has_filler_keyword(low_sid):
+                scope = (
+                    MaterialScope.HYDROGEL_OR_ORGANOGEL
+                    if "hydrogel" in low_sid
+                    else MaterialScope.NANOCOMPOSITE_OR_FILLED
+                )
 
             branches_map: Dict[str, TreatmentBranch] = {}
-            for p in entry.get("properties", []) or []:
-                pname = str(p.get("property_name") or "")
+            for p in entry.get("properties_of_composition") or entry.get("properties") or []:
+                pname = str(p.get("property_name") or p.get("standard_property_name") or "")
                 psym = str(p.get("property_symbol") or "")
                 pcond = str(p.get("measurement_condition") or "")
                 pinfo = str(p.get("additional_information") or "")
@@ -91,6 +100,9 @@ class KnowMat2Adapter(BasePipelineAdapter):
             year=int(paper_meta.get("year", 0)),
             journal=str(paper_meta.get("journal", "")),
             license=str(paper_meta.get("license", "CC-BY")),
-            paper_level_ood=(len(formulations) == 0 and bool(isinstance(raw_payload, dict) and raw_payload.get("paper_level_ood"))),
+            paper_level_ood=(
+                len(formulations) == 0
+                and bool(isinstance(raw_payload, dict) and raw_payload.get("paper_level_ood"))
+            ),
             formulations=formulations,
         )

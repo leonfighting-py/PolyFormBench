@@ -1,12 +1,4 @@
-"""Faithful prompt & schema templates for M4 Cross-Pipeline Benchmarking.
-
-Each template mirrors the exact production output schema audited from the
-corresponding public GitHub repository (see AUDIT_LOG.md Entry 006):
-  - knowmat2      : hasan-sayeed/KnowMat2 (`CompositionList`)
-  - lematsynth    : LeMaterial/lematerial-llm-synthesis (`[{material, synthesis, performance}]`)
-  - polyreader    : Chenghao-Wu/PolyReader (`ExtractionResult`)
-  - native        : PolyFormBench `PaperExtraction` (Pydantic v2 JSON)
-"""
+"""Historical M4 prompt simulations. These simplified formats do not run the upstream systems."""
 
 from __future__ import annotations
 

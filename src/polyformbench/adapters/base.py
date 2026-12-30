@@ -55,6 +55,10 @@ class NativePolyFormAdapter(BasePipelineAdapter):
     def adapt_raw_output(self, raw_payload: Any, paper_meta: Dict[str, Any]) -> PaperExtraction:
         if isinstance(raw_payload, PaperExtraction):
             return raw_payload
+        if not isinstance(raw_payload, dict) or not isinstance(raw_payload.get("formulations"), list):
+            raise ValueError("Expected a native formulations array")
+        if raw_payload.get("paper_id", paper_meta["paper_id"]) != paper_meta["paper_id"]:
+            raise ValueError("Prediction ID differs from filename")
         merged = dict(paper_meta)
         merged.update(raw_payload)
         return PaperExtraction.model_validate(merged)

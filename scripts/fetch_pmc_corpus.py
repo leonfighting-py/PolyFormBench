@@ -41,14 +41,17 @@ def _elem_text(elem: ET.Element | None) -> str:
 def _render_table_wrap(tw: ET.Element) -> str:
     label = _elem_text(tw.find("label"))
     caption = _elem_text(tw.find("caption"))
-    header_line = f"### {label}: {caption}".strip(": ") if (label or caption) else "### Table"
+    header_line = f"### {label or 'Table'}" + (f": {caption}" if caption else "")
     lines: List[str] = ["", header_line, ""]
 
     table = tw.find(".//table")
     if table is not None:
         rows: List[List[str]] = []
         for tr in table.findall(".//tr"):
-            cells = [_clean_text("".join(c.itertext())).replace("|", "\\|") for c in tr if c.tag in ("th", "td")]
+            cells = []
+            for cell in tr:
+                if cell.tag in {"th","td"}:
+                    cells.extend([_elem_text(cell).replace("|", "\\|")] * max(1,int(cell.get("colspan","1"))))
             if cells:
                 rows.append(cells)
         if rows:
@@ -108,7 +111,9 @@ def _render_section(sec: ET.Element, level: int = 2) -> List[str]:
 
 def jats_xml_to_markdown(xml_bytes: bytes, pmcid: str) -> str:
     root = ET.fromstring(xml_bytes)
-    article = root.find(".//article")
+    for el in root.iter():
+        el.tag = el.tag.rsplit("}",1)[-1]
+    article = root if root.tag=="article" else root.find(".//article")
     if article is None:
         raise ValueError(f"No <article> element found in JATS XML for {pmcid}")
 
@@ -146,8 +151,26 @@ def jats_xml_to_markdown(xml_bytes: bytes, pmcid: str) -> str:
     if abstract:
         lines.extend(["## Abstract", "", abstract, ""])
 
+    # Some publishers nest tables in paragraphs or wrapper groups. Hoist
+    # these before itertext() flattens their headers into unstructured text.
+    extras = []
+    def detach_nested(parent, visible):
+        for child in list(parent):
+            if child.tag == "table-wrap" and not visible:
+                extras.append(_render_table_wrap(child))
+                idx = list(parent).index(child)
+                previous = parent[idx-1] if idx else None
+                if previous is None:
+                    parent.text = (parent.text or "") + (child.tail or "")
+                else:
+                    previous.tail = (previous.tail or "") + (child.tail or "")
+                parent.remove(child)
+            elif child.tag != "table-wrap":
+                detach_nested(child, visible and child.tag == "sec")
+
     body = article.find(".//body")
     if body is not None:
+        detach_nested(body, True)
         for child in body:
             if child.tag == "sec":
                 lines.extend(_render_section(child, level=2))
@@ -165,6 +188,7 @@ def jats_xml_to_markdown(xml_bytes: bytes, pmcid: str) -> str:
     # Include floated tables/figures (floats-group) if publisher separated them from body
     floats = article.find(".//floats-group")
     if floats is not None:
+        detach_nested(floats, True)
         for child in floats:
             if child.tag == "table-wrap":
                 lines.append(_render_table_wrap(child))
@@ -173,6 +197,7 @@ def jats_xml_to_markdown(xml_bytes: bytes, pmcid: str) -> str:
                 if ft:
                     lines.append(ft)
 
+    lines.extend(extras)
     return "\n".join(lines).strip() + "\n"
 
 

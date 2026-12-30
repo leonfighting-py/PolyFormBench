@@ -104,7 +104,7 @@ def canonicalize_smiles(smiles: str) -> Optional[str]:
     if not smiles or not smiles.strip():
         return None
     if not HAS_RDKIT:
-        return smiles.strip()
+        raise RuntimeError("RDKit is required to canonicalize SMILES")
     mol = Chem.MolFromSmiles(smiles.strip())
     if mol is None:
         return None

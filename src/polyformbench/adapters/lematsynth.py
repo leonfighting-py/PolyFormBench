@@ -9,12 +9,11 @@ from __future__ import annotations
 import re
 from typing import Any, Dict, List, Optional
 
-from ..registry import OOD_FILLER_KEYWORDS, PolymerRegistry
+from ..registry import PolymerRegistry
+from ..verifier import _has_filler_keyword
 from ..schema import (
     ComponentFeed,
     ComponentRole,
-    DynamicBondType,
-    FeedUnit,
     FormulationRecord,
     MaterialScope,
     Measurement,
@@ -24,26 +23,14 @@ from ..schema import (
     TreatmentBranch,
 )
 from .base import BasePipelineAdapter
-from .polyreader import _infer_role_and_bonds, _map_measurement_kind, _parse_condition_to_branch_key, _parse_float
-
-
-def _map_feed_unit(unit_str: Optional[str]) -> Optional[FeedUnit]:
-    if not unit_str:
-        return None
-    u = unit_str.strip().lower()
-    if u in ("g", "gram", "grams"):
-        return FeedUnit.MASS_G
-    if u in ("mmol", "millimole", "millimoles"):
-        return FeedUnit.MMOL
-    if u in ("wt%", "wt %", "wt_pct", "weight %", "%"):
-        return FeedUnit.WT_PERCENT
-    if u in ("mol%", "mol %", "mol_pct"):
-        return FeedUnit.MOL_PERCENT
-    if "ratio" in u or u in ("equiv", "eq", "mol"):
-        return FeedUnit.MOL_RATIO
-    if u == "phr":
-        return FeedUnit.PHR
-    return None
+from .polyreader import (
+    _infer_role,
+    _map_feed_unit,
+    _condition_text,
+    _map_measurement_kind,
+    _parse_condition_to_branch_key,
+    _parse_float,
+)
 
 
 class LeMatSynthAdapter(BasePipelineAdapter):
@@ -55,6 +42,10 @@ class LeMatSynthAdapter(BasePipelineAdapter):
         self.registry = registry or PolymerRegistry()
 
     def adapt_raw_output(self, raw_payload: Any, paper_meta: Dict[str, Any]) -> PaperExtraction:
+        if not isinstance(raw_payload, list) and not (
+            isinstance(raw_payload, dict) and ("materials" in raw_payload or raw_payload.get("material"))
+        ):
+            raise ValueError("Expected LeMat-Synth material(s)")
         if isinstance(raw_payload, dict) and "materials" in raw_payload:
             items = raw_payload["materials"]
         elif isinstance(raw_payload, list):
@@ -69,11 +60,14 @@ class LeMatSynthAdapter(BasePipelineAdapter):
 
             scope = MaterialScope.NEAT_DYNAMIC_POLYMER
             low_sid = sid.lower()
-            if any(k in low_sid for k in OOD_FILLER_KEYWORDS):
-                scope = MaterialScope.HYDROGEL_OR_ORGANOGEL if "hydrogel" in low_sid else MaterialScope.NANOCOMPOSITE_OR_FILLED
+            if _has_filler_keyword(low_sid):
+                scope = (
+                    MaterialScope.HYDROGEL_OR_ORGANOGEL
+                    if "hydrogel" in low_sid
+                    else MaterialScope.NANOCOMPOSITE_OR_FILLED
+                )
 
             components: List[ComponentFeed] = []
-            bond_set: List[DynamicBondType] = []
 
             for sm in syn.get("starting_materials", []) or []:
                 raw_name = str(sm.get("name") or "").strip()
@@ -101,40 +95,50 @@ class LeMatSynthAdapter(BasePipelineAdapter):
                     )
                     continue
 
-                # Skip auxiliary solvents/trace catalysts using strict word boundaries
-                # (prevents 'thf' from matching 'PTHF-1000' or 'ethanol' matching 'triethanolamine')
-                if any(
-                    re.search(rf"(?<![a-z0-9]){re.escape(s)}(?![a-z0-9])", low_n)
-                    for s in ("water", "deionized water", "thf", "tetrahydrofuran", "dmf", "dmac", "acetone", "ethanol", "dbtdl")
-                ):
-                    continue
+                role = _infer_role(raw_name, self.registry)
+                if low_n in {
+                    "water",
+                    "deionized water",
+                    "thf",
+                    "tetrahydrofuran",
+                    "dmf",
+                    "dmac",
+                    "acetone",
+                    "ethanol",
+                }:
+                    role = ComponentRole.SOLVENT
+                elif low_n == "dbtdl":
+                    role = ComponentRole.CATALYST
+                if role == ComponentRole.FILLER_OR_NANOMATERIAL:
+                    components.append(ComponentFeed(role=role, filler_name=raw_name, amount=amt, unit=unit))
                 else:
-                    role, bonds = _infer_role_and_bonds(raw_name, self.registry)
-                    for b in bonds:
-                        if b not in bond_set:
-                            bond_set.append(b)
-                    if role == ComponentRole.FILLER_OR_NANOMATERIAL:
-                        components.append(ComponentFeed(role=role, filler_name=raw_name, amount=amt, unit=unit))
-                    else:
-                        reg_m = self.registry.resolve_monomer(raw_name)
-                        # LeMat-Synth does not output SMILES; registry lookup only provides canonical ID if exact known monomer
-                        components.append(
-                            ComponentFeed(
-                                role=role,
-                                monomer=MonomerSpec(
-                                    canonical_id=reg_m.canonical_id if reg_m else raw_name,
-                                    raw_name_in_paper=raw_name,
-                                    smiles=None,  # Faithfully preserve that LeMat-Synth does not emit SMILES
-                                ),
-                                amount=amt,
-                                unit=unit,
-                            )
+                    reg_m = self.registry.resolve_monomer(raw_name)
+                    # LeMat-Synth does not output SMILES; registry lookup only provides canonical ID if exact known monomer
+                    components.append(
+                        ComponentFeed(
+                            role=role,
+                            monomer=MonomerSpec(
+                                canonical_id=reg_m.canonical_id if reg_m else raw_name,
+                                raw_name_in_paper=raw_name,
+                                smiles=None,  # Faithfully preserve that LeMat-Synth does not emit SMILES
+                            ),
+                            amount=amt,
+                            unit=unit,
                         )
-
+                    )
             branches_map: Dict[str, TreatmentBranch] = {}
-            for perf in item.get("performance", []) or item.get("properties", []) or []:
-                pname = str(perf.get("name") or perf.get("property") or "")
-                pcond = str(perf.get("condition") or perf.get("conditions") or "")
+            performance = item.get("performance") or item.get("properties") or []
+            if isinstance(performance, dict):
+                # Raw curves are not scalar endpoints. Keep them in the archived
+                # payload and count them separately in the conversion diagnostics.
+                performance = (
+                    performance.get("properties")
+                    or performance.get("measurements")
+                    or ([performance] if "value" in performance else [])
+                )
+            for perf in performance:
+                pname = str(perf.get("name") or perf.get("property") or perf.get("property_name") or "")
+                pcond = _condition_text(perf.get("condition") or perf.get("conditions"))
                 kind = _map_measurement_kind(pname, "", pcond)
                 val = _parse_float(perf.get("value"))
                 if kind is None or val is None:
@@ -156,7 +160,6 @@ class LeMatSynthAdapter(BasePipelineAdapter):
                 FormulationRecord(
                     sample_id=sid,
                     material_scope=scope,
-                    dynamic_bonds=bond_set,
                     components=components,
                     branches=list(branches_map.values()),
                 )
@@ -169,6 +172,9 @@ class LeMatSynthAdapter(BasePipelineAdapter):
             year=int(paper_meta.get("year", 0)),
             journal=str(paper_meta.get("journal", "")),
             license=str(paper_meta.get("license", "CC-BY")),
-            paper_level_ood=(len(formulations) == 0 and bool(isinstance(raw_payload, dict) and raw_payload.get("paper_level_ood"))),
+            paper_level_ood=(
+                len(formulations) == 0
+                and bool(isinstance(raw_payload, dict) and raw_payload.get("paper_level_ood"))
+            ),
             formulations=formulations,
         )

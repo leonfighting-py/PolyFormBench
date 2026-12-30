@@ -28,7 +28,10 @@ def main() -> int:
     for pid, paper in suite.items():
         md, report = render_paper_audit_sheet(paper)
         out_path = out_dir / f"{pid}_audit.md"
-        out_path.write_text(md, encoding="utf-8")
+        if out_path.exists() and "[x]" in out_path.read_text(encoding="utf-8").lower():
+            print(f"Preserving human review edits in {out_path}")
+        else:
+            out_path.write_text(md, encoding="utf-8")
 
         n_b = sum(len(f.branches) for f in paper.formulations)
         n_m = sum(len(b.measurements) for f in paper.formulations for b in f.branches)

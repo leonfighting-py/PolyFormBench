@@ -1,3 +1,5 @@
+> **Historical v0.3 prompt simulations.** Scores below were generated from simplified schema prompts. They cannot be attributed to the named upstream projects. See the [v0.4 corrections](../../docs/V04_EVALUATION.md).
+
 # PolyFormBench M4 Cross-Pipeline Benchmarking Analysis (`v0.3`)
 
 **Date:** 2026-12-29  

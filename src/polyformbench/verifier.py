@@ -11,6 +11,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 from typing import Dict, List, Optional
 
+from .units import canonical_value
 from .registry import (
     DYNAMIC_BOND_SMARTS,
     HAS_RDKIT,
@@ -19,7 +20,6 @@ from .registry import (
 )
 from .schema import (
     ComponentRole,
-    DynamicBondType,
     FeedUnit,
     FormulationRecord,
     MaterialScope,
@@ -49,6 +49,7 @@ class VerificationIssue:
 class VerificationReport:
     paper_id: str
     issues: List[VerificationIssue] = field(default_factory=list)
+    rule_coverage: Dict[str, int] = field(default_factory=dict)
     total_formulations: int = 0
     formulations_passing_hard_rules: int = 0
 
@@ -67,7 +68,7 @@ class VerificationReport:
     @property
     def hard_pass_rate(self) -> float:
         if self.total_formulations == 0:
-            return 1.0
+            return 0.0
         return self.formulations_passing_hard_rules / self.total_formulations
 
 
@@ -117,8 +118,13 @@ def verify_formulation(
     form: FormulationRecord,
     registry: Optional[PolymerRegistry] = None,
     prefix: str = "",
+    checked: Optional[set[str]] = None,
 ) -> List[VerificationIssue]:
     """Run all deterministic chemical, stoichiometric, physical, and scope checks on one formulation."""
+    if not HAS_RDKIT:
+        raise RuntimeError("RDKit is required for verification. Install .[chem].")
+    checked = set() if checked is None else checked
+    checked.add("V10")
     reg = registry or PolymerRegistry()
     issues: List[VerificationIssue] = []
     base = prefix or f"formulations[{form.sample_id}]"
@@ -134,6 +140,7 @@ def verify_formulation(
             continue
 
         if comp.monomer is not None:
+            checked.add("V03")
             mon = comp.monomer
             # V03: Check oligomer misclassified as small-molecule monomer
             if reg.looks_like_oligomer_name(mon.raw_name_in_paper) or reg.looks_like_oligomer_name(mon.canonical_id):
@@ -153,6 +160,7 @@ def verify_formulation(
 
             if mon.smiles:
                 if HAS_RDKIT:
+                    checked.add("V01")
                     mol = Chem.MolFromSmiles(mon.smiles)
                     if mol is None:
                         issues.append(
@@ -166,7 +174,14 @@ def verify_formulation(
                     else:
                         valid_smiles.append(mon.smiles)
                         # V02: Disconnected fragment or unphysical radical check
-                        if "." in mon.smiles:
+                        checked.add("V02")
+                        fragments = Chem.GetMolFrags(mol, asMols=True)
+                        ion_pair = (
+                            comp.role in (ComponentRole.CATALYST, ComponentRole.SOLVENT)
+                            and len(fragments) > 1 and Chem.GetFormalCharge(mol) == 0
+                            and all(Chem.GetFormalCharge(f) != 0 for f in fragments)
+                        )
+                        if len(fragments) > 1 and not ion_pair:
                             issues.append(
                                 VerificationIssue(
                                     rule_id="V02_SMILES_DISCONNECTED_FRAGMENT",
@@ -192,6 +207,8 @@ def verify_formulation(
                                 )
                             )
 
+            if mon.is_custom_synthesized:
+                checked.add("V12")
             if mon.is_custom_synthesized and mon.provenance is None:
                 issues.append(
                     VerificationIssue(
@@ -206,6 +223,7 @@ def verify_formulation(
             oli = comp.oligomer
             reg_oli = reg.resolve_oligomer(oli.canonical_id) or reg.resolve_oligomer(oli.raw_name_in_paper)
             if oli.mn_g_mol is not None and reg_oli is not None:
+                checked.add("V09")
                 if not (reg_oli.typical_mn_min * 0.2 <= oli.mn_g_mol <= reg_oli.typical_mn_max * 5.0):
                     issues.append(
                         VerificationIssue(
@@ -239,6 +257,7 @@ def verify_formulation(
     if valid_smiles and form.material_scope == MaterialScope.NEAT_DYNAMIC_POLYMER:
         for dbond in form.dynamic_bonds:
             if dbond in DYNAMIC_BOND_SMARTS:
+                checked.add("V04")
                 if not _match_smarts(valid_smiles, DYNAMIC_BOND_SMARTS[dbond]):
                     issues.append(
                         VerificationIssue(
@@ -256,11 +275,12 @@ def verify_formulation(
     non_aux = [
         c for c in form.components
         if c.role not in (ComponentRole.CATALYST, ComponentRole.SOLVENT, ComponentRole.FILLER_OR_NANOMATERIAL)
-        and c.amount is not None and c.unit is not None
+
     ]
     for pct_unit in (FeedUnit.WT_PERCENT, FeedUnit.MOL_PERCENT):
-        pct_items = [c for c in non_aux if c.unit == pct_unit]
+        pct_items = [c for c in non_aux if c.unit == pct_unit and c.amount is not None]
         if len(pct_items) >= 2 and len(pct_items) == len(non_aux):
+            checked.add("V05")
             total = sum(c.amount for c in pct_items if c.amount is not None)
             if not (97.5 <= total <= 102.5):
                 issues.append(
@@ -276,7 +296,7 @@ def verify_formulation(
 
     # --- 5. Stoichiometric Isocyanate Index r = n(NCO)/n(OH+NH2) Check (V06) ---
     molar_units = {FeedUnit.MMOL, FeedUnit.MOL_RATIO, FeedUnit.MOL_PERCENT}
-    molar_items = [c for c in non_aux if c.unit in molar_units]
+    molar_items = [c for c in non_aux if c.unit in molar_units and c.amount is not None]
     if molar_items and len(molar_items) == len(non_aux):
         # All reactive components share the same molar unit
         unit_set = {c.unit for c in molar_items}
@@ -296,7 +316,8 @@ def verify_formulation(
                     fn = None
 
                 if fn is None:
-                    continue
+                    nco_eq = 0.0
+                    break
                 if c.role == ComponentRole.ISOCYANATE:
                     nco_eq += amt * fn
                 elif c.role in (
@@ -309,6 +330,7 @@ def verify_formulation(
                     oh_eq += amt * fn
 
             if nco_eq > 0 and oh_eq > 0:
+                checked.add("V06")
                 r_calc = nco_eq / oh_eq
                 if not (0.3 <= r_calc <= 4.0):
                     issues.append(
@@ -339,10 +361,13 @@ def verify_formulation(
     pristine_vals: Dict[MeasurementKind, float] = {}
     if pristine:
         for m in pristine.measurements:
-            pristine_vals[m.kind] = m.value
+            value = canonical_value(m)
+            if value is not None:
+                pristine_vals[m.kind] = value
 
     seen_branch_ids = set()
     for b_idx, branch in enumerate(form.branches):
+        checked.add("V13")
         bpath = f"{base}.branches[{branch.branch_id}]"
         if branch.branch_id in seen_branch_ids:
             issues.append(
@@ -358,12 +383,18 @@ def verify_formulation(
         branch_vals: Dict[MeasurementKind, float] = {}
         for m_idx, m in enumerate(branch.measurements):
             mpath = f"{bpath}.measurements[{m_idx}:{m.kind.value}]"
-            branch_vals[m.kind] = m.value
+            checked.update(("V09", "V11", "V12"))
+            value = canonical_value(m)
+            if value is None:
+                issues.append(VerificationIssue("V09_INVALID_UNIT_OR_VALUE", Severity.ERROR,
+                    mpath, f"Cannot normalize {m.value} {m.unit} for {m.kind.value}"))
+                continue
+            branch_vals[m.kind] = value
 
             # V09: Physical bounds
             if m.kind in PHYSICAL_BOUNDS:
                 lo, hi = PHYSICAL_BOUNDS[m.kind]
-                if not (lo <= m.value <= hi):
+                if not (lo <= value <= hi):
                     issues.append(
                         VerificationIssue(
                             rule_id="V09_PHYSICAL_RANGE_VIOLATION",
@@ -409,6 +440,7 @@ def verify_formulation(
                 MeasurementKind.TENSILE_STRENGTH_MPA in pristine_vals
                 and MeasurementKind.TENSILE_STRENGTH_MPA in branch_vals
             ):
+                checked.add("V07")
                 s0 = pristine_vals[MeasurementKind.TENSILE_STRENGTH_MPA]
                 sh = branch_vals[MeasurementKind.TENSILE_STRENGTH_MPA]
                 if s0 > 0 and sh > 1.10 * s0:
@@ -427,6 +459,7 @@ def verify_formulation(
                         )
                     )
                 if MeasurementKind.HEALING_EFF_STRESS_PCT in branch_vals and s0 > 0:
+                    checked.add("V08")
                     eta_rep = branch_vals[MeasurementKind.HEALING_EFF_STRESS_PCT]
                     eta_calc = (sh / s0) * 100.0
                     if abs(eta_rep - eta_calc) > 5.0:
@@ -451,6 +484,7 @@ def verify_formulation(
                 e0 = pristine_vals[MeasurementKind.ELONGATION_AT_BREAK_PCT]
                 eh = branch_vals[MeasurementKind.ELONGATION_AT_BREAK_PCT]
                 if e0 > 0:
+                    checked.add("V08")
                     eta_rep = branch_vals[MeasurementKind.HEALING_EFF_STRAIN_PCT]
                     eta_calc = (eh / e0) * 100.0
                     if abs(eta_rep - eta_calc) > 5.0:
@@ -474,6 +508,8 @@ def verify_paper(
     registry: Optional[PolymerRegistry] = None,
 ) -> VerificationReport:
     """Verify all formulations in a PaperExtraction and aggregate report statistics."""
+    if not HAS_RDKIT:
+        raise RuntimeError("RDKit is required for verification. Install .[chem].")
     reg = registry or PolymerRegistry()
     report = VerificationReport(
         paper_id=paper.paper_id,
@@ -482,7 +518,9 @@ def verify_paper(
 
     seen_sample_ids = set()
     for form in paper.formulations:
-        if form.sample_id in seen_sample_ids:
+        sid = form.sample_id.strip().casefold()
+        duplicate = sid in seen_sample_ids
+        if duplicate:
             report.issues.append(
                 VerificationIssue(
                     rule_id="V14_DUPLICATE_SAMPLE_ID",
@@ -494,11 +532,14 @@ def verify_paper(
                     ),
                 )
             )
-        seen_sample_ids.add(form.sample_id)
+        seen_sample_ids.add(sid)
 
-        f_issues = verify_formulation(form, registry=reg)
+        checked = {"V14"}
+        f_issues = verify_formulation(form, registry=reg, checked=checked)
+        for rule in sorted(checked):
+            report.rule_coverage[rule] = report.rule_coverage.get(rule, 0) + 1
         report.issues.extend(f_issues)
-        if not any(i.severity == Severity.ERROR for i in f_issues):
+        if not duplicate and not any(i.severity == Severity.ERROR for i in f_issues):
             report.formulations_passing_hard_rules += 1
 
     return report

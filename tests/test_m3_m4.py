@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import json
 import sys
 from pathlib import Path
 
@@ -12,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 from data.gold import load_gold_suite
 from polyformbench import MaterialScope, evaluate_paper, verify_paper
 from polyformbench.adapters import KnowMat2Adapter, LeMatSynthAdapter, PolyReaderAdapter
-from polyformbench.audit_sheet import render_dual_agent_diff, render_paper_audit_sheet
+from polyformbench.audit_sheet import has_human_signoff, render_dual_agent_diff, render_paper_audit_sheet
 from scripts.run_eval import run_evaluation
 
 
@@ -33,14 +32,14 @@ def test_all_25_gold_papers_pass_deterministic_verifier() -> None:
         assert report.passed, f"Gold paper {pid} failed hard rules: {report.errors}"
         md, _ = render_paper_audit_sheet(paper)
         assert f"# Audit Sign-Off Sheet — `{pid}`" in md
-        assert "HUMAN_SIGNED_OFF" in md
+        assert not has_human_signoff(md)
 
 
 def test_polyreader_adapter_on_pmc8434390_and_mixed_composite() -> None:
     gt_suite = load_gold_suite()
     gt = gt_suite["PMC8434390"]
 
-    # Schema-faithful Chenghao-Wu/PolyReader ExtractionResult payload
+    # Legacy prompt fixture for Chenghao-Wu/PolyReader ExtractionResult payload
     pr_payload = {
         "metadata": {"doi": gt.doi, "title": gt.title, "year": 2021},
         "samples": [
@@ -74,14 +73,15 @@ def test_polyreader_adapter_on_pmc8434390_and_mixed_composite() -> None:
     # Verify two distinct branches were reconstructed (pristine + thermal 70 C 4 h)
     assert len(adapted.formulations[0].branches) == 2
     metrics = evaluate_paper(adapted, gt)
-    assert metrics.formulation_f1 > 0.4
+    assert metrics.sample_f1 == 0.5
+    assert metrics.formulation_f1 == 0  # missing feeds and dynamic bonds
     assert metrics.measurement_f1 > 0.15
 
 
 def test_knowmat2_adapter_exposes_composition_centric_gap() -> None:
     gt = load_gold_suite()["PMC9042070"]
 
-    # Schema-faithful hasan-sayeed/KnowMat2 CompositionList payload
+    # Legacy prompt fixture for hasan-sayeed/KnowMat2 CompositionList payload
     km_payload = {
         "compositions": [
             {
@@ -122,7 +122,7 @@ def test_knowmat2_adapter_exposes_composition_centric_gap() -> None:
 def test_lematsynth_adapter_maps_starting_materials_without_smiles() -> None:
     gt = load_gold_suite()["PMC12475146"]
 
-    # Schema-faithful LeMaterial/lematerial-llm-synthesis per-material bundle
+    # Legacy prompt fixture for LeMaterial/lematerial-llm-synthesis per-material bundle
     lm_payload = [
         {
             "material": "WPU-VAN-OH",
@@ -206,7 +206,7 @@ def test_end_to_end_eval_runner(tmp_path: Path) -> None:
     out_dir = tmp_path / "eval_out"
     pred_dir.mkdir()
 
-    # Export Gold suite as native JSON predictions -> must score 1.0 across all 5 papers
+    # Export Gold suite as native JSON predictions -> must score 1.0 across all 25 papers
     for pid, paper in suite.items():
         (pred_dir / f"{pid}.json").write_text(paper.model_dump_json(indent=2), encoding="utf-8")
 

@@ -209,3 +209,7 @@
   - *Post-hoc Diagnostic Ablation (Backbone-Only `Comp F1`, official v0.3 Leaderboard unchanged):* Excluding `solvent`/`catalyst` raises `Native (+ Verifier)` `Comp F1` from `0.7725 → 0.8766` (`+0.1041`, `Composite: 0.9127`) while lowering `PolyReader` (`0.6693 → 0.6557`), explaining the slight `L2_cross_si` sub-tier reversal and motivating dual Backbone/Auxiliary F1 + role-scoped salt `V02` rules in v0.4.
 - **Verification:** `pytest -v` passed **11/11 tests in 6.34s**; `YouZhengwei-Lab` confirmed untouched.
 
+
+## 2026-12-30 — v0.4 offline evaluation correction
+
+Reclassified the five M4 arms as prompt simulations. Replayed 125 archived predictions and kept original predictions, article inputs and annotation builders unchanged. Separated sample and formulation scoring, normalized units and removed verifier rewards. Added adapter regression checks, explicit rejection semantics, missing-file and comparison guards, source preflight and checked human review status. Fixed nested JATS table handling for future imports. See [the protocol and unresolved evidence queue](docs/V04_EVALUATION.md). No model API or upstream pipeline was run.
