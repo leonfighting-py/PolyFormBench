@@ -12,7 +12,8 @@ def conversion_counts(adapter, raw, paper):
     elif adapter == "polyreader":
         items = raw.get("samples", [raw])
     elif adapter == "knowmat2":
-        items = raw.get("compositions") or raw.get("materials") or []
+        inner = raw.get("final_extracted_data") if isinstance(raw.get("final_extracted_data"), dict) else raw
+        items = inner.get("compositions") or inner.get("materials") or []
     else:
         items = raw.get("materials", [raw])
 
@@ -23,7 +24,8 @@ def conversion_counts(adapter, raw, paper):
             components = row.get("components") or []
             props = [m for b in row.get("branches", []) for m in b.get("measurements", [])]
         elif adapter == "lematsynth":
-            components = (row.get("synthesis") or {}).get("starting_materials") or []
+            syn = row.get("synthesis") if isinstance(row.get("synthesis"), dict) else row
+            components = syn.get("starting_materials") or []
             props = row.get("performance") or row.get("properties") or []
             if isinstance(props, dict):
                 counts["unmapped_plot_series"] += len(props.get("plot_data") or [])

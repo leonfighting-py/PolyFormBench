@@ -30,15 +30,18 @@ class KnowMat2Adapter(BasePipelineAdapter):
         self.registry = registry or PolymerRegistry()
 
     def adapt_raw_output(self, raw_payload: Any, paper_meta: Dict[str, Any]) -> PaperExtraction:
-        if not isinstance(raw_payload, list) and not (
-            isinstance(raw_payload, dict)
-            and isinstance(raw_payload.get("compositions", raw_payload.get("materials")), list)
+        payload = raw_payload
+        if isinstance(payload, dict) and isinstance(payload.get("final_extracted_data"), dict):
+            payload = payload["final_extracted_data"]
+        if not isinstance(payload, list) and not (
+            isinstance(payload, dict)
+            and isinstance(payload.get("compositions", payload.get("materials")), list)
         ):
             raise ValueError("Expected KnowMat compositions")
-        if isinstance(raw_payload, dict):
-            comps = raw_payload.get("compositions") or raw_payload.get("materials") or []
-        elif isinstance(raw_payload, list):
-            comps = raw_payload
+        if isinstance(payload, dict):
+            comps = payload.get("compositions") or payload.get("materials") or []
+        elif isinstance(payload, list):
+            comps = payload
 
         formulations: List[FormulationRecord] = []
         for entry in comps:
@@ -54,6 +57,9 @@ class KnowMat2Adapter(BasePipelineAdapter):
 
             branches_map: Dict[str, TreatmentBranch] = {}
             for p in entry.get("properties_of_composition") or entry.get("properties") or []:
+                vtype = str(p.get("value_type") or "").strip().lower()
+                if vtype in {"missing", "qualitative"} and p.get("value_numeric") is None:
+                    continue
                 pname = str(p.get("property_name") or p.get("standard_property_name") or "")
                 psym = str(p.get("property_symbol") or "")
                 pcond = str(p.get("measurement_condition") or "")

@@ -12,6 +12,11 @@ FEEDS = {
     ("8979244", "1"): "PTMG HMDI custom:HMIC custom:GL",
     ("7240400", "1"): "IPDI PTMG DMBA extender DBTDA TEA_neutralizer water TETA",
     ("6648753", "1"): "PPG IPDI DMPA BDO HEDS TEA_neutralizer EDA",
+    # v0.5 held-out CC-BY-4.0 pilot
+    ("9570760", "1"): "Priplast_3172 Cystine_Vanillin_SB DMSO Bismuth HDI Dynasylan Tego",
+    ("13568437", "1"): "ESO_tBAA IPDI PTMG R",
+    ("9222776", "1"): "BDB DT TT PEGDA",
+    ("11991231", "1"): "ASB_VAN_MDA DBP ECO",
 }
 FEED_UNITS = {
     "8434390": "mol_ratio",
@@ -24,6 +29,11 @@ FEED_UNITS = {
     "11851271": "mmol",
     "9733714": "mmol",
     "8979244": "mmol",
+    # v0.5 held-out CC-BY-4.0 pilot
+    "9570760": "g",
+    "13568437": "mmol",
+    "9222776": "mol_ratio",
+    "11991231": "g",
 }
 STRESS = "tensile_strength_MPa"
 STRAIN = "elongation_at_break_pct"
@@ -41,6 +51,15 @@ PROPERTIES = {
     ("9969235", "1"): {"gel_content_pct": 3, "Tg_DSC_C": 4, "Tg_DMA_C": 5, MODULUS: 6, STRAIN: 7},
     ("9969235", "2"): {"Ea_kJ_mol": 2},
     ("9969235", "3"): {"Tg_DSC_C": 4, "Tg_DMA_C": 5, MODULUS: 6, STRAIN: 7},
+    # v0.5 held-out CC-BY-4.0 pilot
+    ("9570760", "2"): {STRESS: 1, STRAIN: 2},
+    ("9570760", "4"): {"Td_5pct_C": 1},
+    ("9570760", "5"): {"Tg_DSC_C": 1},
+    ("13568437", "3"): {"Td_5pct_C": 1},
+    ("13568437", "4"): {STRESS: 1, MODULUS: 2, STRAIN: 3},
+    ("13568437", "5"): {"healing_eff_unspecified_pct": 3},
+    ("9222776", "1"): {"gel_content_pct": 5, "Tg_DSC_C": 6, MODULUS: 7, STRAIN: 8},
+    ("9222776", "2"): {"gel_content_pct": 3, "Tg_DSC_C": 4, "Tg_DMA_C": 5, MODULUS: 6, STRAIN: 7},
 }
 
 
@@ -64,7 +83,7 @@ def tables_in(markdown):
 
 
 def numeric(cell):
-    return float(cell.split("±")[0].strip())
+    return float(cell.split("±")[0].strip().rstrip("%"))
 
 
 def locate(pid, label, rows, sid, item, branch):
@@ -84,23 +103,36 @@ def locate(pid, label, rows, sid, item, branch):
         row_name += " composite" + (" after repairation" if branch.cycle_index else "")
     if key == ("6648753", "1"):
         row_name = {"wpu-l": "wpu-la", "wpu-c": "wpu-cb"}.get(row_name, row_name)
+    if key == ("9222776", "1") and row_name.startswith("pte-bdb25-"):
+        row_name = "pte-bdb25"
     if key in (("6648753", "5"), ("6648753", "7")):
         col = rows[0].index(row_name)
         row_name = {"Tg_DMA_C": "tg1", "Ea_kJ_mol": "ea (kj/mol)"}[kind]
+    elif key == ("13568437", "2"):
+        col = rows[0].index(row_name)
+        row_name = "cgel (%)"
     elif not branch:
-        if item.unit != FEED_UNITS[key[0]]:
-            raise ValueError("Unexpected feed unit")
         identity = getattr(item.monomer or item.oligomer, "canonical_id", item.filler_name)
-        if key == ("11280686", "1") and identity == "CNF":
-            col = 3
-        elif key == ("9969235", "3") and identity.startswith("EMIM "):
+        if key == ("9222776", "2") and identity.startswith("EMIM "):
+            if item.unit != "wt_pct":
+                raise ValueError("Unexpected feed unit")
             col = 2
         else:
-            if identity in {"DTDA", "2-DTDA", "44ODA"}:
-                identity = "extender"
-            col = FEEDS[key].split().index(identity) + 1
+            if item.unit != FEED_UNITS[key[0]]:
+                raise ValueError("Unexpected feed unit")
+            if key == ("11280686", "1") and identity == "CNF":
+                col = 3
+            elif key == ("9969235", "3") and identity.startswith("EMIM "):
+                col = 2
+            else:
+                if identity in {"DTDA", "2-DTDA", "44ODA"}:
+                    identity = "extender"
+                col = FEEDS[key].split().index(identity) + 1
     elif key == ("9042070", "1"):
         col = {STRESS: 2 if branch.cycle_index else 1, EFF: 3}[kind]
+    elif key == ("9570760", "3"):
+        is_2n = "2n" in branch.branch_id.lower()
+        col = {STRESS: 2 if is_2n else 1, EFF: 4 if is_2n else 3}[kind]
     elif key == ("7240400", "2"):
         if not branch.cycle_index:
             col = {MODULUS: 1, STRESS: 2, STRAIN: 3}[kind]
@@ -130,7 +162,7 @@ def locate(pid, label, rows, sid, item, branch):
         value = float(cell.split("(")[1].rstrip(")"))
     elif key == ("11280686", "1"):
         value = 100 * numeric(cell) / (numeric(row[1]) + numeric(row[2]))
-    elif kind == "gel_content_pct":
+    elif kind == "gel_content_pct" and key[0] in ("9969235", "9222776"):
         value = 100 - numeric(cell)
     else:
         value = numeric(cell)

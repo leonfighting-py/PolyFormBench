@@ -43,7 +43,8 @@ class LeMatSynthAdapter(BasePipelineAdapter):
 
     def adapt_raw_output(self, raw_payload: Any, paper_meta: Dict[str, Any]) -> PaperExtraction:
         if not isinstance(raw_payload, list) and not (
-            isinstance(raw_payload, dict) and ("materials" in raw_payload or raw_payload.get("material"))
+            isinstance(raw_payload, dict)
+            and ("materials" in raw_payload or raw_payload.get("material") or raw_payload.get("target_compound"))
         ):
             raise ValueError("Expected LeMat-Synth material(s)")
         if isinstance(raw_payload, dict) and "materials" in raw_payload:
@@ -51,21 +52,29 @@ class LeMatSynthAdapter(BasePipelineAdapter):
         elif isinstance(raw_payload, list):
             items = raw_payload
         else:
-            items = [raw_payload] if isinstance(raw_payload, dict) and raw_payload.get("material") else []
+            items = (
+                [raw_payload]
+                if isinstance(raw_payload, dict)
+                and (raw_payload.get("material") or raw_payload.get("target_compound"))
+                else []
+            )
 
         formulations: List[FormulationRecord] = []
         for item in items:
-            syn = item.get("synthesis") or {}
+            syn = item.get("synthesis") if isinstance(item.get("synthesis"), dict) else item
             sid = str(item.get("material") or syn.get("target_compound") or "UNKNOWN").strip()
 
             scope = MaterialScope.NEAT_DYNAMIC_POLYMER
             low_sid = sid.lower()
+            comp_type = str(syn.get("target_compound_type") or "").strip().lower()
             if _has_filler_keyword(low_sid):
                 scope = (
                     MaterialScope.HYDROGEL_OR_ORGANOGEL
                     if "hydrogel" in low_sid
                     else MaterialScope.NANOCOMPOSITE_OR_FILLED
                 )
+            elif comp_type == "composites":
+                scope = MaterialScope.NANOCOMPOSITE_OR_FILLED
 
             components: List[ComponentFeed] = []
 

@@ -1,0 +1,218 @@
+{
+  "n_papers": 25,
+  "n_unrestricted_cc_by": 16,
+  "counts_by_spdx": {
+    "ACS-AuthorChoice": 1,
+    "CC-BY-4.0": 16,
+    "CC-BY-NC-3.0": 7,
+    "CC-BY-NC-ND-4.0": 1
+  },
+  "gold_declaration_mismatches": [
+    "PMC8979244",
+    "PMC9347211",
+    "PMC9733714",
+    "PMC9969235"
+  ],
+  "papers": {
+    "PMC10323645": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction ",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC11054932": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC11280686": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC11701728": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/This article is licensed under a Creative Commons Attribution-Non Commercial 3.0 Unported Licence. You can use material from this article in other public",
+      "gold_declared_license": "CC BY-NC 3.0",
+      "declaration_mismatch": false
+    },
+    "PMC11851271": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/This article is licensed under a Creative Commons Attribution-Non Commercial 3.0 Unported Licence. You can use material from this article in other public",
+      "gold_declared_license": "CC BY-NC 3.0",
+      "declaration_mismatch": false
+    },
+    "PMC12245132": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction ",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC12475146": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution an",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC12526580": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC12786329": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction ",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC12894954": {
+      "spdx_normalized": "CC-BY-NC-ND-4.0",
+      "unrestricted_cc_by": false,
+      "license_href": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc-nd/4.0/Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non",
+      "gold_declared_license": "CC BY-NC-ND 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC13299447": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC13763815": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC6648753": {
+      "spdx_normalized": "ACS-AuthorChoice",
+      "unrestricted_cc_by": false,
+      "license_href": "http://pubs.acs.org/page/policy/authorchoice_termsofuse.html",
+      "license_excerpt": "This is an open access article published under an ACS AuthorChoice License, which permits copying and redistribution of the article or any adaptations for non-commercial purposes.",
+      "gold_declared_license": "ACS AuthorChoice OA",
+      "declaration_mismatch": false
+    },
+    "PMC7240400": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "http://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC7604760": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "http://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in oth",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC7910491": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "http://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution an",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC8434390": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC8979244": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "gold_declared_license": "CC BY 3.0",
+      "declaration_mismatch": true
+    },
+    "PMC9042070": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "gold_declared_license": "CC BY-NC 3.0",
+      "declaration_mismatch": false
+    },
+    "PMC9101531": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC9347211": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "gold_declared_license": "CC BY 3.0",
+      "declaration_mismatch": true
+    },
+    "PMC9414639": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": "https://creativecommons.org/licenses/by/4.0/",
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC9639449": {
+      "spdx_normalized": "CC-BY-4.0",
+      "unrestricted_cc_by": true,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by/4.0/Exclusive Licensee Science and Technology Review Publishing House. Distributed under a Creative Commons Attribution License (CC BY 4.0).",
+      "gold_declared_license": "CC BY 4.0",
+      "declaration_mismatch": false
+    },
+    "PMC9733714": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "gold_declared_license": "CC BY 3.0",
+      "declaration_mismatch": true
+    },
+    "PMC9969235": {
+      "spdx_normalized": "CC-BY-NC-3.0",
+      "unrestricted_cc_by": false,
+      "license_href": null,
+      "license_excerpt": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "gold_declared_license": "CC BY 3.0",
+      "declaration_mismatch": true
+    }
+  }
+}

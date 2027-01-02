@@ -1,0 +1,121 @@
+{
+  "PMC11991231": {
+    "doi": "10.3390/polym17070897",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991231.1/PMC11991231.1.xml",
+    "xml_sha256": "7ae86ceebc608f1a3a99232d189e1ebd81e5c1460b75e09f081dc1fcd5a4584d",
+    "authors": [
+      "Shao",
+      "Zhu",
+      "Chen",
+      "Jin",
+      "Wang",
+      "Luo",
+      "Wang",
+      "Sun",
+      "Wei",
+      "Gao",
+      "Antov"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "4e09bed2c0b917ba3e4c7b33f15da7bca32a5937e81dee9289bda2f0af492717",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  },
+  "PMC12694030": {
+    "doi": "10.3390/polym17233154",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12694030.1/PMC12694030.1.xml",
+    "xml_sha256": "2bde533d8b66c91588212ad96e37c3eb7bd55af18c520c2b310e2649e1ad5842",
+    "authors": [
+      "Cordoba",
+      "Gutiérrez-Mejía",
+      "Cepeda-Granados",
+      "Cauich-Rodríguez",
+      "Esquivel Escalante",
+      "Magalhães"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "90e72162ac7aa34afe92032000b05503cd996da3134d9e3c31e421bd4dc89179",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  },
+  "PMC13363853": {
+    "doi": "10.3390/polym18131582",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13363853.1/PMC13363853.1.xml",
+    "xml_sha256": "b9e34201696419a9bd54e4784b2fa23364715a69523f4876270f96ea82b2d866",
+    "authors": [
+      "Guo",
+      "Shi",
+      "Chen",
+      "Fan",
+      "Li",
+      "Liu",
+      "Velasco",
+      "Wei"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "f4b86c8659ae41ad188d03934fc85f7395edac9d5bf107df2e24c1d4560a847e",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  },
+  "PMC13568437": {
+    "doi": "10.3390/polym18172055",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13568437.1/PMC13568437.1.xml",
+    "xml_sha256": "80aadf7c764d3abcaa23dff8a157504a288295af1fffb46195e0f3d3332def4b",
+    "authors": [
+      "Wang",
+      "Lei",
+      "Luo",
+      "Yu",
+      "Chen",
+      "Pantani"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "4131c21acc595d527ea207ffced2dda5b87f3ed7c41a03cfe0cbe55bd535e09a",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  },
+  "PMC9222776": {
+    "doi": "10.3390/gels8060381",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9222776.1/PMC9222776.1.xml",
+    "xml_sha256": "e1d7b83e6172ec9c841482e5eb76ab4016a616acb21569199b0f64f4239fde60",
+    "authors": [
+      "Li",
+      "Nguyen",
+      "Vancaeyzeele",
+      "Vidal",
+      "Plesse",
+      "Paun"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "591dd1157e8f438f91ad93f74259b22d00b5f07ba06dab173acf8512732fc6fd",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  },
+  "PMC9570760": {
+    "doi": "10.3390/polym14194014",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9570760.1/PMC9570760.1.xml",
+    "xml_sha256": "5e94a7f087eb904cd850b2c1a1ef6e6d7e28cdeeadb9e7edb762ca8ef58a2b5c",
+    "authors": [
+      "De Smet",
+      "Vanneste",
+      "Elmaaty",
+      "Plutino"
+    ],
+    "license": "CC-BY-4.0",
+    "license_href": "https://creativecommons.org/licenses/by/4.0/",
+    "unrestricted_cc_by": true,
+    "input_sha256": "3a87904e3c8ebfd4aecdebb749b71b5769f50f14fa250d54e88fe602e1271d08",
+    "split": "v0.5_heldout_draft",
+    "disjoint_from_v041_dev": true
+  }
+}

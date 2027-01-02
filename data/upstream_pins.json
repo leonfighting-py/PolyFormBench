@@ -1,0 +1,39 @@
+{
+  "pinned_at_utc": "2027-01-02T13:58:00Z",
+  "purpose": "Exact upstream commit pins and schema contracts for v0.5 native pipeline comparisons (distinct from v0.3/v0.4 prompt simulations).",
+  "pipelines": {
+    "polyreader": {
+      "repo": "https://github.com/Chenghao-Wu/PolyReader",
+      "branch": "main",
+      "commit_sha": "91000a6e7b02a8af42bb72e868964319be422353",
+      "license": "UNSPECIFIED_IN_REPO_API",
+      "schema_file": "polyreader/schema/polymer.py",
+      "top_level_model": "ExtractionResult",
+      "cli_entrypoint": "python -m polyreader",
+      "adapter": "polyreader",
+      "notes": "Outputs ExtractionResult(samples=[PolymerSample(...)], entity_map, extraction_trace, sample_counts). Confirm upstream license terms before redistributing vendor artifacts."
+    },
+    "knowmat2": {
+      "repo": "https://github.com/hasan-sayeed/KnowMat2",
+      "branch": "master",
+      "commit_sha": "48958c15100b877a781c42152dc574988e7d78d8",
+      "license": "MIT",
+      "schema_file": "src/knowmat/extractors.py",
+      "top_level_model": "ManagerFeedback | CompositionList",
+      "cli_entrypoint": "python -m knowmat",
+      "adapter": "knowmat2",
+      "notes": "Final manager output wraps CompositionList under final_extracted_data; Property exposes value, value_numeric, value_type, and unit."
+    },
+    "lematsynth": {
+      "repo": "https://github.com/LeMaterial/lematerial-llm-synthesis",
+      "branch": "main",
+      "commit_sha": "e4bacbcbac084544ca68d48242336c2e36f6ee15",
+      "license": "Apache-2.0",
+      "schema_file": "src/llm_synthesis/models/ontologies/general.py",
+      "top_level_model": "GeneralSynthesisOntology",
+      "cli_entrypoint": "python -m llm_synthesis.cli",
+      "adapter": "lematsynth",
+      "notes": "Emits GeneralSynthesisOntology (target_compound, target_compound_type, starting_materials, steps) per material or batched under materials[]. Does not emit SMILES."
+    }
+  }
+}
