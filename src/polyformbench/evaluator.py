@@ -177,7 +177,8 @@ class PaperEvalMetrics:
 
 
 def evaluate_paper(
-    pred: PaperExtraction, gt: PaperExtraction, registry: Optional[PolymerRegistry] = None
+    pred: PaperExtraction, gt: PaperExtraction, registry: Optional[PolymerRegistry] = None,
+    *, score_unknown_feeds: bool = False,
 ) -> PaperEvalMetrics:
     """Compare within sample ID, then match components, treatments and measurements one-to-one."""
     reg = registry or PolymerRegistry()
@@ -239,6 +240,9 @@ def evaluate_paper(
             g = gf.components[j]
             if g.amount is not None and _feed_ok(pf.components[i], g):
                 tp["feed"] += 1
+            elif not score_unknown_feeds and g.amount is None and pf.components[i].amount is not None:
+                # A matched identity with an unannotated amount has no feed verdict.
+                pn["feed"] -= 1
         pc, gc = _core(pf), _core(gf)
         core_score, _ = _hungarian_soft_match(pc, gc, similarity)
         tp["backbone_component"] += core_score

@@ -17,7 +17,17 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
     for d in eval_dirs:
         run = json.loads((d / "eval_summary.json").read_text(encoding="utf-8"))
         if (
-            run.get("scorer") != "0.4.0"
+            run.get("scorer") not in {"0.4.0", "0.4.1"}
+            or run.get("source_blocked_ids")
+            or (
+                run["scorer"] == "0.4.1"
+                and (
+                    run.get("bundle") != "v0.4.1"
+                    or run.get("source_flagged_ids") != []
+                    or len(run.get("source_preflight", {})) != run["n_gold_papers"]
+                    or any(v["flags"] for v in run["source_preflight"].values())
+                )
+            )
             or not run.get("complete")
             or run.get("missing_prediction_ids")
             or run.get("invalid_predictions")
@@ -25,7 +35,7 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
             or not run.get("suite_sha256")
         ):
             raise ValueError(f"Incomplete or incompatible run in {d}")
-        key = (run["suite_sha256"], run["split"], run["rdkit"])
+        key = (run["scorer"], run["suite_sha256"], run["split"], run["rdkit"])
         if reference is not None and key != reference:
             raise ValueError("Cannot compare different suites, splits or RDKit versions")
         reference = key
@@ -36,9 +46,11 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
     out_csv.parent.mkdir(parents=True, exist_ok=True)
     out_md.parent.mkdir(parents=True, exist_ok=True)
     lines = [
-        "# PolyFormBench v0.4 development comparison",
+        f"# PolyFormBench {runs[0].get('bundle', 'v0.4')} development comparison",
         "",
-        "Archived M4 predictions simulate schemas. They do not measure installed third-party systems.",
+        "Historical M4 simulations with legacy source gaps. No installed systems were measured."
+        if runs[0]["scorer"] == "0.4.0"
+        else "Development data. Expert adjudication is pending.",
         "Extraction metrics exclude OOD papers. Null indicates no applicable observations.",
         "",
         "| " + " | ".join(columns) + " |",

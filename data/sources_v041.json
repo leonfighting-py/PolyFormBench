@@ -1,0 +1,667 @@
+{
+  "PMC10323645": {
+    "doi": "10.1002/advs.202300958",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10323645.1/PMC10323645.1.xml",
+    "xml_sha256": "33fe75b1c3a5c86f3dd93e219cc46517b7ad552f641f25f6a6a171f36135b597",
+    "authors": [
+      "Yu",
+      "Wang",
+      "Li",
+      "Wang",
+      "Jia",
+      "Dong",
+      "Xu",
+      "Ma",
+      "Zhang",
+      "Ding",
+      "Yu"
+    ],
+    "base_sha256": "473b3119ef6ad99b568f3a070a2b54de6ae16582252aeae598d440207a9d8f8f",
+    "input_sha256": "473b3119ef6ad99b568f3a070a2b54de6ae16582252aeae598d440207a9d8f8f",
+    "edits": []
+  },
+  "PMC11054932": {
+    "doi": "10.3390/polym16081025",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11054932.1/PMC11054932.1.xml",
+    "xml_sha256": "dff1dc222030e960567743865c2e7fa960d953c391ccbf64fe054883318547d5",
+    "authors": [
+      "Tran",
+      "Nisha",
+      "Radjef",
+      "Nikzad",
+      "Bjekovic",
+      "Fox",
+      "Papa",
+      "Napolitano"
+    ],
+    "base_sha256": "0063bb7dfc335412d52a856ae1640cce9c615ae640165ddede0b634aa4cbd736",
+    "input_sha256": "90d3d29eac65d5b21a01f8124eab468f0aa03bf8c566b0a95c14097310a3a52d",
+    "edits": [
+      [
+        127,
+        128,
+        "| Materials | Mechanism | Properties | Properties | Properties | Properties | References | Cost Estimation a |\n"
+      ],
+      [
+        129,
+        130,
+        "| Materials | Mechanism | Glass Transition Temperature (Tg) | Tensile Strength (MPa) | Young’s Modulus (GPa) | Recycling Condition | References | Cost Estimation a |\n"
+      ],
+      [
+        131,
+        137,
+        "| ESO and camphoric acid | Transesterification | 40–48 | 0.56 | 0.0024 | Ethylene glycol at 190 °C | [29] | 986 AUD/kg |\n| Eugenol-derived epoxy and succinic acid | Transesterification | 42–47 | - | - | Ethanol at 160 °C | [59] | 1763–2030 AUD/kg |\n| Malonic ester and poly(hydroxyethyl) | Transesterification | - | 11.3–33.0 | 0.317–1.112 | - | [24] | 900 AUD/kg |\n| Vegetable-oil-based dimer acid and glycidylamine | Transesterification | −10–25 | 12–22 | 0.014–0.037 | Hydrothermal at 90 °C | [57] | 453–550 AUD/kg |\n| Hempseed-oil-based epoxy and diglycidyl bisphenol A | Transesterification | 40 | 54–75 | 1.02–1.29 | - | [27] | 397 AUD/kg |\n| Adipic acid and methane diamine | Transesterification | 72–86 | 57–75 | 1.9–2.3 | Ethanolamine at 60 °C | [26] | 1236–1436 AUD/kg |\n"
+      ],
+      [
+        138,
+        142,
+        "| Isosorbide-derived epoxy and 4,4′-disulfanediyldianiline | Disulfide exchange | 41.4 | 10.98 | 1.99 | 5 wt.% NaOH solution | [65] | 9110 AUD/kg |\n| EVO—mono-unsaturated fatty acids and 2,2′-dithiodibenzoic acid | Disulfide exchange | 17–40 | - | - | Mechanical recycling: grounded vitrimer powder was pressed and heated (120–170 °C; 10 min, 1–2 tons depending on fatty acid types) | [63] | 510–545 AUD/kg a* |\n| EVO—di-unsaturated fatty acids and 2,2′-dithiodibenzoic acid | Disulfide exchange | 45–62 | - | - | Mechanical recycling: grounded vitrimer powder was pressed and heated (120–170 °C; 10 min, 1–2 tons depending on fatty acid types) | [63] | 510–545 AUD/kg a* |\n| EVO—tri-unsaturated fatty acids and 2,2′-dithiodibenzoic acid | Disulfide exchange | 64–91 | - | - | Mechanical recycling: grounded vitrimer powder was pressed and heated (120–170 °C; 10 min, 1–2 tons depending on fatty acid types) | [63] | 510–545 AUD/kg a* |\n"
+      ],
+      [
+        143,
+        149,
+        "| Glycerol triglycidyl ether and vanillin | Polyimine exchange | 70 | 62 | 1.62 | Amine solution at RT | [82] | 402 AUD/kg |\n| Vanillin and 4,4′-diaminodiphenylmethane | Polyimine exchange | 102 | 80.3 | 2.89 | HCl at 60 °C | [83] | 744 AUD/kg |\n| Vanillin and isophorondiamine | Polyimine exchange | 99 | 53.9 | 1.56 | HCl at 60 °C | [83] | 774 AUD/kg |\n| Vanillin and diethyltriamine | Polyimine exchange | 66 | 33.5 | 1.39 | HCl at 60 °C | [83] | 814 AUD/kg |\n| Vanillin and 1,6-hexylenediamine | Polyimine exchange | 83 | 73.2 | 1.96 | HCl at RT | [84] | 279 AUD/kg |\n| Vanillin and m-xylenediamine | Polyimine exchange | 96 | 78.3 | 2.39 | HCl at RT | [84] | 299 AUD/kg |\n"
+      ],
+      [
+        150,
+        151,
+        "| β-ketoesters and vegetable-oil-based amine | Vinylogous urethane | 15–90 | 5.12 | 0.096 | Amine solution | [10] | 283 AUD/kg |\n"
+      ]
+    ]
+  },
+  "PMC11280686": {
+    "doi": "10.3390/polym16142029",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11280686.1/PMC11280686.1.xml",
+    "xml_sha256": "a8e1c50ed6e2884039fc0d77d115d287958c174e863b8404fd5977819c698ea2",
+    "authors": [
+      "Yang",
+      "Lin",
+      "Huang",
+      "Ying",
+      "Zhang",
+      "Wu",
+      "Wang",
+      "Kovalev",
+      "Myshkin",
+      "Levchenko",
+      "Sorrentino"
+    ],
+    "base_sha256": "e2500f2da9064387b08e71e6e1e31320b57c5db2339f23146bff83b015d02e47",
+    "input_sha256": "82ed090615c2aeb30e47ad384ad46c10596b8043b78b41de50de10b55f8a23bc",
+    "edits": [
+      [
+        108,
+        108,
+        "\n\n### Table 1: Formulation of different samples.\n\n| Samples | EP–FA/g | PU–M/g | CNF/g |\n| --- | --- | --- | --- |\n| EPU–DA | 3 | 12.68 | 0 |\n| EPU–DA–01CNF | 3 | 12.68 | 0.01568 |\n| EPU–DA–03CNF | 3 | 12.68 | 0.04704 |\n| EPU–DA–05CNF | 3 | 12.68 | 0.0784 |\n| EPU–DA–07CNF | 3 | 12.68 | 0.10976 |\n"
+      ]
+    ]
+  },
+  "PMC11701728": {
+    "doi": "10.1039/d4sc06855f",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11701728.1/PMC11701728.1.xml",
+    "xml_sha256": "82cfa44fada56352742d69d8208f19c2d7084c2f6146cf48da6d7284fac56ca1",
+    "authors": [
+      "Li",
+      "Su",
+      "Cao",
+      "Li",
+      "Zou"
+    ],
+    "base_sha256": "25b77cf8e75be45ce74e79eaf6adeccba592edcb4b468b5695fad6eb1973ac8d",
+    "input_sha256": "3e4f8f40ae258b263b7b7443b2adf0af01ba47b070413772c9a242e68d7b84eb",
+    "edits": [
+      [
+        92,
+        92,
+        "## Data availability\n\nData will be made available on request from the authors.\n\n\n"
+      ]
+    ]
+  },
+  "PMC11851271": {
+    "doi": "10.1039/d4ra09084e",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11851271.1/PMC11851271.1.xml",
+    "xml_sha256": "b9cad96d3c4d0e40aea5b4e897477e46bb7c3dbe13b4804326d38290c88f7517",
+    "authors": [
+      "Zhang",
+      "Ren",
+      "Chen",
+      "Wu"
+    ],
+    "base_sha256": "91cbb90fb1163c4f783ee6595d4689eaecde6619c7a1ca12a612c717a4be9122",
+    "si": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11851271.1/RA-015-D4RA09084E-s001.pdf",
+    "si_sha256": "62d277ab1d7040ccddbf4087cf5615cedfd473cd4a33fc6db8b60bc102f85be8",
+    "input_sha256": "2009d3ae9262fff4be97c32585353de76fe12b3cfd3df0e2a56044bf37ecd155",
+    "edits": [
+      [
+        153,
+        153,
+        "\n## Supplementary information\n\n### Table S1: Reactant amounts (mmol)\n\n| Sample | IPDI | PTMG | DMPA | DMG | AGM | TEA |\n| --- | --- | --- | --- | --- | --- | --- |\n| D10A0WPU | 77.00 | 25.00 | 30.00 | 22.00 | 0.00 | 30.00 |\n| D8A2WPU | 77.00 | 25.00 | 30.00 | 17.60 | 4.40 | 30.00 |\n| D6A4WPU | 77.00 | 25.00 | 30.00 | 13.20 | 8.80 | 30.00 |\n| D4A6WPU | 77.00 | 25.00 | 30.00 | 8.80 | 13.20 | 30.00 |\n| D2A8WPU | 77.00 | 25.00 | 30.00 | 4.40 | 17.60 | 30.00 |\n| D0A10WPU | 77.00 | 25.00 | 30.00 | 0.00 | 22.00 | 30.00 |\n"
+      ]
+    ]
+  },
+  "PMC12245132": {
+    "doi": "10.1002/advs.202503152",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12245132.1/PMC12245132.1.xml",
+    "xml_sha256": "3b2f2f5a2d60c3db9c298128bcc272d06febaa351dc2a8290a55dc557cd467da",
+    "authors": [
+      "Wang",
+      "Qiang",
+      "Huang",
+      "Zhao",
+      "Tong",
+      "Fan",
+      "Du",
+      "Zhu"
+    ],
+    "base_sha256": "8675bb44c4e3df2bb4658f78d71bfeb65dcb52417f8653976cf6b2be10dc5726",
+    "input_sha256": "8675bb44c4e3df2bb4658f78d71bfeb65dcb52417f8653976cf6b2be10dc5726",
+    "edits": []
+  },
+  "PMC12475146": {
+    "doi": "10.1038/s41598-025-18911-0",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12475146.1/PMC12475146.1.xml",
+    "xml_sha256": "67d18ffecfc3537ee374d86d7e027d1303da26d2c3533128fc407869d3d0ebe9",
+    "authors": [
+      "Banan",
+      "Keshavarz"
+    ],
+    "base_sha256": "b47bd8d5682e2fff919a20d2b0b28fe727449b929b70b65bd6764b8cdb0b264f",
+    "input_sha256": "0bf69f266f36afe1c32bdcf1552d63381300d38f64f7f4301ff4b04b289ebc75",
+    "edits": [
+      [
+        48,
+        50,
+        ""
+      ],
+      [
+        79,
+        81,
+        ""
+      ],
+      [
+        108,
+        110,
+        ""
+      ],
+      [
+        159,
+        159,
+        "\n\n### Table 1: Levels of each factor and their corresponding values for the screening process parameters.\n\n| Factor (g) | Symbol | Level 1 | Level 2 | Level 3 |\n| --- | --- | --- | --- | --- |\n| Dimethylolpropionic acid | DMPA | 0.5 | 1 | 1.5 |\n| Vanillin diol | VAN-OH | 0.5 | 1.2 | 2.4 |\n| Isophorone diisocyanate | IPDI | 3 | 6 | 9 |\n| Polytetrahydrofuran | PTHF | 7 | 15 | 30 |\n\n\n### Table 2: Formulation screening using Taguchi design.\n\n| Test number | Factors | Factors | Factors | Factors | Results |\n| --- | --- | --- | --- | --- | --- |\n| Test number | DMPA | VAN-OH | IPDI | PTHF | Stress [MPa] |\n| 1 | 0.5 | 0.5 | 3 | 7 | 5.1 |\n| 2 | 0.5 | 1.2 | 6 | 15 | 11.8 |\n| 3 | 0.5 | 2.4 | 9 | 30 | 5.2 |\n| 4 | 1.0 | 0.5 | 6 | 30 | 9.3 |\n| 5 | 1.0 | 1.2 | 9 | 7 | 9.9 |\n| 6 | 1.0 | 2.4 | 3 | 15 | 10.8 |\n| 7 | 1.5 | 0.5 | 9 | 15 | 6.1 |\n| 8 | 1.5 | 1.2 | 3 | 30 | 11.5 |\n| 9 | 1.5 | 2.4 | 6 | 7 | 6.3 |\n| 10* | 1.0 | 1.2 | 6 | 15 | 12.8 |\n| 11* | 1.0 | 0.0 | 6 | 15 | 4.3 |\n\n*Table footnote:* *This indicates an optimized formulation; all component values are measured in grams, and stress values represent tensile strength in MPa.\n\n\n### Table 3: The properties of the WPU and WPU-VAN-OH dispersions.\n\n| Sample | TSC | Stability | Stability | Stability | Average particle size (nm) | Average particle size (nm) | Average particle size (nm) | Average particle size (nm) | Average particle size (nm) | Average particle size (nm) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Sample | % | 1 week | 3 months | 4 months | 1 week | 1 week | 3 months | 3 months | 4 months | 4 months |\n| Sample | % | 1 week | 3 months | 4 months | DLS | PDI | DLS | PDI | DLS | PDI |\n| WPU | 25 | Stable | Stable | Unstable | 73 | 0.1 | 85 | 0.14 | – | – |\n| WPU-VAN-OH | 31 | Stable | Stable | Unstable | 81 | 0.18 | 91 | 0.22 | – | – |\n"
+      ]
+    ]
+  },
+  "PMC12526580": {
+    "doi": "10.3390/polym17192639",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12526580.1/PMC12526580.1.xml",
+    "xml_sha256": "b49a083b5366f048571edc43a8371708dcacb8382e053787d8d8b2bf5a0db150",
+    "authors": [
+      "Zhu",
+      "Linghu",
+      "Liu",
+      "Lei",
+      "Yang",
+      "Gong",
+      "Li",
+      "Dominguez-Candela"
+    ],
+    "base_sha256": "5833299431753f59ae338a3cb210713d9cd46fe838edf8b15530deed716784ce",
+    "input_sha256": "5833299431753f59ae338a3cb210713d9cd46fe838edf8b15530deed716784ce",
+    "edits": []
+  },
+  "PMC12786329": {
+    "doi": "10.1002/advs.202516901",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12786329.1/PMC12786329.1.xml",
+    "xml_sha256": "e2ed6917fa0d5f79c158a5293adf59e089e18fb609d6fc1b3d4f553a3a947718",
+    "authors": [
+      "Yuan",
+      "Qin",
+      "Liu",
+      "Lee",
+      "Drelingas",
+      "Fieldhouse",
+      "Wemyss",
+      "Tay",
+      "Haddleton",
+      "Bowen",
+      "Wan",
+      "Pan"
+    ],
+    "base_sha256": "d6deefc26a611d8c736198975c6b26d9c7aafd6b14ba41c5255b72f6e41282ff",
+    "si": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12786329.1/ADVS-13-e16901-s004.docx",
+    "si_sha256": "362cfbe96a8309ef11be61ba1a5cef247300a019733d123f3d002a55290a5d24",
+    "input_sha256": "ba3c58dadd8bf1cc9ccab9c274990ef87c9b6523c3a0a127b92658c239443389",
+    "edits": [
+      [
+        188,
+        188,
+        "\n## Supplementary information\n\n### Table S2: Polymer formulations (molar ratios)\n\n| Formulation | Crosslinker (g/mol) | mPPG | EGMEA | IBOA |\n| --- | --- | --- | --- | --- |\n| 1 | mPPG 2000 | 1 | 106 | 106 |\n| 2 | mPPG 2000 | 1.1 | 106 | 106 |\n| 3 | mPPG 2000 | 1.2 | 106 | 106 |\n| 4 | mPPG 2000 | 1.5 | 106 | 106 |\n| 5 | mPPG 2000 | 2 | 106 | 106 |\n| 6 | mPPG 230 | 1.1 | 106 | 106 |\n| 7 | mPPG 4000 | 1.1 | 106 | 106 |\n\nBAPO at 2.5 wt% relative to the combined crosslinker and monomer mass.\n\n### Table S3: Crosslinker synthesis (90% functionalization)\n\n| PPG (g/mol) | PPG (g) | AAEM (g) |\n| --- | --- | --- |\n| 4000 | 68.29 | 6.95 |\n| 2000 | 60.00 | 12.19 |\n| 230 | 5.00 | 8.85 |\n"
+      ]
+    ]
+  },
+  "PMC12894954": {
+    "doi": "10.1038/s41467-025-68263-6",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12894954.1/PMC12894954.1.xml",
+    "xml_sha256": "fcae1081711c0c15cdba163d4df34cf8d411a609f84361f2788e8d584421bc37",
+    "authors": [
+      "Kong",
+      "Tan",
+      "Zhang",
+      "Zhang",
+      "Zhu",
+      "Wang"
+    ],
+    "base_sha256": "a19e0bf6b19d7845451d6b1d8dfe1b0cd5417724a5d366fb8b1fe055f78936a1",
+    "input_sha256": "a19e0bf6b19d7845451d6b1d8dfe1b0cd5417724a5d366fb8b1fe055f78936a1",
+    "edits": []
+  },
+  "PMC13299447": {
+    "doi": "10.3390/gels12060555",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13299447.1/PMC13299447.1.xml",
+    "xml_sha256": "67e2bf427632f07c672fb48635938fb3c34d34c742baa42c39ca58fe774043f7",
+    "authors": [
+      "Ding",
+      "Yang",
+      "Si",
+      "Ni",
+      "Fang",
+      "Hou",
+      "Abdellatif"
+    ],
+    "base_sha256": "3c7d63a02688e8fa4661f2dabf80df55a28bd6430bd54ea02748076b101b828a",
+    "input_sha256": "b233040774554747d03087aab2c11d6dfc573f0d5f74b27aacedd5f18cc4bf6b",
+    "edits": [
+      [
+        154,
+        155,
+        "| Samples | PEG/mmol | PEG/mmol | PEG/mmol | PEG/mmol | DAP/mmol | IPDI/mmol | DSO/mmol | DSO/wt% | PEG/wt% | Solid Content /wt% |\n"
+      ],
+      [
+        156,
+        157,
+        "| Samples | 600g/mol | 1000g/mol | 1500g/mol | 2000g/mol | DAP/mmol | IPDI/mmol | DSO/mmol | DSO/wt% | PEG/wt% | Solid Content /wt% |\n"
+      ]
+    ]
+  },
+  "PMC13763815": {
+    "doi": "10.3390/ma19214522",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763815.1/PMC13763815.1.xml",
+    "xml_sha256": "fca6370f2f216766a94deb68a4ef92d2dc49fc3ab394b423063f117c5a3b36e1",
+    "authors": [
+      "Gołąbek",
+      "Strankowski",
+      "Hu",
+      "Luo"
+    ],
+    "base_sha256": "0da3626f54ed6ff0db4ff7700d8fb43045429fef372c9c2e827702dc6a3f8168",
+    "input_sha256": "10b9fd9ffd55f71e71d03db2e6481f92d65efcfd667ed59b6335d7f0e6bb4321",
+    "edits": [
+      [
+        451,
+        452,
+        "| Healing Mechanisms | Healing Conditions a | Stress (MPa) | Stress (MPa) | Stress (MPa) | Strain (%) | Strain (%) | Strain (%) | HealingEfficiency b (%) | HealingEfficiency b (%) | Ref. |\n"
+      ],
+      [
+        453,
+        454,
+        "| Healing Mechanisms | Healing Conditions a | Pristine c | 1st Healed | 3rd Healed | Pristine c | 1st Healed | 3rd Healed | 1st Healed | 3rd Healed | Ref. |\n"
+      ],
+      [
+        467,
+        468,
+        "| Intrinsic Self-Healing Mechanisms | Reprocessing Method and Conditions | Mechanical Performance After Reprocessing | Mechanical Performance After Reprocessing | Self-Healing After Reprocessing | Ref. |\n"
+      ],
+      [
+        469,
+        470,
+        "| Intrinsic Self-Healing Mechanisms | Reprocessing Method and Conditions | Stress(MPa)Pristine a/3rd Cycle b | Strain(%)Pristine a/3rd Cycle b | Self-Healing After Reprocessing | Ref. |\n"
+      ],
+      [
+        487,
+        488,
+        "| Disulfide bonds | Metal–ligand coordination bonds | 11.8 | 2423 | 80 °C, 8 h | 93 | [169] |\n"
+      ],
+      [
+        490,
+        491,
+        "| Diels–Alder bonds | - | 25.5 | <400 | 100 °C, 3 h | 82 | [173] |\n"
+      ],
+      [
+        492,
+        493,
+        "| Diels–Alder bonds | - | 21.1 | 755.17 | 120 °C for 30 min followed by 70 °C for 24 h | 90.38 | [174] |\n"
+      ],
+      [
+        494,
+        495,
+        "| Imine bonds | - | 12.95 | 623 | 80 °C, 150 min | 95.2 | [147] |\n"
+      ],
+      [
+        496,
+        497,
+        "| Disulfide bonds | Metal–ligand coordination bonds | <2.50 | ~1600 | 60 °C, 48 h | 90 | [176] |\n"
+      ],
+      [
+        498,
+        499,
+        "| - | π-π interactions | 16.14 | 532 | 30 °C, 50 h | 94.8 | [177] |\n"
+      ],
+      [
+        500,
+        501,
+        "| - | Hydrogen bonds | 20.09 | 1040.65 | 90 °C, 25 h | 89.49 | [178] |\n"
+      ],
+      [
+        502,
+        503,
+        "| Disulfide bonds | Hydrogen bonds | ~1 | 300 | 60 °C, 12 h | 95 | [179] |\n"
+      ]
+    ]
+  },
+  "PMC6648753": {
+    "doi": "10.1021/acsomega.8b02923",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6648753.1/PMC6648753.1.xml",
+    "xml_sha256": "1d19ecf33a3b19efcd1dc1a0a4cdbcfa1a5ef1c703ac1eaf8dd55fe5a3e2d78d",
+    "authors": [
+      "Zhang",
+      "Zhao",
+      "Luo"
+    ],
+    "base_sha256": "03b200723ff7f8a8bc57038d3532f0cbcc0a16d8c7466b4c1c26a97a67116f79",
+    "input_sha256": "7517f600629d8bd41ecb9fc7fdd1a7c2306aa43d6100c2620a36fcb539041be1",
+    "edits": [
+      [
+        170,
+        171,
+        "|  | C=O of urethane | C=O of urethane | C=O of urethane | C=O of urethane | C=O of urea | C=O of urea | C=O of urea | C=O of urea |  |  |\n"
+      ],
+      [
+        172,
+        173,
+        "|  | free | free | hydrogen bonded | hydrogen bonded | free | free | hydrogen bonded | hydrogen bonded |  |  |\n"
+      ],
+      [
+        186,
+        187,
+        "|  | free | free | bonded with SSa | bonded with SSa | bonded with HSb | bonded with HSb | overtone42 | overtone42 |  |\n"
+      ],
+      [
+        250,
+        251,
+        "|  | 70 °C | 70 °C | 75 °C | 75 °C | 80 °C | 80 °C |\n"
+      ]
+    ]
+  },
+  "PMC7240400": {
+    "doi": "10.3390/polym12040989",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7240400.1/PMC7240400.1.xml",
+    "xml_sha256": "64d266de5a1f5d47d1519b5832728b0acf2e801cc51ed989adbbf533c6e7ef8d",
+    "authors": [
+      "Zhang",
+      "Qiu",
+      "Sun",
+      "Guo",
+      "He",
+      "Ye",
+      "Li"
+    ],
+    "base_sha256": "e187639941f06d77d22714af113a6277df407e63312e66dbd48dd62ee9a7d031",
+    "input_sha256": "2171aef345631d45017be58c1370ee263676fc87534b3bf59edbcacc7b4c03d2",
+    "edits": [
+      [
+        180,
+        180,
+        "\n\n### Table 1: Formulations of WPUR dispersion.\n\n| Sample | IPDI | PTMEG | DMBA | 22DTDA(a) | DBTDA | TEA | Water | TETA |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Sample | /g(mmol) | /g(mmol) | /g(mmol) | /g(mmol) | /g(mmol) | /g(mmol) | /g(mol) | /g(mmol) |\n| P-0 | 3(13.5) | 12.77(6.39) | 0.87(5.88) | 0(0) | 0.09(0.14) | 0.59(5.88) | 52.24(2.9) | 0.09(0.62) |\n| P22-2 | 3(13.5) | 11.16(5.88) | 0.80(5.41) | 0.32(1.29) | 0.08(0.13) | 0.55(5.41) | 47.97(2.67) | 0.09(0.62) |\n| P44-2 | 3(13.5) | 11.16(5.88) | 0.80(5.41) | 0.32(1.29) | 0.08(0.13) | 0.55(5.41) | 47.97(2.67) | 0.09(0.62) |\n| P22-4 | 3(13.5) | 9.79(4.9) | 0.74(5) | 0.59(2.38) | 0.07(0.11) | 0.50(5) | 44.35(2.46) | 0.09(0.62) |\n| P44-4 | 3(13.5) | 9.79(4.9) | 0.74(5) | 0.59(2.38) | 0.07(0.11) | 0.50(5) | 44.35(2.46) | 0.09(0.62) |\n| P44′-4 | 3(13.5) | 9.79(4.9) | 0.74(5) | 0.59(2.94) | 0.07(0.11) | 0.50(5) | 44.35(2.46) | 0.09(0.62) |\n| P22-6 | 3(13.5) | 8.61(4.31) | 0.69(4.66) | 0.83(3.34) | 0.07(0.11) | 0.47(4.66) | 41.24(2.29) | 0.09(0.62) |\n| P22-8 | 3(13.5) | 7.58(3.79) | 0.64(4.32) | 1.03(4.15) | 0.06(0.1) | 0.44(4.32) | 38.53(2.14) | 0.09(0.62) |\n| P22-10 | 3(13.5) | 6.69(3.35) | 0.60(4.05) | 1.21(4.87) | 0.06(0.1) | 0.41(4.05) | 36.16(2) | 0.09(0.62) |\n\n*Table footnote:* (a) 44DTDA was used instead of 22DTDA in the P44-2 and P44-4 samples, and 44ODA was used instead of 22DTDA in the P44′-4 sample.\n\n\n### Table 2: Mechanical properties of the WPUR film before and after healing for 24 h.\n\n| No. | E0/MPa | σ0/MPa | ε0/% | σ50/MPa | ε50/% | Hσ50/% | Hε50/% | σ37/MPa | ε37/% | Hσ37/% | Hε37/% |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| P-0 | 0.57 | 0.16 | 1205 | 0.14 | 1154 | 85.2 | 95.8 | 0.14 | 1142 | 85.3 | 94.8 |\n| P22-2 | 1.74 | 2.58 | 1439 | 2.24 | 1393 | 86.8 | 96.8 | 2.08 | 1386 | 80.5 | 96.3 |\n| P22-4 | 6.51 | 18.4 | 1260 | 15.4 | 1215 | 83.4 | 96.4 | 13.8 | 1150 | 75.2 | 91.3 |\n| P22-6 | 12.1 | 20.3 | 1173 | 12.5 | 917 | 61.8 | 78.2 | 6.60 | 572 | 32.0 | 50.8 |\n| P22-8 | 15.0 | 22.1 | 1102 | 8.84 | 479 | 40.0 | 43.5 | 3.51 | 71 | 15.9 | 6.4 |\n| P22-10 | 24.9 | 30.0 | 1011 | 9.57 | 304 | 31.9 | 30.1 | 1.95 | 9 | 6.5 | 0.9 |\n| P44-2 | 2.90 | 8.06 | 1449 | 2.97 | 514 | 36.8 | 35.5 | 1.93 | 290 | 23.9 | 20.0 |\n| P44-4 | 9.59 | 23.7 | 1155 | 3.10 | 133 | 13.1 | 11.5 | 2.39 | 135 | 10.1 | 11.7 |\n| P44′-4 | 9.8 | 26.9 | 1053 | 1.69 | 29 | 6.3 | 2.7 | 0 | 0 | 0 | 0 |\n\n*Table footnote:* E0: original Young’s modulus. σ0: original ultimate tensile strength. ε0: original elongation at break. σ50: ultimate tensile strength of the healed film at 50 °C. ε50: elongation at break of the healed film at 50 °C. Hσ50: healing efficiency of the ultimate tensile strength at 50 °C. Hε50: healing efficiency of the elongation at break at 50 °C. σ37: ultimate tensile strength of the healed film at 37 °C. ε37: elongation at break of the healed film at 37 °C. Hσ37: healing efficiency of the ultimate tensile strength at 37 °C. Hε37: healing efficiency of the elongation at break at 37 °C.\n"
+      ]
+    ]
+  },
+  "PMC7604760": {
+    "doi": "10.3389/fchem.2020.585569",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7604760.1/PMC7604760.1.xml",
+    "xml_sha256": "4f8add43f6ab5feabbbc6371ff0fb018d980412cc9771c25d7a209796a874e19",
+    "authors": [
+      "Wu",
+      "Jin",
+      "Wang",
+      "Wu",
+      "Cao",
+      "Wu",
+      "Huang"
+    ],
+    "base_sha256": "0f6ae73ad108c6f1b4dc0508a79843dea6bc2d865e0b951440bfc121464199e5",
+    "input_sha256": "0f6ae73ad108c6f1b4dc0508a79843dea6bc2d865e0b951440bfc121464199e5",
+    "edits": []
+  },
+  "PMC7910491": {
+    "doi": "10.1038/s41467-021-21577-7",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7910491.1/PMC7910491.1.xml",
+    "xml_sha256": "4cc9a2a2a9f76863306f4fe1d6f9d37d3412677ae677fea084db0707a83bd266",
+    "authors": [
+      "Wang",
+      "Huang",
+      "Zhang"
+    ],
+    "base_sha256": "63aabb732104eebed49ea97f71159f8725212e1dc86a3e5a87b66ee0430fd12e",
+    "input_sha256": "63aabb732104eebed49ea97f71159f8725212e1dc86a3e5a87b66ee0430fd12e",
+    "edits": []
+  },
+  "PMC8434390": {
+    "doi": "10.3390/polym13172936",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8434390.1/PMC8434390.1.xml",
+    "xml_sha256": "ac901f804fc5f51a5076b170c5623d092e7f447ba6a25b51b30aa1d04ed542cf",
+    "authors": [
+      "Ye",
+      "Jiang",
+      "Wu",
+      "Mi",
+      "Huang",
+      "Zhao",
+      "Liu"
+    ],
+    "base_sha256": "c9aaa30818eb926098411b1f3b63610ba1bada152eaeebf0bfdc6606b6df9c30",
+    "input_sha256": "c9aaa30818eb926098411b1f3b63610ba1bada152eaeebf0bfdc6606b6df9c30",
+    "edits": []
+  },
+  "PMC8979244": {
+    "doi": "10.1039/d1ra07083e",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8979244.1/PMC8979244.1.xml",
+    "xml_sha256": "f7ab9f6d8859bc6811b810381b50ca9fc3ec6c2a9a16eae44a754429187edcc0",
+    "authors": [
+      "Xu",
+      "Chen",
+      "Zhao",
+      "He",
+      "Hu",
+      "Pu"
+    ],
+    "base_sha256": "ba5fc5091975a1cd61477f5082b712a4313e4a426f43200cbe1d335f67234c6d",
+    "input_sha256": "0e9316d4652a2c433d76b96cc9b803fe22a3022c009235d02de0e8a3ac4d48c1",
+    "edits": [
+      [
+        44,
+        45,
+        "### Table 1: The molar ratio of the raw materials of PU-HM-HP\n"
+      ]
+    ]
+  },
+  "PMC9042070": {
+    "doi": "10.1039/d1ra04732a",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9042070.1/PMC9042070.1.xml",
+    "xml_sha256": "7c01704874ab699d763cb7f8659fa497e88db664c955fd419463aa0528127363",
+    "authors": [
+      "Xia",
+      "Zhang",
+      "Na",
+      "Guo",
+      "Zhang",
+      "Qi",
+      "Liu",
+      "Yang",
+      "Luo",
+      "Yang"
+    ],
+    "base_sha256": "2666b1081ec27736ea3110cffefe090625f41432c5c953574e0d4212671987e8",
+    "input_sha256": "58484a4cc606aac9f5900c3803f772059463d70d6b262e10602f138986f4e7c0",
+    "edits": [
+      [
+        99,
+        100,
+        "### Table 1: Self-healing efficiency of samples under different –NCO/–OH ratio\n"
+      ],
+      [
+        101,
+        102,
+        "| FTPB-DA | Strength (MPa) | Strength (MPa) | η (%) |\n"
+      ],
+      [
+        103,
+        104,
+        "| FTPB-DA | Original | Healed | η (%) |\n"
+      ],
+      [
+        136,
+        137,
+        "### Table 2: The peak temperature of tan δ\n"
+      ]
+    ]
+  },
+  "PMC9101531": {
+    "doi": "10.3390/polym14091673",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9101531.1/PMC9101531.1.xml",
+    "xml_sha256": "d9f7d3a151ffb81d292a9e7afc0136731d3c0a84b053567696f10dca1d962315",
+    "authors": [
+      "Yi",
+      "Chen",
+      "Chang",
+      "Wang",
+      "Lei",
+      "Jing",
+      "Liu",
+      "Sun",
+      "Wei",
+      "Li",
+      "Siracusa",
+      "Lotti",
+      "Soccio",
+      "Iordanskii"
+    ],
+    "base_sha256": "65c92f3fd939079574dd291d901bba76ad0fe099cff36f0587fe43c409e54b38",
+    "input_sha256": "65c92f3fd939079574dd291d901bba76ad0fe099cff36f0587fe43c409e54b38",
+    "edits": []
+  },
+  "PMC9347211": {
+    "doi": "10.1039/d2ra03250c",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9347211.1/PMC9347211.1.xml",
+    "xml_sha256": "d27402fd09debb7c0f06eb33d935881522d3bd067cb50e4364337cfa15b14d1f",
+    "authors": [
+      "Ma",
+      "Wen",
+      "Yue"
+    ],
+    "base_sha256": "fbabfc9e5558d4db8725798409244c387c169c301a2ea30f474e26951723b786",
+    "input_sha256": "fbabfc9e5558d4db8725798409244c387c169c301a2ea30f474e26951723b786",
+    "edits": []
+  },
+  "PMC9414639": {
+    "doi": "10.3390/polym14163334",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9414639.1/PMC9414639.1.xml",
+    "xml_sha256": "882866bd781add695937d5fa371cb9b87d9f4517a4339daaf8992ad945640589",
+    "authors": [
+      "Xu",
+      "Liu",
+      "Mo",
+      "Lu",
+      "Dou",
+      "Tan",
+      "Rusen"
+    ],
+    "base_sha256": "c40f7e0243f3476b39fbf551a29bc240eb8be19efe93f848a4c77be41bd68a56",
+    "input_sha256": "8ecbe7203ae9e2c79697c754523fcefc84eeb05ca11c2fbdc095c4dda897022f",
+    "edits": [
+      [
+        102,
+        102,
+        "\n\n### Table 1: Tensile testing of PET-DA-PU/Al/Na2SO4 composites before and after reparation.\n\n| Sample | E Modulus/MPa | Max Tensile Strength/MPa | Elongation at Max Stress/% | Elongation at Break/% |\n| --- | --- | --- | --- | --- |\n| PET-DA-PU/Al/Na2SO4 composite | 1.72 | 0.82 | 138.8 | 945.8 |\n| PET-DA-PU/Al/Na2SO4 composite after repairation | 1.56 | 0.72 | 113 | 926.2 |\n"
+      ]
+    ]
+  },
+  "PMC9639449": {
+    "doi": "10.34133/2022/9795682",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9639449.1/PMC9639449.1.xml",
+    "xml_sha256": "eb076740cc59e28237f10c3e24a3060e15bd789106c7e492e0891473154b01f6",
+    "authors": [
+      "Zhou",
+      "Zhang",
+      "Li",
+      "Maitz",
+      "Wang",
+      "Shang",
+      "Dai",
+      "Fu",
+      "Zhao",
+      "Yang",
+      "Wang",
+      "Li"
+    ],
+    "base_sha256": "5896eda03f883cfe465568cfd74e75932708fbc92f71b27468e79a6a52f628d6",
+    "input_sha256": "5896eda03f883cfe465568cfd74e75932708fbc92f71b27468e79a6a52f628d6",
+    "edits": []
+  },
+  "PMC9733714": {
+    "doi": "10.1039/d2ra07000f",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9733714.1/PMC9733714.1.xml",
+    "xml_sha256": "1b169abafc7dca86d5fa74ab1f4e6616e86278fea6b20bd15ca890ccf23146fa",
+    "authors": [
+      "Shi",
+      "Wu",
+      "Yu",
+      "Ren",
+      "Wu",
+      "Zhang"
+    ],
+    "base_sha256": "cdf8a8fa1bead71fac1f9821fbea8c7d2486dd222a788f1b1751816cb87fbec5",
+    "input_sha256": "287757f8c6cb1823891d0d86cd2f00d5fbd9aed6249d51768b4a31a61edea238",
+    "edits": [
+      [
+        40,
+        41,
+        "### Table 1: Composition of reactants for the synthesis of IP-DAPx-BAy-WPU (mmol)\n"
+      ]
+    ]
+  },
+  "PMC9969235": {
+    "doi": "10.1039/d2ra06829j",
+    "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9969235.1/PMC9969235.1.xml",
+    "xml_sha256": "cece801f060dc42fed6f8b3b3dcf09238e340b625db6a3e756168a6a7a6fe0ea",
+    "authors": [
+      "Li",
+      "Nguyen",
+      "Vancaeyzeele",
+      "Vidal",
+      "Plesse"
+    ],
+    "base_sha256": "ce3f686cd6acc6ae68563951e7ec7ee262fdcc216283fd0e2de7baf5a7028efc",
+    "input_sha256": "41fc30d7f3b46dfa4e6e53177003075354a219d5d4aec3960b90505d54aa4fe6",
+    "edits": [
+      [
+        130,
+        131,
+        "### Table 1: Details of all PTE-BuOBrs samples and PTE control sample prepared with PEGDA, DT, and TT in a functional group molar ratio of 100 : 50 : 50 and various amounts of alkylation agent BuOBrs. Extractable contents of all samples before and after thermal treatment at 140 °C for 1.5 h are listed. Thermal and mechanical properties of thermal-treated PTE-BuOBrs networks and their reference PTE samples\n"
+      ],
+      [
+        178,
+        179,
+        "### Table 2: Relaxation times extracted from stress relaxation tests of PTE-BuOBrs samples and their corresponding theoretical Tv and Ea associated with the transalkylation exchange reaction extracted from stress relaxation tests of PTE-BuOBrs samples\n"
+      ],
+      [
+        191,
+        192,
+        "### Table 3: Compositions and details of PTE-BuOBrs-IL samples\n"
+      ],
+      [
+        215,
+        216,
+        "### Table 4: Ionic conductivity behavior of PTE-BuOBrs2-TFSI50 and PTE-BuOBrs2-Trif50\n"
+      ]
+    ]
+  }
+}

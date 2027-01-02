@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
 """Download and freeze clean primary-text Markdown bundles from NCBI PMC JATS XML.
 
-Every evaluated pipeline in PolyFormBench M4 receives the exact same frozen Markdown
-document (`data/papers/<PMCID>.md`) containing title, article type, license, abstract,
-full body sections, GFM-rendered tables, and figure/scheme captions (with reference lists
-omitted to keep context clean and uniform across pipelines).
+Use prepare_inputs.py for scoring. Fresh downloads are outside frozen bundles.
 """
 
 from __future__ import annotations
@@ -40,6 +37,10 @@ def _elem_text(elem: ET.Element | None) -> str:
 
 def _render_table_wrap(tw: ET.Element) -> str:
     label = _elem_text(tw.find("label"))
+    # RSC uses tab1, tab2 etc. without a label. Never guess by display order.
+    match = re.fullmatch(r"tab(\d+)", tw.get("id", ""), re.I)
+    if not label and match:
+        label = f"Table {match[1]}"
     caption = _elem_text(tw.find("caption"))
     header_line = f"### {label or 'Table'}" + (f": {caption}" if caption else "")
     lines: List[str] = ["", header_line, ""]
@@ -47,13 +48,27 @@ def _render_table_wrap(tw: ET.Element) -> str:
     table = tw.find(".//table")
     if table is not None:
         rows: List[List[str]] = []
-        for tr in table.findall(".//tr"):
-            cells = []
+        pending = {}
+        for row_index, tr in enumerate(table.findall(".//tr")):
+            cells = pending.pop(row_index, {})
+            col = 0
             for cell in tr:
-                if cell.tag in {"th","td"}:
-                    cells.extend([_elem_text(cell).replace("|", "\\|")] * max(1,int(cell.get("colspan","1"))))
+                if cell.tag not in {"th", "td"}:
+                    continue
+                while col in cells:
+                    col += 1
+                value = _elem_text(cell).replace("|", "\\|")
+                width = max(1, int(cell.get("colspan", "1")))
+                height = max(1, int(cell.get("rowspan", "1")))
+                for offset in range(height):
+                    target = pending.setdefault(row_index + offset, {}) if offset else cells
+                    for index in range(col, col + width):
+                        if index in target:
+                            raise ValueError(f"Overlapping cells in {label}")
+                        target[index] = value
+                col += width
             if cells:
-                rows.append(cells)
+                rows.append([cells.get(i, "") for i in range(max(cells) + 1)])
         if rows:
             max_cols = max(len(r) for r in rows)
             norm_rows = [r + [""] * (max_cols - len(r)) for r in rows]
@@ -197,6 +212,10 @@ def jats_xml_to_markdown(xml_bytes: bytes, pmcid: str) -> str:
                 if ft:
                     lines.append(ft)
 
+    # MDPI deposits some primary data tables in back/sec, outside body.
+    back = article.find("back")
+    if back is not None:
+        extras.extend(_render_table_wrap(t) for t in back.iter("table-wrap"))
     lines.extend(extras)
     return "\n".join(lines).strip() + "\n"
 
@@ -220,7 +239,7 @@ def fetch_one(pmcid: str, out_dir: Path, force: bool = False) -> tuple[str, int,
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and freeze PMC OA JATS Markdown corpus.")
-    parser.add_argument("--out-dir", type=Path, default=ROOT / "data" / "papers")
+    parser.add_argument("--out-dir", type=Path, default=ROOT / "outputs" / "fetch")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--delay", type=float, default=0.45, help="NCBI rate-limit politeness delay (s)")
     args = parser.parse_args()

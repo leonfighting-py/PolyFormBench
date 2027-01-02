@@ -55,7 +55,7 @@
 | `heal_100C_20min_60C_48h_c1` | `thermal` | 100.0 | 0.3333 | 1 | `youngs_modulus_MPa` | 1.56 MPa (@500 mm/min) | main:Table 1 & Section 3.5 |
 | `heal_100C_20min_60C_48h_c1` | `thermal` | 100.0 | 0.3333 | 1 | `tensile_strength_MPa` | 0.72 MPa (@500 mm/min) | main:Table 1 & Section 3.5 |
 | `heal_100C_20min_60C_48h_c1` | `thermal` | 100.0 | 0.3333 | 1 | `elongation_at_break_pct` | 926.2 % (@500 mm/min) | main:Table 1 & Section 3.5 |
-| `heal_100C_20min_60C_48h_c1` | `thermal` | 100.0 | 0.3333 | 1 | `healing_eff_stress_pct` | 87.8 % | main:Table 1 & Section 3.5 |
+| `heal_100C_20min_60C_48h_c1` | `thermal` | 100.0 | 0.3333 | 1 | `healing_eff_stress_pct` | 87.8 % | main:Section 3.5 |
 
 ## 4. Human Domain-Expert Sign-Off Checklist
 - [ ] Verified all synthesized formulations in main text & tables are exhaustively captured.

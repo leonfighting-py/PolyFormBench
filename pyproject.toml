@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "polyformbench"
-version = "0.4.0"
+version = "0.4.1"
 description = "A high-trustworthiness, auditable benchmark for evaluating AI & agentic literature extraction pipelines on multi-component dynamic polymer formulations."
 readme = "README.md"
 requires-python = ">=3.10"

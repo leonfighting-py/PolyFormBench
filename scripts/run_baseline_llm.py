@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-from data.gold import load_gold_suite  # noqa: E402
+from data.bundle import ARCHIVE, CURRENT, load_inputs  # noqa: E402
 from polyformbench.prompts import PIPELINE_PROMPTS  # noqa: E402
 from polyformbench.registry import PolymerRegistry  # noqa: E402
 from polyformbench.schema import PaperExtraction  # noqa: E402
@@ -69,7 +69,8 @@ def main() -> int:
     parser.add_argument("--model", required=True, help="Model name, e.g., gpt-4.1, deepseek-chat")
     parser.add_argument("--base-url", default=os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1"))
     parser.add_argument("--api-key-env", default="OPENAI_API_KEY")
-    parser.add_argument("--papers-dir", type=Path, default=ROOT / "data" / "papers")
+    parser.add_argument("--bundle", choices=[ARCHIVE, CURRENT], default=CURRENT)
+    parser.add_argument("--papers-dir", type=Path, help="Optional directory matching the pinned bundle")
     parser.add_argument("--out-dir", required=True, type=Path)
     parser.add_argument("--verify-loop", type=int, default=0, help="Max deterministic verifier repair rounds (native only)")
     parser.add_argument("--limit", type=int, default=0, help="Optional max papers to process")
@@ -81,23 +82,29 @@ def main() -> int:
         return 1
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    gold = load_gold_suite()
+    papers = load_inputs(args.bundle)
+    if args.papers_dir:
+        for pid, expected in papers.items():
+            if (args.papers_dir / f"{pid}.md").read_text(encoding="utf-8") != expected:
+                parser.error(f"Input does not match {args.bundle} for {pid}")
+    receipt = args.out_dir / "input_bundle.txt"
+    if receipt.exists() and receipt.read_text().strip() != args.bundle:
+        parser.error("Output directory belongs to a different bundle")
+    if not receipt.exists() and any(args.out_dir.glob("PMC*.json")):
+        parser.error("Cannot reuse unversioned cached results")
+    receipt.write_text(args.bundle + "\n", encoding="utf-8")
     reg = PolymerRegistry()
     sys_prompt = PIPELINE_PROMPTS[args.pipeline]
 
-    pids = list(gold.keys())[: args.limit] if args.limit > 0 else list(gold.keys())
+    pids = list(papers)[: args.limit] if args.limit > 0 else list(papers)
     for pid in pids:
-        paper_md = args.papers_dir / f"{pid}.md"
-        if not paper_md.exists():
-            print(f"SKIP {pid}: missing {paper_md}")
-            continue
         out_file = args.out_dir / f"{pid}.json"
         if out_file.exists():
             print(f"CACHED {pid}")
             continue
 
         t0 = time.time()
-        text = paper_md.read_text(encoding="utf-8")
+        text = papers[pid]
         raw = _call_openai_compat(args.base_url, api_key, args.model, sys_prompt, text)
         parsed_txt = _strip_json_fences(raw)
 
@@ -114,7 +121,7 @@ def main() -> int:
                 repair_msg = (
                     f"Your previous JSON failed deterministic PolyFormBench verification:\n{diag}\n\n"
                     f"Fix ONLY the invalid fields using the paper text and return the corrected JSON.\n\n"
-                    f"Previous JSON:\n{parsed_txt}\n\nPaper text:\n{text[:30000]}"
+                    f"Previous JSON:\n{parsed_txt}\n\nPaper text:\n{text}"
                 )
                 raw = _call_openai_compat(args.base_url, api_key, args.model, sys_prompt, repair_msg)
                 parsed_txt = _strip_json_fences(raw)

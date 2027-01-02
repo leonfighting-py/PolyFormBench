@@ -1,10 +1,12 @@
-"""Audited Gold Benchmark Suite loader (M3 v0.3 — 25 primary PMC CC-BY papers)."""
+"""Development annotations for 25 PMC papers with individual license terms."""
 
 from __future__ import annotations
 
 from typing import Dict, List
 
 from polyformbench.schema import PaperExtraction
+from data.bundle import ARCHIVE, CURRENT
+from .revisions import revise
 
 from . import (
     pmc6648753,
@@ -68,9 +70,12 @@ GOLD_BUILDERS = {
 }
 
 
-def load_gold_suite() -> Dict[str, PaperExtraction]:
-    """Return all 25 audited Gold PaperExtraction objects keyed by paper_id."""
-    return {pid: builder() for pid, builder in GOLD_BUILDERS.items()}
+def load_gold_suite(bundle=CURRENT) -> Dict[str, PaperExtraction]:
+    """Return fresh draft records for the specified source bundle."""
+    if bundle not in (ARCHIVE, CURRENT):
+        raise ValueError(f"Unknown bundle {bundle}")
+    suite = {pid: builder() for pid, builder in GOLD_BUILDERS.items()}
+    return revise(suite) if bundle == CURRENT else suite
 
 
 def list_gold_paper_ids() -> List[str]:

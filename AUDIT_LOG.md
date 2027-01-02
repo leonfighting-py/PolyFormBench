@@ -213,3 +213,7 @@
 ## 2026-12-30 — v0.4 offline evaluation correction
 
 Reclassified the five M4 arms as prompt simulations. Replayed 125 archived predictions and kept original predictions, article inputs and annotation builders unchanged. Separated sample and formulation scoring, normalized units and removed verifier rewards. Added adapter regression checks, explicit rejection semantics, missing-file and comparison guards, source preflight and checked human review status. Fixed nested JATS table handling for future imports. See [the protocol and unresolved evidence queue](docs/V04_EVALUATION.md). No model API or upstream pipeline was run.
+
+## 2027-01-01 — v0.4.1 source and reference corrections
+
+Rebuilt inputs against 25 pinned PMC XML files, one SI PDF and one SI DOCX. Resolved the 328 prior structural flags across nine papers. Added seven composition records, corrected sample-specific feeds and separated unavailable reference amounts from extraction failures. The [source audit](docs/V041_SOURCES.md) documents remaining adjudication work. Offline tests cover source corruption, table cell swaps, unknown amounts and cross-version isolation. Replayed all 125 historical predictions against the archived inputs. No new inference or expert sign-off.

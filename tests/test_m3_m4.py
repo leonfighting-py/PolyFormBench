@@ -23,7 +23,7 @@ def test_all_25_gold_papers_pass_deterministic_verifier() -> None:
     total_forms = sum(len(p.formulations) for p in suite.values())
     total_branches = sum(len(f.branches) for p in suite.values() for f in p.formulations)
     total_meas = sum(len(b.measurements) for p in suite.values() for f in p.formulations for b in f.branches)
-    assert total_forms == 122
+    assert total_forms == 129
     assert total_branches == 200
     assert total_meas == 524
 

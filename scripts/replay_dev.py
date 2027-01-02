@@ -3,7 +3,7 @@
 from pathlib import Path
 import argparse
 
-from run_eval import ROOT, run_evaluation
+from run_eval import ARCHIVE, ROOT, run_evaluation
 from build_leaderboard import build_leaderboard
 
 
@@ -17,7 +17,7 @@ def main():
             continue
         out = dest / path.name
         adapter = "native" if path.name.startswith("native_") else path.name
-        result = run_evaluation(adapter, path, out, "M4 simulation / " + path.name)
+        result = run_evaluation(adapter, path, out, "M4 simulation / " + path.name, bundle=ARCHIVE)
         if not result["complete"]:
             raise SystemExit(f"Incomplete run. Inspect {out / 'eval_summary.json'}")
         print(path.name, result["n_scored"], "papers", result["conversion"])

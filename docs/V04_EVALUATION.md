@@ -48,7 +48,9 @@ The original revision was `68b9e6b`. The inputs are simulated M4 outputs. All 12
 
 The regression test also checks each PolyReader-style amount and unit independently. The native arms have the same development composite (0.685996) despite different rule pass rates. This check illustrates the separation of accuracy and rule compliance. It does not establish a causal effect of verification.
 
-## Evidence review queue
+## Historical evidence review queue
+
+See [v0.4.1 source corrections](V041_SOURCES.md) for the new input set and pending expert decisions.
 
 Structural preflight checks ingredient and measurement anchors against the frozen Markdown. Its flags indicate manual work, not a count of incorrect annotations. The frozen documents and gold labels have not been regenerated.
 
