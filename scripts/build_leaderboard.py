@@ -8,19 +8,18 @@ import csv
 import json
 import sys
 from pathlib import Path
-from typing import List
 
 
-def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> None:
+def build_leaderboard(eval_dirs: list[Path], out_md: Path, out_csv: Path) -> None:
     runs = []
     reference = None
     for d in eval_dirs:
         run = json.loads((d / "eval_summary.json").read_text(encoding="utf-8"))
         if (
-            run.get("scorer") not in {"0.4.0", "0.4.1"}
+            run.get("scorer") not in {"0.4.0", "0.4.1", "0.4.2"}
             or run.get("source_blocked_ids")
             or (
-                run["scorer"] == "0.4.1"
+                run["scorer"] in ("0.4.1", "0.4.2")
                 and (
                     run.get("bundle") != "v0.4.1"
                     or run.get("source_flagged_ids") != []
@@ -28,6 +27,9 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
                     or any(v["flags"] for v in run["source_preflight"].values())
                 )
             )
+            or run.get("reference_errors")
+            or run.get("scoring_errors")
+            or (run["scorer"] == "0.4.2" and not run.get("decision_summary"))
             or not run.get("complete")
             or run.get("missing_prediction_ids")
             or run.get("invalid_predictions")
@@ -43,10 +45,12 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
     if not runs:
         raise ValueError("No evaluation directories")
     columns = ["pipeline_label", "adapter", *runs[0]["overall"]]
+    if runs[0]["scorer"] == "0.4.2":
+        columns.extend(["decision_accuracy", "decision_unanswerable"])
     out_csv.parent.mkdir(parents=True, exist_ok=True)
     out_md.parent.mkdir(parents=True, exist_ok=True)
     lines = [
-        f"# PolyFormBench {runs[0].get('bundle', 'v0.4')} development comparison",
+        f"# PolyFormBench scorer {runs[0]['scorer']} development comparison",
         "",
         "Historical M4 simulations with legacy source gaps. No installed systems were measured."
         if runs[0]["scorer"] == "0.4.0"
@@ -61,6 +65,9 @@ def build_leaderboard(eval_dirs: List[Path], out_md: Path, out_csv: Path) -> Non
         writer.writeheader()
         for run in runs:
             row = {**run["overall"], "pipeline_label": run["pipeline_label"], "adapter": run["adapter"]}
+            if run["scorer"] == "0.4.2":
+                d = run["decision_summary"]["all"]
+                row.update(decision_accuracy=d["accuracy"], decision_unanswerable=d["unanswerable"])
             writer.writerow(row)
             lines.append(
                 "| " + " | ".join(str(row[k]) if row[k] is not None else "N/A" for k in columns) + " |"

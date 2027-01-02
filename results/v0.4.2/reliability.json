@@ -1,0 +1,1496 @@
+{
+  "bundle": "v0.4.1",
+  "suite_sha256": "ad9210fd4d87d6d942928d8f1ee88c6a29dd60790eb3e70ab53121ed4d91b4f7",
+  "scorer": "0.4.2",
+  "n_swaps": 50,
+  "undetected": {
+    "0.4.1": 8,
+    "0.4.2": 0
+  },
+  "converted_values": {
+    "fraction": 255,
+    "kPa": 171,
+    "K": 63,
+    "J/cm\u00b3": 21,
+    "J/mol": 13,
+    "mol/m\u00b3": 1
+  },
+  "decisions": {
+    "ranking": {
+      "correct": 5,
+      "changed": 0,
+      "unanswerable": 0,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "screen": {
+      "correct": 3,
+      "changed": 0,
+      "unanswerable": 0,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "trend": {
+      "correct": 2,
+      "changed": 0,
+      "unanswerable": 0,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "all": {
+      "correct": 10,
+      "changed": 0,
+      "unanswerable": 0,
+      "total": 10,
+      "accuracy": 1.0
+    }
+  },
+  "decision_controls": [
+    {
+      "paper": "PMC8434390",
+      "branch": "heal_70C_4h_c1",
+      "kind": "ranking",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC8434390",
+      "branch": "heal_25C_24h_c1",
+      "kind": "ranking",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC8434390",
+      "branch": "heal_70C_4h_c1",
+      "kind": "screen",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC7240400",
+      "branch": "heal_50C_24h_c1",
+      "kind": "screen",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC7240400",
+      "branch": "pristine",
+      "kind": "ranking",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC7240400",
+      "branch": "heal_50C_24h_c1",
+      "kind": "trend",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC9101531",
+      "branch": "heal_60C_24h_c1",
+      "kind": "screen",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC6648753",
+      "branch": "heal_70C_20min_c1",
+      "kind": "ranking",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC6648753",
+      "branch": "heal_75C_20min_c1",
+      "kind": "ranking",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    },
+    {
+      "paper": "PMC6648753",
+      "branch": "heal_75C_20min_c1",
+      "kind": "trend",
+      "mutation": "changed",
+      "omission": "unanswerable"
+    }
+  ],
+  "failures": [],
+  "rank_swap": {
+    "paper": "PMC8434390",
+    "scores": {
+      "0.4.1": {
+        "measurement_f1": 1.0,
+        "protocol_f1": 1.0,
+        "complete_record_f1": 1.0,
+        "composite_score": 1.0
+      },
+      "0.4.2": {
+        "measurement_f1": 0.945946,
+        "protocol_f1": 0.945946,
+        "complete_record_f1": 0.945946,
+        "composite_score": 0.989189
+      }
+    },
+    "checks": [
+      {
+        "paper": "PMC8434390",
+        "kind": "ranking",
+        "branch": "heal_70C_4h_c1",
+        "samples": [
+          "WPU1",
+          "WPU2",
+          "WPU3"
+        ],
+        "feed": null,
+        "limits": null,
+        "expected": [
+          [
+            "WPU3"
+          ],
+          [
+            "WPU2"
+          ],
+          [
+            "WPU1"
+          ]
+        ],
+        "actual": [
+          [
+            "WPU2"
+          ],
+          [
+            "WPU3"
+          ],
+          [
+            "WPU1"
+          ]
+        ],
+        "status": "changed",
+        "reason": null
+      },
+      {
+        "paper": "PMC8434390",
+        "kind": "ranking",
+        "branch": "heal_25C_24h_c1",
+        "samples": [
+          "WPU1",
+          "WPU2",
+          "WPU3"
+        ],
+        "feed": null,
+        "limits": null,
+        "expected": [
+          [
+            "WPU3"
+          ],
+          [
+            "WPU2"
+          ],
+          [
+            "WPU1"
+          ]
+        ],
+        "actual": [
+          [
+            "WPU3"
+          ],
+          [
+            "WPU2"
+          ],
+          [
+            "WPU1"
+          ]
+        ],
+        "status": "correct",
+        "reason": null
+      },
+      {
+        "paper": "PMC8434390",
+        "kind": "screen",
+        "branch": "heal_70C_4h_c1",
+        "samples": [
+          "WPU1",
+          "WPU2",
+          "WPU3"
+        ],
+        "feed": null,
+        "limits": [
+          2,
+          90
+        ],
+        "expected": [
+          "WPU2"
+        ],
+        "actual": [
+          "WPU2"
+        ],
+        "status": "correct",
+        "reason": null
+      }
+    ]
+  },
+  "swaps": [
+    {
+      "paper": "PMC11851271",
+      "field": "D8A2WPU/heal_80C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.866667,
+          "protocol_f1": 0.866667,
+          "complete_record_f1": 0.866667,
+          "composite_score": 0.973333
+        },
+        "0.4.2": {
+          "measurement_f1": 0.866667,
+          "protocol_f1": 0.866667,
+          "complete_record_f1": 0.866667,
+          "composite_score": 0.973333
+        }
+      }
+    },
+    {
+      "paper": "PMC11851271",
+      "field": "D6A4WPU/heal_80C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.866667,
+          "protocol_f1": 0.866667,
+          "complete_record_f1": 0.866667,
+          "composite_score": 0.973333
+        },
+        "0.4.2": {
+          "measurement_f1": 0.866667,
+          "protocol_f1": 0.866667,
+          "complete_record_f1": 0.866667,
+          "composite_score": 0.973333
+        }
+      }
+    },
+    {
+      "paper": "PMC9733714",
+      "field": "IP-DAP40-BA10-WPU/heal_80C_40h_dry_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        },
+        "0.4.2": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        }
+      }
+    },
+    {
+      "paper": "PMC9733714",
+      "field": "IP-DAP40-BA10-WPU/heal_80C_36h_water_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        }
+      }
+    },
+    {
+      "paper": "PMC9733714",
+      "field": "IP-DAP30-BA20-WPU/heal_80C_40h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        },
+        "0.4.2": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        }
+      }
+    },
+    {
+      "paper": "PMC9733714",
+      "field": "IP-DAP25-BA25-WPU/heal_80C_40h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        },
+        "0.4.2": {
+          "measurement_f1": 0.941176,
+          "protocol_f1": 0.941176,
+          "complete_record_f1": 0.941176,
+          "composite_score": 0.988235
+        }
+      }
+    },
+    {
+      "paper": "PMC12245132",
+      "field": "VPU-20/reprocess_150C_8min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.962264,
+          "protocol_f1": 0.962264,
+          "complete_record_f1": 0.962264,
+          "composite_score": 0.992453
+        }
+      }
+    },
+    {
+      "paper": "PMC12245132",
+      "field": "VPU-20/reprocess_150C_8min_c2",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.962264,
+          "protocol_f1": 0.962264,
+          "complete_record_f1": 0.962264,
+          "composite_score": 0.992453
+        }
+      }
+    },
+    {
+      "paper": "PMC12786329",
+      "field": "Formulation_2/heal_25C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        },
+        "0.4.2": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        }
+      }
+    },
+    {
+      "paper": "PMC12786329",
+      "field": "Formulation_2/heal_40C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        },
+        "0.4.2": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        }
+      }
+    },
+    {
+      "paper": "PMC12786329",
+      "field": "Formulation_7/heal_40C_48h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        },
+        "0.4.2": {
+          "measurement_f1": 0.9,
+          "protocol_f1": 0.9,
+          "complete_record_f1": 0.9,
+          "composite_score": 0.98
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P-0/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P-0/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-2/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-2/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44-2/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44-2/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-4/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-4/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44-4/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44-4/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44'-4/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P44'-4/reprocess_150C_10min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-6/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-6/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-8/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-8/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-10/heal_50C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "field": "P22-10/heal_37C_24h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        },
+        "0.4.2": {
+          "measurement_f1": 0.981308,
+          "protocol_f1": 0.981308,
+          "complete_record_f1": 0.981308,
+          "composite_score": 0.996262
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-5/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-5/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-5/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-6/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-6/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-6/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-7/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-7/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-7/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-8/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-8/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-9/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-9/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-9/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-10/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-10/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-10/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-C/heal_70C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-C/heal_75C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.981818,
+          "protocol_f1": 0.981818,
+          "complete_record_f1": 0.981818,
+          "composite_score": 0.996364
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "field": "WPU-C/heal_80C_20min_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        },
+        "0.4.2": {
+          "measurement_f1": 0.963636,
+          "protocol_f1": 0.963636,
+          "complete_record_f1": 0.963636,
+          "composite_score": 0.992727
+        }
+      }
+    },
+    {
+      "paper": "PMC9347211",
+      "field": "HM-PU3/heal_50C_10h_c1",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 0.666667,
+          "protocol_f1": 0.666667,
+          "complete_record_f1": 0.666667,
+          "composite_score": 0.933333
+        },
+        "0.4.2": {
+          "measurement_f1": 0.666667,
+          "protocol_f1": 0.666667,
+          "complete_record_f1": 0.666667,
+          "composite_score": 0.933333
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "paper": "PMC8434390",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9042070",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC11851271",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC12475146",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9733714",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC12526580",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC12245132",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC12786329",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC10323645",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC8979244",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9639449",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC11280686",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC7240400",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9101531",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC12894954",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC7604760",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC6648753",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC11701728",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9347211",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9414639",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    },
+    {
+      "paper": "PMC9969235",
+      "scores": {
+        "0.4.1": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        },
+        "0.4.2": {
+          "measurement_f1": 1.0,
+          "protocol_f1": 1.0,
+          "complete_record_f1": 1.0,
+          "composite_score": 1.0
+        }
+      }
+    }
+  ]
+}
